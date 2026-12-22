@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -48,3 +48,9 @@ report:
 phase1: test
 	$(PY) experiments/phase1_build.py --seed 0 --config configs/phase1/build.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase1/report.yaml
+
+# Phase 2: controls come from GitHub Actions (branch run/phase2-controls); this rebuilds the summary and report.
+phase2-report:
+	$(PY) experiments/phase2_parity.py --seed 0 --config configs/phase2/parity.yaml
+	$(PY) experiments/phase2_summary.py --seed 0 --config configs/phase2/summary.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase2/report.yaml

@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 1 complete. Phase 2 not started; waiting for the principal investigator.
+**Current phase:** Phase 2 complete. Phase 3 not started; waiting for the principal investigator.
 **Last updated:** 2026-12-22
 
 ## Done
@@ -11,6 +11,7 @@
 
 - Phase 1 (Dec 22): both pages transcribed, two published transcriptions imported, disagreements logged, four variants frozen (`transcriptions/FROZEN.json`). Report: `reports/phase1_evidence.md`.
 - The two files first placed in `sources/` both showed page 2. Page 1 was downloaded from the FBI image repository on Dec 22 with the principal investigator's approval.
+- Phase 2 (Dec 22): notes compared with matched decoys in all readings. Different from random and shuffled strings and from the one homophonic cipher design tested; most abbreviated-English types and one-to-one ciphers failed the power gate and are UNTESTABLE AT THIS LENGTH (not run on the notes). No hypothesis eliminated. Plan `configs/phase2/plan.yaml` was not amended. Report: `reports/phase2_system.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -25,9 +26,11 @@
 - Line breaks: decoys keep the notes' line lengths, but the language model still reads across line breaks, as in Zodiac. Decide in Phase 4 whether lines are scored separately.
 - Power intervals: Zodiac counts a cluster of overlapping passages as a success if any passage in it succeeds, which leans toward higher power. Decide the rule in Phase 4.
 - Alphabet: `configs/phase0/alphabet.yaml` is provisional. Phase 1 found no letter written in two distinct case forms, so capitals are enough. Freeze the final character set in Phase 4.
-- Decoys still to build in Phase 2: the bigram-preserving null (C3) and abbreviated English (C4).
+- Decoy families C1 to C5 are in `src/mccormick/families.py`, structure measures in `src/mccormick/structure.py`.
+- Phase 2 measures cannot separate abbreviated English or one-to-one ciphers from pair-keeping shuffles of the notes. Phase 3 should say how much more text would be needed. Any new measure is a dated amendment tested on fresh controls, and may not re-judge the Phase 2 configurations.
+- The Brown corpus is non-commercial and git-ignored; runners download it by hash.
 - Pilots must be timed at full load; the Phase 0 pilot underestimated the cost.
 - Ledger: added the `counts_toward_denominator` column. Control runs never count toward the correction for multiple trials.
 
 ## Next
-- Phase 2: is there a system? Compare the frozen variants with matched controls C1 to C5.
+- Phase 3: information limits. Estimate, per hypothesis family, how much text a unique reading would need.

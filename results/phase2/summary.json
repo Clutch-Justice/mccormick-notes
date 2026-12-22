@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "experiment": "phase2_summary",
+    "config_file": "configs/phase2/summary.yaml",
+    "config_hash": "1ccf681a36a78e9ea29b9938e019cd09b432af3897155dd9cc13f7a8fa4c32a9",
+    "seed": 0,
+    "git": {
+      "commit": "405f1fb44f9db43f5d0f85137bede2a4eec78211",
+      "dirty": true
+    },
+    "start_utc": "2026-12-22T21:02:50+00:00",
+    "budget_seconds": 60.0,
+    "end_utc": "2026-12-22T21:02:50+00:00",
+    "wall_clock_seconds": 0.035,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase2_summary",
+    "output": "phase2/summary.json",
+    "budget_seconds": 60,
+    "comparison": "results/phase2/comparison.json",
+    "gate": "results/phase2/controls/gate.json",
+    "descriptive_z": 3
+  },
+  "result": {
+    "families": 13,
+    "tested": 6,
+    "verdicts": {
+      "distinguishable": 5,
+      "untestable_at_this_length": 7,
+      "depends_on_reading": 1
+    },
+    "p_floor": 0.0004997501249375312,
+    "weakest_kind_power": {
+      "C1": 0.975,
+      "C2": 0.95,
+      "C3": 0.6
+    },
+    "far_from_decoys_in_every_reading": {
+      "C1": {
+        "higher": [
+          "R3",
+          "R5",
+          "H3",
+          "LF",
+          "PT"
+        ],
+        "lower": [
+          "H1",
+          "H2"
+        ]
+      },
+      "C2": {
+        "higher": [
+          "R3",
+          "R5",
+          "LI",
+          "LF",
+          "PT"
+        ],
+        "lower": [
+          "H2",
+          "H3"
+        ]
+      },
+      "C3": {
+        "higher": [
+          "R3",
+          "R5",
+          "LI",
+          "LF",
+          "PT"
+        ],
+        "lower": [
+          "H2",
+          "H3"
+        ]
+      },
+      "C4_strong_list": {
+        "higher": [
+          "LF"
+        ],
+        "lower": [
+          "R3",
+          "PT"
+        ]
+      },
+      "C5_homophonic_running": {
+        "higher": [
+          "R3",
+          "R5",
+          "H3",
+          "LF",
+          "PT"
+        ],
+        "lower": [
+          "H1",
+          "H2"
+        ]
+      },
+      "C5_homophonic_list": {
+        "higher": [],
+        "lower": [
+          "H1"
+        ]
+      }
+    }
+  }
+}

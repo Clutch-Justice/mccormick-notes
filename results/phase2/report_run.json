@@ -1,0 +1,1908 @@
+{
+  "meta": {
+    "experiment": "phase2_report",
+    "config_file": "configs/phase2/report.yaml",
+    "config_hash": "e2a580355856ed939acd279dfa9f9ead26a70df56b95caf7ad8ee9d81d644feb",
+    "seed": 0,
+    "git": {
+      "commit": "405f1fb44f9db43f5d0f85137bede2a4eec78211",
+      "dirty": true
+    },
+    "start_utc": "2026-12-22T21:02:51+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-22T21:02:51+00:00",
+    "wall_clock_seconds": 0.12,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase2_report",
+    "output": "phase2/report_run.json",
+    "template": "configs/phase2/templates/phase2_system.md",
+    "report": "reports/phase2_system.md",
+    "claims_ledger": "reports/claims_ledger.csv",
+    "ledger_configs": [
+      "configs/phase0/report.yaml",
+      "configs/phase1/report.yaml",
+      "configs/phase2/report.yaml"
+    ],
+    "claims": [
+      {
+        "id": "P2-1",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C1",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C1",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-2",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C1, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C1",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-3",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C1, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C1",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-4",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C1",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C1",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-5",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C1",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C1",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-6",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C2",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C2",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-7",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C2, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C2",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-8",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C2, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C2",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-9",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C2",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C2",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-10",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C2",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C2",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-11",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C3",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C3",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-12",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C3, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C3",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-13",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C3, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C3",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-14",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C3",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-15",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C3",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-16",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_running",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_running",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-17",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_running, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-18",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_running, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-19",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_list",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_list",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-20",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_list, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-21",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_light_list, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_light_list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-22",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_running",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_running",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-23",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_running, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-24",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_running, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-25",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_list",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_list",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-26",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_list, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-27",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_skeleton_list, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_skeleton_list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-28",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_running",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_running",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-29",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_running, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-30",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_running, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-31",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_list",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_list",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-32",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_list, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-33",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C4_strong_list, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C4_strong_list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-34",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C4_strong_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-35",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C4_strong_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-36",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_running",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_running",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-37",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_running, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-38",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_running, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-39",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_list",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_list",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-40",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_list, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-41",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_mono_list, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_mono_list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-42",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_running",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_running",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-43",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_running, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-44",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_running, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-45",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C5_homophonic_running",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C5_homophonic_running",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-46",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C5_homophonic_running",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C5_homophonic_running",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-47",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_list",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_list",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-48",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_list, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-49",
+        "label": "OBSERVATION",
+        "statement": "Power gate rate, C5_homophonic_list, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "gate",
+          "C5_homophonic_list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-50",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C5_homophonic_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C5_homophonic_list",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-51",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C5_homophonic_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C5_homophonic_list",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-52",
+        "label": "OBSERVATION",
+        "statement": "Decoy families planned",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "families"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-53",
+        "label": "OBSERVATION",
+        "statement": "Decoy families that passed the power gate",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "tested"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-54",
+        "label": "OBSERVATION",
+        "statement": "Decoy families untestable at this length",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "verdicts",
+          "untestable_at_this_length"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-55",
+        "label": "OBSERVATION",
+        "statement": "Decoy families the notes differ from in every reading",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "verdicts",
+          "distinguishable"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-56",
+        "label": "OBSERVATION",
+        "statement": "Decoy families whose verdict depends on the reading",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "verdicts",
+          "depends_on_reading"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-57",
+        "label": "OBSERVATION",
+        "statement": "Decoys generated",
+        "file": "results/phase2/controls/pilot.json",
+        "path": [
+          "decoys_total"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-58",
+        "label": "OBSERVATION",
+        "statement": "CPU-seconds used on GitHub",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "cpu_seconds"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-59",
+        "label": "OBSERVATION",
+        "statement": "Share of shuffled notes flagged at the 5% level (calibration)",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "calibration",
+          "rate"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-60",
+        "label": "OBSERVATION",
+        "statement": "Calibration, lower 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "calibration",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-61",
+        "label": "OBSERVATION",
+        "statement": "Calibration, upper 95% bound",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "calibration",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-62",
+        "label": "OBSERVATION",
+        "statement": "Smallest p-value the test can give",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "p_floor"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-63",
+        "label": "OBSERVATION",
+        "statement": "Corrected significance threshold",
+        "file": "results/phase2/controls/gate.json",
+        "path": [
+          "alpha_corrected"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-64",
+        "label": "OBSERVATION",
+        "statement": "Smallest p against C4_strong_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "p_min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-65",
+        "label": "OBSERVATION",
+        "statement": "Largest p against C4_strong_list",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "p_max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-66",
+        "label": "OBSERVATION",
+        "statement": "Lowest power against C3 for any one kind of imitation",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "weakest_kind_power",
+          "C3"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P2-67",
+        "label": "OBSERVATION",
+        "statement": "Decoy sets identical on the Mac and GitHub",
+        "file": "results/phase2/parity.json",
+        "path": [
+          "identical"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-68",
+        "label": "OBSERVATION",
+        "statement": "Decoy sets compared between the Mac and GitHub",
+        "file": "results/phase2/parity.json",
+        "path": [
+          "compared"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P2-69",
+        "label": "OBSERVATION",
+        "statement": "R3, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R3",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-70",
+        "label": "OBSERVATION",
+        "statement": "R3, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R3",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-71",
+        "label": "OBSERVATION",
+        "statement": "R3, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R3",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-72",
+        "label": "OBSERVATION",
+        "statement": "z of R3 against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "R3",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-73",
+        "label": "OBSERVATION",
+        "statement": "z of R3 against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "R3",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-74",
+        "label": "OBSERVATION",
+        "statement": "z of R3 against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "R3",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-75",
+        "label": "OBSERVATION",
+        "statement": "z of R3 against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "R3",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-76",
+        "label": "OBSERVATION",
+        "statement": "R5, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R5",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-77",
+        "label": "OBSERVATION",
+        "statement": "R5, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R5",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-78",
+        "label": "OBSERVATION",
+        "statement": "R5, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "R5",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-79",
+        "label": "OBSERVATION",
+        "statement": "z of R5 against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "R5",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-80",
+        "label": "OBSERVATION",
+        "statement": "z of R5 against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "R5",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-81",
+        "label": "OBSERVATION",
+        "statement": "z of R5 against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "R5",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-82",
+        "label": "OBSERVATION",
+        "statement": "z of R5 against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "R5",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-83",
+        "label": "OBSERVATION",
+        "statement": "H1, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H1",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-84",
+        "label": "OBSERVATION",
+        "statement": "H1, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H1",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-85",
+        "label": "OBSERVATION",
+        "statement": "H1, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H1",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-86",
+        "label": "OBSERVATION",
+        "statement": "z of H1 against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H1",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-87",
+        "label": "OBSERVATION",
+        "statement": "z of H1 against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H1",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-88",
+        "label": "OBSERVATION",
+        "statement": "H2, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H2",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-89",
+        "label": "OBSERVATION",
+        "statement": "H2, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H2",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-90",
+        "label": "OBSERVATION",
+        "statement": "H2, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H2",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-91",
+        "label": "OBSERVATION",
+        "statement": "z of H2 against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "H2",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-92",
+        "label": "OBSERVATION",
+        "statement": "z of H2 against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "H2",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-93",
+        "label": "OBSERVATION",
+        "statement": "z of H2 against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H2",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-94",
+        "label": "OBSERVATION",
+        "statement": "z of H2 against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H2",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-95",
+        "label": "OBSERVATION",
+        "statement": "H3, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H3",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-96",
+        "label": "OBSERVATION",
+        "statement": "H3, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H3",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-97",
+        "label": "OBSERVATION",
+        "statement": "H3, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "H3",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-98",
+        "label": "OBSERVATION",
+        "statement": "z of H3 against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "H3",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-99",
+        "label": "OBSERVATION",
+        "statement": "z of H3 against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "H3",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-100",
+        "label": "OBSERVATION",
+        "statement": "z of H3 against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H3",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-101",
+        "label": "OBSERVATION",
+        "statement": "z of H3 against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "H3",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-102",
+        "label": "OBSERVATION",
+        "statement": "LI, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LI",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-103",
+        "label": "OBSERVATION",
+        "statement": "LI, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LI",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-104",
+        "label": "OBSERVATION",
+        "statement": "LI, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LI",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-105",
+        "label": "OBSERVATION",
+        "statement": "z of LI against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "LI",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-106",
+        "label": "OBSERVATION",
+        "statement": "z of LI against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "LI",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-107",
+        "label": "OBSERVATION",
+        "statement": "z of LI against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "LI",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-108",
+        "label": "OBSERVATION",
+        "statement": "z of LI against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "LI",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-109",
+        "label": "OBSERVATION",
+        "statement": "LF, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LF",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-110",
+        "label": "OBSERVATION",
+        "statement": "LF, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LF",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-111",
+        "label": "OBSERVATION",
+        "statement": "LF, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "LF",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-112",
+        "label": "OBSERVATION",
+        "statement": "z of LF against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "LF",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-113",
+        "label": "OBSERVATION",
+        "statement": "z of LF against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "LF",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-114",
+        "label": "OBSERVATION",
+        "statement": "z of LF against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "LF",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-115",
+        "label": "OBSERVATION",
+        "statement": "z of LF against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "LF",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-116",
+        "label": "OBSERVATION",
+        "statement": "GI, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GI",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-117",
+        "label": "OBSERVATION",
+        "statement": "GI, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GI",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-118",
+        "label": "OBSERVATION",
+        "statement": "GI, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GI",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-119",
+        "label": "OBSERVATION",
+        "statement": "z of GI against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "GI",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-120",
+        "label": "OBSERVATION",
+        "statement": "z of GI against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "GI",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-121",
+        "label": "OBSERVATION",
+        "statement": "z of GI against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "GI",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-122",
+        "label": "OBSERVATION",
+        "statement": "z of GI against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "GI",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-123",
+        "label": "OBSERVATION",
+        "statement": "GF, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GF",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-124",
+        "label": "OBSERVATION",
+        "statement": "GF, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GF",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-125",
+        "label": "OBSERVATION",
+        "statement": "GF, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "GF",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-126",
+        "label": "OBSERVATION",
+        "statement": "z of GF against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "GF",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-127",
+        "label": "OBSERVATION",
+        "statement": "z of GF against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "GF",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-128",
+        "label": "OBSERVATION",
+        "statement": "z of GF against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "GF",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-129",
+        "label": "OBSERVATION",
+        "statement": "z of GF against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "GF",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-130",
+        "label": "OBSERVATION",
+        "statement": "BD, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "BD",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-131",
+        "label": "OBSERVATION",
+        "statement": "BD, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "BD",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-132",
+        "label": "OBSERVATION",
+        "statement": "BD, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "BD",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-133",
+        "label": "OBSERVATION",
+        "statement": "z of BD against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "BD",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-134",
+        "label": "OBSERVATION",
+        "statement": "z of BD against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "BD",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-135",
+        "label": "OBSERVATION",
+        "statement": "z of BD against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "BD",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-136",
+        "label": "OBSERVATION",
+        "statement": "z of BD against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "BD",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-137",
+        "label": "OBSERVATION",
+        "statement": "PU, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PU",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-138",
+        "label": "OBSERVATION",
+        "statement": "PU, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PU",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-139",
+        "label": "OBSERVATION",
+        "statement": "PU, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PU",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-140",
+        "label": "OBSERVATION",
+        "statement": "z of PU against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "PU",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-141",
+        "label": "OBSERVATION",
+        "statement": "z of PU against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "PU",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-142",
+        "label": "OBSERVATION",
+        "statement": "PT, reconciled reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PT",
+          "reconciled"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-143",
+        "label": "OBSERVATION",
+        "statement": "PT, lowest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PT",
+          "min"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-144",
+        "label": "OBSERVATION",
+        "statement": "PT, highest over readings",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "measures",
+          "PT",
+          "max"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-145",
+        "label": "OBSERVATION",
+        "statement": "z of PT against C3, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "PT",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-146",
+        "label": "OBSERVATION",
+        "statement": "z of PT against C3, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "z_range",
+          "PT",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-147",
+        "label": "OBSERVATION",
+        "statement": "z of PT against C4_strong_list, lowest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "PT",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P2-148",
+        "label": "OBSERVATION",
+        "statement": "z of PT against C4_strong_list, highest reading",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C4_strong_list",
+          "z_range",
+          "PT",
+          1
+        ],
+        "fmt": "g3"
+      }
+    ]
+  },
+  "result": {
+    "claims": 148,
+    "unused": [
+      "P2-53",
+      "P2-55",
+      "P2-56"
+    ]
+  }
+}

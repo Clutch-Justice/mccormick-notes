@@ -1,0 +1,6 @@
+experiment: phase2_summary
+output: phase2/summary.json
+budget_seconds: 60
+comparison: results/phase2/comparison.json
+gate: results/phase2/controls/gate.json
+descriptive_z: 3      # description only, chosen after the comparison was run; the verdicts do not use it

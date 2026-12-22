@@ -1,4 +1,4 @@
-"""Generate the Phase 1 report, and the claims ledger for every phase report so far, from result files."""
+"""Generate one phase report (the one named in the config), and the claims ledger for every phase report so far, from result files."""
 from __future__ import annotations
 
 import sys
@@ -12,7 +12,7 @@ from mccormick.runmeta import ROOT, Run, load_config, parse_args  # noqa: E402
 def main() -> None:
     args = parse_args()
     cfg = load_config(args.config)
-    with Run("phase1_report", args, cfg) as run:
+    with Run(cfg["experiment"], args, cfg) as run:
         claims = reporting.build_claims(ROOT, cfg["claims"])
         text, used = reporting.render((ROOT / cfg["template"]).read_text(), claims)
         (ROOT / cfg["report"]).write_text(text)
