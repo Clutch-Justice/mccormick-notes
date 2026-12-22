@@ -1,0 +1,820 @@
+{
+  "meta": {
+    "experiment": "phase3_report",
+    "config_file": "configs/phase3/report.yaml",
+    "config_hash": "7d1b403a9a949c2ffe0fe2d5e6905cc3a52d362e6ad5b57c222429a3186966e5",
+    "seed": 0,
+    "git": {
+      "commit": "c8ceb68dd63431cc407f09f929a86ada04fc2506",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T21:09:11+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-22T21:09:11+00:00",
+    "wall_clock_seconds": 0.302,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase3_report",
+    "output": "phase3/report_run.json",
+    "template": "configs/phase3/templates/phase3_limits.md",
+    "report": "reports/phase3_limits.md",
+    "claims_ledger": "reports/claims_ledger.csv",
+    "ledger_configs": [
+      "configs/phase0/report.yaml",
+      "configs/phase1/report.yaml",
+      "configs/phase2/report.yaml",
+      "configs/phase3/report.yaml"
+    ],
+    "claims": [
+      {
+        "id": "P3-1",
+        "label": "ESTIMATE",
+        "statement": "Usable letters, smallest over the frozen readings",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "notes",
+          "usable_letters"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-2",
+        "label": "ESTIMATE",
+        "statement": "Groups in the notes, fewest over the frozen readings",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "notes",
+          "fewest_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-3",
+        "label": "ESTIMATE",
+        "statement": "one_to_one: letters needed, full English",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "one_to_one",
+          "needed_letters",
+          "none"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-4",
+        "label": "ESTIMATE",
+        "statement": "one_to_one: letters needed, worst case",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "one_to_one",
+          "worst_needed"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-5",
+        "label": "ESTIMATE",
+        "statement": "homophonic: letters needed, full English",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "homophonic",
+          "needed_letters",
+          "none"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-6",
+        "label": "ESTIMATE",
+        "statement": "homophonic: letters needed, worst case",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "homophonic",
+          "worst_needed"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-7",
+        "label": "ESTIMATE",
+        "statement": "one_to_one_plus_columns: letters needed, full English",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "one_to_one_plus_columns",
+          "needed_letters",
+          "none"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-8",
+        "label": "ESTIMATE",
+        "statement": "one_to_one_plus_columns: letters needed, worst case",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "one_to_one_plus_columns",
+          "worst_needed"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-9",
+        "label": "ESTIMATE",
+        "statement": "Arbitrary order: key bits added per letter",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "any_order",
+          "key_bits_per_letter"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-10",
+        "label": "ESTIMATE",
+        "statement": "Most redundancy per letter in any plaintext",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "any_order",
+          "best_redundancy"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-11",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 1000 words, running text: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "running_1000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-12",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 1000 words, list: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "list_1000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-13",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 5000 words, running text: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "running_5000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-14",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 5000 words, list: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "list_5000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-15",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 20000 words, running text: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "running_20000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-16",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 20000 words, list: groups needed",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "list_20000",
+          "needed_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P3-17",
+        "label": "ESTIMATE",
+        "statement": "light_running: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-18",
+        "label": "ESTIMATE",
+        "statement": "light_running: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-19",
+        "label": "ESTIMATE",
+        "statement": "light_running: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-20",
+        "label": "ESTIMATE",
+        "statement": "light_running: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-21",
+        "label": "ESTIMATE",
+        "statement": "light_running: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-22",
+        "label": "ESTIMATE",
+        "statement": "light_running: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-23",
+        "label": "ESTIMATE",
+        "statement": "light_running: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_running",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-24",
+        "label": "ESTIMATE",
+        "statement": "light_list: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-25",
+        "label": "ESTIMATE",
+        "statement": "light_list: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-26",
+        "label": "ESTIMATE",
+        "statement": "light_list: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-27",
+        "label": "ESTIMATE",
+        "statement": "light_list: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-28",
+        "label": "ESTIMATE",
+        "statement": "light_list: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-29",
+        "label": "ESTIMATE",
+        "statement": "light_list: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-30",
+        "label": "ESTIMATE",
+        "statement": "light_list: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "light_list",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-31",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-32",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-33",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-34",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-35",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-36",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-37",
+        "label": "ESTIMATE",
+        "statement": "skeleton_running: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_running",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-38",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-39",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-40",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-41",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-42",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-43",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-44",
+        "label": "ESTIMATE",
+        "statement": "skeleton_list: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "skeleton_list",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-45",
+        "label": "ESTIMATE",
+        "statement": "strong_running: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-46",
+        "label": "ESTIMATE",
+        "statement": "strong_running: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-47",
+        "label": "ESTIMATE",
+        "statement": "strong_running: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-48",
+        "label": "ESTIMATE",
+        "statement": "strong_running: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-49",
+        "label": "ESTIMATE",
+        "statement": "strong_running: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-50",
+        "label": "ESTIMATE",
+        "statement": "strong_running: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-51",
+        "label": "ESTIMATE",
+        "statement": "strong_running: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_running",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-52",
+        "label": "ESTIMATE",
+        "statement": "strong_list: residual bits",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "residual_bits",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-53",
+        "label": "ESTIMATE",
+        "statement": "strong_list: residual bits, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "residual_bits",
+          "ci95",
+          0
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-54",
+        "label": "ESTIMATE",
+        "statement": "strong_list: residual bits, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "residual_bits",
+          "ci95",
+          1
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-55",
+        "label": "ESTIMATE",
+        "statement": "strong_list: residual bits at half length",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "residual_bits_half",
+          "mean"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P3-56",
+        "label": "ESTIMATE",
+        "statement": "strong_list: words right",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "words_right",
+          "mean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-57",
+        "label": "ESTIMATE",
+        "statement": "strong_list: words right, lower 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "words_right",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-58",
+        "label": "ESTIMATE",
+        "statement": "strong_list: words right, upper 95% bound",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "abbreviation",
+          "strong_list",
+          "words_right",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P3-59",
+        "label": "ESTIMATE",
+        "statement": "Groups in the notes, dCode reading (most)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "notes",
+          "by_reading",
+          "dcode",
+          "groups"
+        ],
+        "fmt": "int"
+      }
+    ]
+  },
+  "result": {
+    "claims": 59,
+    "unused": []
+  }
+}

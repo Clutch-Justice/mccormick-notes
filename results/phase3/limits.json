@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "experiment": "phase3_limits",
+    "config_file": "configs/phase3/plan.yaml",
+    "config_hash": "ea0315ae4619722f994302916a496a109845718c0d49686a9570d54199855bdb",
+    "seed": 2026122501,
+    "git": {
+      "commit": "c8ceb68dd63431cc407f09f929a86ada04fc2506",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T21:08:45+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-22T21:09:09+00:00",
+    "wall_clock_seconds": 24.296,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase3_limits",
+    "output": "phase3/limits.json",
+    "seed": 2026122501,
+    "budget_seconds": 900,
+    "workers": 3,
+    "question": "If the notes were made by a system of this family from English, would two pages single out one reading?",
+    "corpus": "Brown, as in configs/phase2/plan.yaml. Models are trained on the files Phase 2 used for decoys and measured on the held-out files it used for positives.",
+    "notes_quantities": "From the four frozen variants only: letters, distinct letters and digits, groups between gaps or marks, distinct groups. Usable letters = letters x (1 - disputed share from Phase 1).",
+    "letter_ciphers": {
+      "method": "Unicity: needed length = key bits / redundancy per letter. Redundancy = log2(26) - cross-entropy of held-out text under a Witten-Bell letter model, spaces removed. Cross-entropy overstates true entropy, so needed lengths are overstated (cautious).",
+      "letter_model_order": 6,
+      "plaintexts": [
+        "none",
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "keys": {
+        "one_to_one": "log2(26!)",
+        "homophonic": "distinct symbols x log2(26)",
+        "one_to_one_plus_columns": "log2(26!) + log2(w!), columns w",
+        "any_order": "log2(n!) for n letters written in an arbitrary order"
+      },
+      "columns": 20
+    },
+    "codebook": {
+      "method": "Each distinct group stands for one of V words: key bits = distinct groups x log2(V). Information = groups x (log2(V) - cross-entropy per word). Needed length uses the growth of distinct words in held-out Brown text.",
+      "vocabulary": [
+        1000,
+        5000,
+        20000
+      ],
+      "settings": {
+        "running": "two-word model",
+        "list": "single-word model, no help from order"
+      },
+      "max_groups": 200000
+    },
+    "abbreviation": {
+      "method": "Known-answer test. Held-out passages as long as the notes are abbreviated by a Phase 2 rule; a two-word model computes the probability of every reading exactly. Residual bits = entropy over readings; 2^bits is the effective number of competing readings.",
+      "generous_assumptions": "rule known, word boundaries known, every true word in the vocabulary, no transcription errors",
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "settings": {
+        "running": "words in order, two-word model",
+        "list": "the same words in random order, single-word model"
+      },
+      "passages": 60,
+      "half_length": "each passage is also measured at half length, to see whether more text removes or adds ambiguity"
+    },
+    "intervals": "95% bootstrap over held-out files, 2000 resamples",
+    "verdict_rules": {
+      "ENOUGH_IN_PRINCIPLE": "usable length is at least twice the needed length in every case of the family",
+      "BORDERLINE": "usable length is between one and two times the needed length in the worst case",
+      "NOT_ENOUGH": "usable length is below the needed length in the worst case, but some length would be enough",
+      "NO_LENGTH_IS_ENOUGH": "the ambiguity left over grows with length: key grows faster than information, or residual bits are above 1 and larger at full than at half length",
+      "families": "H1 is judged per cipher type; H2 by the abbreviation test and the codebook limit; H3 by the list settings; H4 takes the worst of its parts; H5 has no reading to find."
+    }
+  },
+  "result": {
+    "notes": {
+      "by_reading": {
+        "project": {
+          "letters": 756,
+          "usable_letters": 677.5471698113208,
+          "distinct_symbols": 32,
+          "groups": 159,
+          "distinct_groups": 133
+        },
+        "schmeh_2018": {
+          "letters": 746,
+          "usable_letters": 668.5849056603773,
+          "distinct_symbols": 33,
+          "groups": 135,
+          "distinct_groups": 115
+        },
+        "dcode": {
+          "letters": 762,
+          "usable_letters": 682.9245283018868,
+          "distinct_symbols": 33,
+          "groups": 174,
+          "distinct_groups": 139
+        },
+        "reconciled": {
+          "letters": 756,
+          "usable_letters": 677.5471698113208,
+          "distinct_symbols": 32,
+          "groups": 158,
+          "distinct_groups": 132
+        }
+      },
+      "usable_letters": 668.5849056603773,
+      "distinct_symbols": 33,
+      "letters_mean": 755,
+      "fewest_groups": 135
+    },
+    "letter_ciphers": {
+      "text": {
+        "none": {
+          "bits_per_letter": {
+            "mean": 2.520367780549803,
+            "ci95": [
+              2.4893577955720314,
+              2.5514411534486756
+            ],
+            "n": 203
+          },
+          "redundancy_cautious": 2.148998564692416
+        },
+        "light": {
+          "bits_per_letter": {
+            "mean": 3.457566167951159,
+            "ci95": [
+              3.429335776646745,
+              3.4864526451553703
+            ],
+            "n": 203
+          },
+          "redundancy_cautious": 1.2139870729857214
+        },
+        "skeleton": {
+          "bits_per_letter": {
+            "mean": 3.450302901558929,
+            "ci95": [
+              3.42048907664895,
+              3.48050216898084
+            ],
+            "n": 203
+          },
+          "redundancy_cautious": 1.2199375491602518
+        },
+        "strong": {
+          "bits_per_letter": {
+            "mean": 3.6133632488533336,
+            "ci95": [
+              3.589449543451758,
+              3.6371695508220228
+            ],
+            "n": 203
+          },
+          "redundancy_cautious": 1.063270167319069
+        }
+      },
+      "ciphers": {
+        "one_to_one": {
+          "key_bits": 88.38195332701628,
+          "needed_letters": {
+            "none": 41.12704158072171,
+            "light": 72.80304320675069,
+            "skeleton": 72.44793259118411,
+            "strong": 83.12276225135017
+          },
+          "worst_needed": 83.12276225135017,
+          "ratio": 8.043343213723837,
+          "verdict": "ENOUGH_IN_PRINCIPLE"
+        },
+        "homophonic": {
+          "key_bits": 155.11451069865603,
+          "needed_letters": {
+            "none": 72.17990428060496,
+            "light": 127.77278617733721,
+            "skeleton": 127.14955024167396,
+            "strong": 145.88438147358352
+          },
+          "worst_needed": 145.88438147358352,
+          "ratio": 4.5829779645153,
+          "verdict": "ENOUGH_IN_PRINCIPLE"
+        },
+        "one_to_one_plus_columns": {
+          "key_bits": 149.4593372479225,
+          "needed_letters": {
+            "none": 69.54836531932,
+            "light": 123.11443883857599,
+            "skeleton": 122.51392487328826,
+            "strong": 140.56572058705407
+          },
+          "worst_needed": 140.56572058705407,
+          "ratio": 4.756386570410775,
+          "verdict": "ENOUGH_IN_PRINCIPLE"
+        },
+        "any_order": {
+          "key_bits": 6134.922607678923,
+          "key_bits_per_letter": 8.125725308184004,
+          "best_redundancy": 2.148998564692416,
+          "verdict": "NO_LENGTH_IS_ENOUGH"
+        }
+      }
+    },
+    "codebook": {
+      "running_1000": {
+        "bits_per_word": {
+          "mean": 7.21486417953578,
+          "ci95": [
+            7.189149955066051,
+            7.2413788836516
+          ],
+          "n": 203
+        },
+        "needed_groups": 827,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -892.2688510993902,
+          "schmeh_2018": -778.2704635997243,
+          "dcode": -911.1974757922054,
+          "reconciled": -885.0274722157386
+        }
+      },
+      "list_1000": {
+        "bits_per_word": {
+          "mean": 7.644991199819993,
+          "ci95": [
+            7.610531802131106,
+            7.677579615461569
+          ],
+          "n": 203
+        },
+        "needed_groups": 2304,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -961.6247674571753,
+          "schmeh_2018": -837.1575623940702,
+          "dcode": -987.0964031271401,
+          "reconciled": -953.9471878417138
+        }
+      },
+      "running_5000": {
+        "bits_per_word": {
+          "mean": 8.335538798293145,
+          "ci95": [
+            8.295521501213525,
+            8.377447794957117
+          ],
+          "n": 203
+        },
+        "needed_groups": 2788,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -1012.5336775298958,
+          "schmeh_2018": -885.2012047282219,
+          "dcode": -1027.6059830383078,
+          "reconciled": -1004.156229734939
+        }
+      },
+      "list_5000": {
+        "bits_per_word": {
+          "mean": 9.125111759422765,
+          "ci95": [
+            9.09497478103075,
+            9.156865688382993
+          ],
+          "n": 203
+        },
+        "needed_groups": 7371,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -1136.4611225846102,
+          "schmeh_2018": -990.4226203407152,
+          "dcode": -1163.2246964944102,
+          "reconciled": -1127.3042568962273
+        }
+      },
+      "running_20000": {
+        "bits_per_word": {
+          "mean": 9.229524969831836,
+          "ci95": [
+            9.179458391241146,
+            9.28046848353616
+          ],
+          "n": 203
+        },
+        "needed_groups": 2640,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -1104.1139670139637,
+          "schmeh_2018": -967.1089976863926,
+          "dcode": -1114.7315828510611,
+          "reconciled": -1094.8334985304277
+        }
+      },
+      "list_20000": {
+        "bits_per_word": {
+          "mean": 10.008343966531607,
+          "ci95": [
+            9.974252937705833,
+            10.042705322840218
+          ],
+          "n": 203
+        },
+        "needed_groups": 9542,
+        "searched_up_to": 200000,
+        "verdict": "NOT_ENOUGH",
+        "surplus_bits_with_the_notes_own_repeats": {
+          "project": -1225.3096244633089,
+          "schmeh_2018": -1070.0109709924407,
+          "dcode": -1247.3607928899673,
+          "reconciled": -1215.2669191404689
+        }
+      }
+    },
+    "abbreviation": {
+      "light_running": {
+        "words": {
+          "mean": 192.56666666666666,
+          "ci95": [
+            187.34958333333333,
+            197.30083333333334
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 19.544975122620137,
+          "ci95": [
+            17.593856766463894,
+            21.50846949620117
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 9.926259486903271,
+          "ci95": [
+            8.953207082833494,
+            10.96158089893686
+          ],
+          "n": 60
+        },
+        "bits_per_word": 0.10149718775811047,
+        "words_right": {
+          "mean": 0.9653450133656841,
+          "ci95": [
+            0.960207978813107,
+            0.9702609057985354
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      },
+      "light_list": {
+        "words": {
+          "mean": 192.56666666666666,
+          "ci95": [
+            187.34958333333333,
+            197.30083333333334
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 37.26032328230589,
+          "ci95": [
+            34.19546175042494,
+            40.25726635519472
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 18.67281796341952,
+          "ci95": [
+            17.095168405556123,
+            20.25832847917306
+          ],
+          "n": 60
+        },
+        "bits_per_word": 0.19349311034605793,
+        "words_right": {
+          "mean": 0.9495173249438711,
+          "ci95": [
+            0.9436942892102673,
+            0.9551187142523528
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      },
+      "skeleton_running": {
+        "words": {
+          "mean": 245.26666666666668,
+          "ci95": [
+            238.86625,
+            251.15
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 67.9858099173746,
+          "ci95": [
+            63.2895571160097,
+            72.6428634197744
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 34.34020882359635,
+          "ci95": [
+            31.726837047614694,
+            37.05470036966966
+          ],
+          "n": 60
+        },
+        "bits_per_word": 0.2771913967819024,
+        "words_right": {
+          "mean": 0.9118568466101333,
+          "ci95": [
+            0.9047280323296767,
+            0.9191679374092429
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      },
+      "skeleton_list": {
+        "words": {
+          "mean": 245.26666666666668,
+          "ci95": [
+            238.86625,
+            251.15
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 126.63125223577357,
+          "ci95": [
+            119.00330971712643,
+            134.345833051983
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 63.160560177120004,
+          "ci95": [
+            58.37461492979572,
+            67.49742161170987
+          ],
+          "n": 60
+        },
+        "bits_per_word": 0.5163002945193269,
+        "words_right": {
+          "mean": 0.8750585578071082,
+          "ci95": [
+            0.8676720235182437,
+            0.8825137542573033
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      },
+      "strong_running": {
+        "words": {
+          "mean": 277.28333333333336,
+          "ci95": [
+            272.93333333333334,
+            281.4841666666667
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 179.93697119072658,
+          "ci95": [
+            173.2825708601024,
+            186.95667899960253
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 93.00609709474462,
+          "ci95": [
+            88.89857424854782,
+            97.33222895301837
+          ],
+          "n": 60
+        },
+        "bits_per_word": 0.6489281884620781,
+        "words_right": {
+          "mean": 0.7991263967237866,
+          "ci95": [
+            0.787252568956655,
+            0.8112645095505013
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      },
+      "strong_list": {
+        "words": {
+          "mean": 277.28333333333336,
+          "ci95": [
+            272.93333333333334,
+            281.4841666666667
+          ],
+          "n": 60
+        },
+        "residual_bits": {
+          "mean": 311.07125558559056,
+          "ci95": [
+            305.00656799100113,
+            316.7347669616452
+          ],
+          "n": 60
+        },
+        "residual_bits_half": {
+          "mean": 153.89364599559124,
+          "ci95": [
+            150.27879733936692,
+            157.23640864924465
+          ],
+          "n": 60
+        },
+        "bits_per_word": 1.1218534191942917,
+        "words_right": {
+          "mean": 0.7474590201996382,
+          "ci95": [
+            0.7366153814810313,
+            0.7581028668016437
+          ],
+          "n": 60
+        },
+        "verdict": "NO_LENGTH_IS_ENOUGH"
+      }
+    },
+    "verdicts": {
+      "H1": {
+        "one_to_one": "ENOUGH_IN_PRINCIPLE",
+        "homophonic": "ENOUGH_IN_PRINCIPLE",
+        "one_to_one_plus_columns": "ENOUGH_IN_PRINCIPLE",
+        "any_order": "NO_LENGTH_IS_ENOUGH",
+        "codebook": "NOT_ENOUGH"
+      },
+      "H2": {
+        "rule_known": "NO_LENGTH_IS_ENOUGH",
+        "arbitrary_forms": "NOT_ENOUGH"
+      },
+      "H3": {
+        "rule_known": "NO_LENGTH_IS_ENOUGH",
+        "arbitrary_forms": "NOT_ENOUGH"
+      },
+      "H4": "NO_LENGTH_IS_ENOUGH",
+      "H5": "NO_READING_TO_FIND"
+    }
+  }
+}
