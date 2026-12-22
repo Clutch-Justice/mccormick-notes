@@ -3,82 +3,17 @@
   {
    "kind": "monoalphabetic",
    "part": 0,
-   "parts": 5
-  },
-  {
-   "kind": "monoalphabetic",
-   "part": 1,
-   "parts": 5
-  },
-  {
-   "kind": "monoalphabetic",
-   "part": 2,
-   "parts": 5
-  },
-  {
-   "kind": "monoalphabetic",
-   "part": 3,
-   "parts": 5
-  },
-  {
-   "kind": "monoalphabetic",
-   "part": 4,
-   "parts": 5
+   "parts": 1
   },
   {
    "kind": "homophonic",
    "part": 0,
-   "parts": 6
-  },
-  {
-   "kind": "homophonic",
-   "part": 1,
-   "parts": 6
-  },
-  {
-   "kind": "homophonic",
-   "part": 2,
-   "parts": 6
-  },
-  {
-   "kind": "homophonic",
-   "part": 3,
-   "parts": 6
-  },
-  {
-   "kind": "homophonic",
-   "part": 4,
-   "parts": 6
-  },
-  {
-   "kind": "homophonic",
-   "part": 5,
-   "parts": 6
+   "parts": 1
   },
   {
    "kind": "decoy_C1m",
    "part": 0,
-   "parts": 5
-  },
-  {
-   "kind": "decoy_C1m",
-   "part": 1,
-   "parts": 5
-  },
-  {
-   "kind": "decoy_C1m",
-   "part": 2,
-   "parts": 5
-  },
-  {
-   "kind": "decoy_C1m",
-   "part": 3,
-   "parts": 5
-  },
-  {
-   "kind": "decoy_C1m",
-   "part": 4,
-   "parts": 5
+   "parts": 1
   }
  ]
 }

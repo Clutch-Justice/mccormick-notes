@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "experiment": "phase0_selftest_pilot",
+    "config_file": "configs/phase0/plan.yaml",
+    "config_hash": "6763932b494d7aa6441e342e47d33b34cd4a1a82234c33f6f9e8c843274dc513",
+    "seed": 2026122301,
+    "git": {
+      "commit": "7b78f6c35f485d2dcd326963b854c9d459a3d506",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T19:42:27+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-22T19:42:35+00:00",
+    "wall_clock_seconds": 8.402,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase0_plan",
+    "output": "phase0/plan.json",
+    "selftest_config": "configs/phase0/selftest.yaml",
+    "pilot_replicates": 2,
+    "workers": 3,
+    "local_cpu_budget_seconds": 600,
+    "max_job_hours": 0.005,
+    "safety_factor": 1.5,
+    "matrix_output": "configs/ci/phase0_matrix.json"
+  },
+  "result": {
+    "cpu_seconds_per_replicate": {
+      "monoalphabetic": 1.2746080000000002,
+      "homophonic": 1.4577265,
+      "decoy_C1m": 1.2247934999999996
+    },
+    "projected_cpu_seconds": 142.45660800000002,
+    "projected_wall_seconds": 47.485536,
+    "workers": 3,
+    "jobs": 3,
+    "budget_cpu_seconds": 600,
+    "within_budget": true
+  }
+}
