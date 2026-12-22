@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -54,3 +54,8 @@ phase2-report:
 	$(PY) experiments/phase2_parity.py --seed 0 --config configs/phase2/parity.yaml
 	$(PY) experiments/phase2_summary.py --seed 0 --config configs/phase2/summary.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase2/report.yaml
+
+# Phase 3: information limits, about half a minute with three workers.
+phase3:
+	$(PY) experiments/phase3_limits.py --seed 2026122501 --config configs/phase3/plan.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase3/report.yaml

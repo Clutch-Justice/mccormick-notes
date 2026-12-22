@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 2 complete. Phase 3 not started; waiting for the principal investigator.
+**Current phase:** Phase 3 complete. Phase 4 not started; waiting for the principal investigator.
 **Last updated:** 2026-12-22
 
 ## Done
@@ -12,6 +12,7 @@
 - Phase 1 (Dec 22): both pages transcribed, two published transcriptions imported, disagreements logged, four variants frozen (`transcriptions/FROZEN.json`). Report: `reports/phase1_evidence.md`.
 - The two files first placed in `sources/` both showed page 2. Page 1 was downloaded from the FBI image repository on Dec 22 with the principal investigator's approval.
 - Phase 2 (Dec 22): notes compared with matched decoys in all readings. Different from random and shuffled strings and from the one homophonic cipher design tested; most abbreviated-English types and one-to-one ciphers failed the power gate and are UNTESTABLE AT THIS LENGTH (not run on the notes). No hypothesis eliminated. Plan `configs/phase2/plan.yaml` was not amended. Report: `reports/phase2_system.md`.
+- Phase 3 (Dec 22): information limits. Two pages are enough in principle for simple letter ciphers, not enough for a codebook or arbitrary personal forms, and leave abbreviated English without one certain reading even when the rule is known. No test of the notes was made. Report: `reports/phase3_limits.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -33,4 +34,4 @@
 - Ledger: added the `counts_toward_denominator` column. Control runs never count toward the correction for multiple trials.
 
 ## Next
-- Phase 3: information limits. Estimate, per hypothesis family, how much text a unique reading would need.
+- Phase 4: preregistration. Replace the Zodiac placeholder text in `PREREGISTRATION.md`. Choose which families are worth a confirmatory test given the Phase 2 power gate and the Phase 3 limits, and say how partial readings are judged when no unique reading is expected.

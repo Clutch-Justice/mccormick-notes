@@ -13,3 +13,5 @@ Phase 0 (2026-12-22) tested no hypothesis. All five families remain open.
 Phase 1 (2026-12-22) transcribed the notes and tested no hypothesis. All five families remain open.
 
 Phase 2 (2026-12-22) eliminated no family. The notes differ from random and shuffled strings and from one design of homophonic cipher of English. Abbreviated English (H2) and one-to-one ciphers (H1) were mostly untestable at this length. Habitual strings without stable meaning (H5) could also produce the structure found. All five remain open. Source: `reports/phase2_system.md`.
+
+Phase 3 (2026-12-22) estimated information limits and tested no hypothesis. All five families remain open. Two pages could single out a reading for simple letter ciphers (part of H1), but not for a codebook, arbitrary personal shorthand (H2), lists (H3) or mixtures (H4). Source: `reports/phase3_limits.md`.
