@@ -13,3 +13,6 @@ venv/
 sources/*.jpg
 sources/*.jpeg
 sources/*.png
+
+# Brown corpus (non-commercial licence): kept local, hash in corpora/PROVENANCE_brown.md
+corpora/brown_raw/
