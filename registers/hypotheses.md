@@ -9,3 +9,5 @@
 | H5 | No system | No consistent system | Family account (2012 reporting) | Open | Phase 2 controls | 2026-12-10 |
 
 Phase 0 (2026-12-22) tested no hypothesis. All five families remain open.
+
+Phase 1 (2026-12-22) transcribed the notes and tested no hypothesis. All five families remain open.
