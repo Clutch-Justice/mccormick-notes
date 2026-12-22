@@ -7,3 +7,5 @@
 | H3 | Lists | The notes are structured lists in idiosyncratic notation | FBI (circled segments read as a to-do list, per 2012 reporting) | Open | Phase 5 | 2026-12-10 |
 | H4 | Mixed | Combination of H1 to H3 | Protocol | Open | Phase 5 | 2026-12-10 |
 | H5 | No system | No consistent system | Family account (2012 reporting) | Open | Phase 2 controls | 2026-12-10 |
+
+Phase 0 (2026-12-22) tested no hypothesis. All five families remain open.

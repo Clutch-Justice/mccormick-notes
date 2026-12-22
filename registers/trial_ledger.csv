@@ -1,1 +1,4 @@
 trial_id,timestamp,phase,cipher,method,parameters_hash,transcription_variant,corpus,seed,git_commit,result_file,status,counts_toward_denominator
+P0-SELFTEST-monoalphabetic,2026-12-22T19:45:06+00:00,0,control:synthetic,plumbing_selftest_monoalphabetic,905bd5fc11be266f,none,synthetic generator (no corpus),2026122301,bca4cdae35deaaa6ba9e91b3fb253e4230bc10c8,results/phase0/selftest_mac/merged.json,complete,0
+P0-SELFTEST-homophonic,2026-12-22T19:45:06+00:00,0,control:synthetic,plumbing_selftest_homophonic,905bd5fc11be266f,none,synthetic generator (no corpus),2026122301,bca4cdae35deaaa6ba9e91b3fb253e4230bc10c8,results/phase0/selftest_mac/merged.json,complete,0
+P0-SELFTEST-decoy_C1m,2026-12-22T19:45:06+00:00,0,control:synthetic,plumbing_selftest_decoy_C1m,905bd5fc11be266f,none,synthetic generator (no corpus),2026122301,bca4cdae35deaaa6ba9e91b3fb253e4230bc10c8,results/phase0/selftest_mac/merged.json,complete,0

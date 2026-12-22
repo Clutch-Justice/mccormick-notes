@@ -17,7 +17,7 @@
 
 ## Cost
 
-The pilot projected {P0-8} CPU-seconds including a safety margin; the self-test used {P0-9}.
+The pilot projected {P0-8} CPU-seconds including a safety margin; the self-test used {P0-9}. The pilot timed one solve at a time, while the self-test ran several at once, which is slower per solve. Later pilots must be timed at full load.
 
 ## Guards in place
 

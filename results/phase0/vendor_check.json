@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "experiment": "phase0_vendor_check",
+    "config_file": "configs/phase0/vendor_check.yaml",
+    "config_hash": "b8d7a918c60e2151956a87d9ea3a62040d3c8e2c9db398e5c4a186c03fec3e26",
+    "seed": 0,
+    "git": {
+      "commit": "bca4cdae35deaaa6ba9e91b3fb253e4230bc10c8",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T19:42:35+00:00",
+    "budget_seconds": 300.0,
+    "end_utc": "2026-12-22T19:42:38+00:00",
+    "wall_clock_seconds": 2.671,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase0_vendor_check",
+    "output": "phase0/vendor_check.json",
+    "budget_seconds": 300,
+    "groups": [
+      [
+        "test_harness.py",
+        "test_glyphs.py",
+        "test_infotheory.py",
+        "test_phase9.py",
+        "test_amend4_lib.py"
+      ],
+      [
+        "test_stats.py",
+        "test_phase5_lib.py"
+      ],
+      [
+        "test_phase2_lib.py"
+      ]
+    ]
+  },
+  "result": {
+    "manifest": {
+      "repository": "https://github.com/Clutch-Justice/project-zodiac",
+      "commit": "38ce2c36910bd6b16fe0e21642e538af76e5bad2",
+      "files": 39,
+      "problems": []
+    },
+    "tests": {
+      "tests": 98,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "passed": 97
+    },
+    "skipped": [
+      {
+        "test": "test_z340_reconstruction_against_published_files",
+        "reason": "published files are git-ignored and not present"
+      }
+    ]
+  }
+}
