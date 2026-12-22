@@ -1,0 +1,44 @@
+# PHASE 3 PLAN: information limits. Committed before any figure below is calculated. No decoding of the notes.
+experiment: phase3_limits
+output: phase3/limits.json
+seed: 2026122501
+budget_seconds: 900
+workers: 3
+question: "If the notes were made by a system of this family from English, would two pages single out one reading?"
+
+corpus: "Brown, as in configs/phase2/plan.yaml. Models are trained on the files Phase 2 used for decoys and measured on the held-out files it used for positives."
+notes_quantities: "From the four frozen variants only: letters, distinct letters and digits, groups between gaps or marks, distinct groups. Usable letters = letters x (1 - disputed share from Phase 1)."
+
+letter_ciphers:
+  method: "Unicity: needed length = key bits / redundancy per letter. Redundancy = log2(26) - cross-entropy of held-out text under a Witten-Bell letter model, spaces removed. Cross-entropy overstates true entropy, so needed lengths are overstated (cautious)."
+  letter_model_order: 6
+  plaintexts: [none, light, skeleton, strong]     # full English, then the three Phase 2 abbreviation strengths
+  keys:
+    one_to_one: "log2(26!)"
+    homophonic: "distinct symbols x log2(26)"
+    one_to_one_plus_columns: "log2(26!) + log2(w!), columns w"
+    any_order: "log2(n!) for n letters written in an arbitrary order"
+  columns: 20
+
+codebook:              # also the limit for shorthand whose forms are arbitrary and personal
+  method: "Each distinct group stands for one of V words: key bits = distinct groups x log2(V). Information = groups x (log2(V) - cross-entropy per word). Needed length uses the growth of distinct words in held-out Brown text."
+  vocabulary: [1000, 5000, 20000]
+  settings: {running: "two-word model", list: "single-word model, no help from order"}
+  max_groups: 200000
+
+abbreviation:
+  method: "Known-answer test. Held-out passages as long as the notes are abbreviated by a Phase 2 rule; a two-word model computes the probability of every reading exactly. Residual bits = entropy over readings; 2^bits is the effective number of competing readings."
+  generous_assumptions: "rule known, word boundaries known, every true word in the vocabulary, no transcription errors"
+  strengths: [light, skeleton, strong]
+  settings: {running: "words in order, two-word model", list: "the same words in random order, single-word model"}
+  passages: 60         # one per held-out Brown file
+  half_length: "each passage is also measured at half length, to see whether more text removes or adds ambiguity"
+
+intervals: "95% bootstrap over held-out files, 2000 resamples"
+
+verdict_rules:         # judged on the cautious side of each estimate
+  ENOUGH_IN_PRINCIPLE: "usable length is at least twice the needed length in every case of the family"
+  BORDERLINE: "usable length is between one and two times the needed length in the worst case"
+  NOT_ENOUGH: "usable length is below the needed length in the worst case, but some length would be enough"
+  NO_LENGTH_IS_ENOUGH: "the ambiguity left over grows with length: key grows faster than information, or residual bits are above 1 and larger at full than at half length"
+  families: "H1 is judged per cipher type; H2 by the abbreviation test and the codebook limit; H3 by the list settings; H4 takes the worst of its parts; H5 has no reading to find."
