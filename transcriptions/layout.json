@@ -1,0 +1,507 @@
+{
+ "page1": {
+  "image": "sources/cyphered-note.png",
+  "not_transcribed": [
+   "Circled 'P1' at the top right: probably a page label added by someone else; authorship unknown",
+   "Broken vertical lines at the left and right edges: ruling or copy marks"
+  ],
+  "overwritten": {
+   "P1.01:9": "A",
+   "P1.01:18": "M",
+   "P1.01b:1": "(",
+   "P1.01b:6": ")",
+   "P1.02:1": "?",
+   "P1.04:4": "P",
+   "P1.05:17": "N",
+   "P1.06:33": "L",
+   "P1.06:34": "D",
+   "P1.10:14": "D"
+  },
+  "separate_block": [
+   "P1.01b"
+  ],
+  "indented": [
+   "P1.01",
+   "P1.08",
+   "P1.09",
+   "P1.10",
+   "P1.11",
+   "P1.13"
+  ],
+  "enclosed_regions": []
+ },
+ "page2": {
+  "image": "sources/Ricky_McCormick_note_2.jpg",
+  "not_transcribed": [
+   "Printed heading 'NOTES' and dark marks at the top edge"
+  ],
+  "overwritten": {
+   "P2.01:2": "L",
+   "P2.03:3": "R",
+   "P2.05:1": "D",
+   "P2.06:2": "M",
+   "P2.06:3": "U",
+   "P2.06:7": "R",
+   "P2.10:1": "3",
+   "P2.10:21": "S",
+   "P2.11:8": "G",
+   "P2.13:33": "B",
+   "P2.15:1": "?"
+  },
+  "separate_block": [
+   "P2.17b"
+  ],
+  "indented": [
+   "P2.05",
+   "P2.06",
+   "P2.08",
+   "P2.17",
+   "P2.18"
+  ],
+  "enclosed_regions": [
+   {
+    "id": "A",
+    "lines": [
+     "P2.01",
+     "P2.02",
+     "P2.03",
+     "P2.04",
+     "P2.05"
+    ]
+   },
+   {
+    "id": "B",
+    "lines": [
+     "P2.06",
+     "P2.07",
+     "P2.08"
+    ],
+    "note": "small cross-shaped mark joins loops A and B at the upper right"
+   },
+   {
+    "id": "C",
+    "lines": [
+     "P2.09",
+     "P2.10",
+     "P2.11",
+     "P2.12",
+     "P2.13",
+     "P2.14"
+    ]
+   },
+   {
+    "id": "D",
+    "lines": [
+     "P2.15",
+     "P2.16",
+     "P2.17",
+     "P2.17b"
+    ],
+    "note": "loop runs off the right edge of the image"
+   },
+   {
+    "id": "E",
+    "lines": [
+     "P2.18"
+    ]
+   }
+  ],
+  "on_boundary_line": {
+   "lines": [
+    "P2.08",
+    "P2.14",
+    "P2.17",
+    "P2.17b"
+   ],
+   "note": "the loop line passes under or through the characters; it cannot be told apart from underlining"
+  },
+  "image_damage": [
+   {
+    "lines": [
+     "P2.04",
+     "P2.05",
+     "P2.07",
+     "P2.09",
+     "P2.10",
+     "P2.15",
+     "P2.16"
+    ],
+    "note": "dark copy smudge over the right side"
+   },
+   {
+    "lines": [
+     "P2.15"
+    ],
+    "note": "line ends at the image edge; further characters may be cut off"
+   }
+  ],
+  "other_marks": [
+   "two small flecks above the last S of P2.13"
+  ]
+ },
+ "confusable_in_this_hand": [
+  [
+   "U",
+   "V"
+  ],
+  [
+   "5",
+   "S"
+  ],
+  [
+   "2",
+   "Z"
+  ],
+  [
+   "1",
+   "I"
+  ],
+  [
+   "O",
+   "0"
+  ],
+  [
+   "G",
+   "6"
+  ],
+  [
+   "R",
+   "B",
+   "K"
+  ],
+  [
+   "L",
+   "C"
+  ]
+ ],
+ "computed_from": "reconciled variant, first readings",
+ "lines": {
+  "P1.01": {
+   "parenthesised_groups": [
+    "(MND MKNEARSE-N-S-M-KNARE)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 4,
+   "gaps": 1,
+   "characters": 25
+  },
+  "P1.01b": {
+   "parenthesised_groups": [
+    "(ACSM)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 0,
+   "characters": 6
+  },
+  "P1.02": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 5,
+   "characters": 32
+  },
+  "P1.03": {
+   "parenthesised_groups": [
+    "(TFXLF TCXL NCBE)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 6,
+   "characters": 38
+  },
+  "P1.04": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 1,
+   "gaps": 4,
+   "characters": 39
+  },
+  "P1.05": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 2,
+   "gaps": 2,
+   "characters": 41
+  },
+  "P1.06": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 6,
+   "characters": 38
+  },
+  "P1.07": {
+   "parenthesised_groups": [
+    "(NOPFSE NLSRE NCBE)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 38
+  },
+  "P1.08": {
+   "parenthesised_groups": [
+    "(TENE TFRNE NCBRTSENCBE INC)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 25
+  },
+  "P1.09": {
+   "parenthesised_groups": [
+    "(FLRSE PRSE ONDE 71 NCBE)"
+   ],
+   "numerals": [
+    "71"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 21
+  },
+  "P1.10": {
+   "parenthesised_groups": [
+    "(CDNSE PRSE ONSDE 74 NCBE)"
+   ],
+   "numerals": [
+    "74"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 22
+  },
+  "P1.11": {
+   "parenthesised_groups": [
+    "(PRTSE PRSE ONREDE 75 NCBE)"
+   ],
+   "numerals": [
+    "75"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 23
+  },
+  "P1.12": {
+   "parenthesised_groups": [
+    "(TFNRCMSP SOLE MRDE LUSE TOTE WLDNWLDNCBE)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 5,
+   "characters": 37
+  },
+  "P1.13": {
+   "parenthesised_groups": [
+    "(194 WLD'S NCBE)",
+    "(TRFXL)"
+   ],
+   "numerals": [
+    "194"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 2,
+   "characters": 21
+  },
+  "P2.01": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 1,
+   "gaps": 2,
+   "characters": 17
+  },
+  "P2.02": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 3,
+   "gaps": 1,
+   "characters": 23
+  },
+  "P2.03": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 20
+  },
+  "P2.04": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 23
+  },
+  "P2.05": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "6"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 17
+  },
+  "P2.06": {
+   "parenthesised_groups": [
+    "(MUNSARSTEN MUNARSE)"
+   ],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 1,
+   "characters": 19
+  },
+  "P2.07": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 5,
+   "gaps": 0,
+   "characters": 31
+  },
+  "P2.08": {
+   "parenthesised_groups": [
+    "(SAE6NSE SE NMRSE)"
+   ],
+   "numerals": [
+    "6"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 2,
+   "characters": 16
+  },
+  "P2.09": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "2"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 2,
+   "characters": 26
+  },
+  "P2.10": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "36",
+    "74",
+    "29",
+    "173"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 5,
+   "characters": 32
+  },
+  "P2.11": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "35"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 5,
+   "characters": 29
+  },
+  "P2.12": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "651"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 25
+  },
+  "P2.13": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "99.84.52"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 35
+  },
+  "P2.14": {
+   "parenthesised_groups": [
+    "(3XORL)"
+   ],
+   "numerals": [
+    "3"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 27
+  },
+  "P2.15": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "1",
+    "2"
+   ],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 3,
+   "characters": 33
+  },
+  "P2.16": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 4,
+   "characters": 30
+  },
+  "P2.17": {
+   "parenthesised_groups": [],
+   "numerals": [],
+   "fractions": [],
+   "dashes": 0,
+   "gaps": 1,
+   "characters": 13
+  },
+  "P2.17b": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "1/2"
+   ],
+   "fractions": [
+    "1/2"
+   ],
+   "dashes": 0,
+   "gaps": 1,
+   "characters": 11
+  },
+  "P2.18": {
+   "parenthesised_groups": [],
+   "numerals": [
+    "4"
+   ],
+   "fractions": [],
+   "dashes": 3,
+   "gaps": 2,
+   "characters": 15
+  }
+ }
+}

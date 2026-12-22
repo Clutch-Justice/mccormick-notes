@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "experiment": "phase1_build",
+    "config_file": "configs/phase1/build.yaml",
+    "config_hash": "927c14e946dee1ac90bd8962ea48fe34828ff64f41b8209a209997815807fdff",
+    "seed": 0,
+    "git": {
+      "commit": "63892debbbf775bf6984dcfb4ac4a416915f5cfc",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T20:03:06+00:00",
+    "budget_seconds": 60.0,
+    "end_utc": "2026-12-22T20:03:06+00:00",
+    "wall_clock_seconds": 0.126,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase1_transcriptions",
+    "output": "phase1/transcriptions.json",
+    "budget_seconds": 60,
+    "variants": {
+      "project": {
+        "raw": "transcriptions/raw/project_first_reading.txt",
+        "source": "This project, from the FBI images"
+      },
+      "schmeh_2018": {
+        "raw": "transcriptions/raw/schmeh_2018.txt",
+        "source": "Klaus Schmeh, Klausis Krypto Kolumne, 2018-05-01"
+      },
+      "dcode": {
+        "raw": "transcriptions/raw/dcode.txt",
+        "source": "dCode, McCormick Cipher (undated)"
+      }
+    },
+    "adjudication": "configs/phase1/adjudication.yaml",
+    "layout": "configs/phase1/layout.yaml",
+    "disagreements": "transcriptions/disagreements.csv",
+    "frozen": "transcriptions/FROZEN.json",
+    "reconciliation_rule": "Options = the project's options plus accepted published readings. First reading = the option chosen by most of the three readers, counting only readings among the options; a tie goes to the project's first reading.\n"
+  },
+  "result": {
+    "cells": 848,
+    "cells_by_page": {
+      "page1": 406,
+      "page2": 442
+    },
+    "lines_by_page": {
+      "page1": 14,
+      "page2": 19
+    },
+    "disputed": 88,
+    "disputed_share": 0.10377358490566038,
+    "disputed_by_page": {
+      "page1": 42,
+      "page2": 46
+    },
+    "uncertain_in_project_reading": 70,
+    "disagreements_by_source": {
+      "schmeh_2018": 50,
+      "dcode": 33
+    },
+    "verdicts": {
+      "accepted": 26,
+      "already an option": 32,
+      "rejected": 24,
+      "line absent from source": 1
+    },
+    "accepted_cells": 23,
+    "rejected_cells": 24,
+    "first_readings_changed_by_reconciliation": [
+      "P1.02:1",
+      "P1.04:27",
+      "P1.05:30",
+      "P2.09:15",
+      "P2.12:6",
+      "P2.13:23",
+      "P2.16:29"
+    ],
+    "distinct_characters": 39,
+    "enclosed_regions_page2": 5,
+    "frozen_files": 6
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "frozen": "2026-12-22",
+ "rule": "Changes only by dated amendment",
+ "sha256": {
+  "transcriptions/project.json": "9f229165f33ef5083ab3ce104d6a1024a84f15852b073cb15b509c81c713dd29",
+  "transcriptions/schmeh_2018.json": "f9bfbbb8e4f4e19dc0e77fbc43fe9e4764c7b79ec6ee896690e2cec2f96a88b6",
+  "transcriptions/dcode.json": "1a54a74c9ddb9fea0967deecda4304129bd8791a3164a13529d8f92a917fda06",
+  "transcriptions/reconciled.json": "51baee217254986599ad0865c32d0874be88b3907d4e33bba786706f14ee4e16",
+  "transcriptions/layout.json": "e7abfb16680aa7813b7307e793e9d66cfa1cffe3ad96e21e780d7915bd0ce079",
+  "transcriptions/disagreements.csv": "5c833be38867f8b3f76be12ba2a283ce0e331e78eb618ae350a762811449e5e3"
+ }
+}

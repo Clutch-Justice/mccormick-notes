@@ -1,0 +1,84 @@
+variant,cell,project,options,published,kind,verdict,reason
+schmeh_2018,P1.01:6,K,K,U,outside_options,accepted,"K drawn with a rounded, U-like body"
+schmeh_2018,P1.01:9,A,A|M,M,within_options,already an option,
+schmeh_2018,P1.01:17,-,-,T,outside_options,rejected,horizontal stroke level with the other dashes in the line
+schmeh_2018,P1.01:18,M,M|A,A,within_options,already an option,
+schmeh_2018,P1.01:20,K,K,U,outside_options,accepted,same form as P1.01:6
+schmeh_2018,P1.01b:3,C,C|L,E,outside_options,rejected,no middle stroke visible
+schmeh_2018,P1.02:1,?,?|O|,,within_options,already an option,
+schmeh_2018,P1.02:2,T,T,,missing_character,rejected,T is clearly visible after the blot
+schmeh_2018,P1.02:9,T,T|I|1|/,?,illegible_in_published,rejected,a mark is visible; options already recorded
+schmeh_2018,P1.03:17,W,W|UN,U,outside_options,accepted,group is an open curve joined to an N shape; the split into characters is unclear
+schmeh_2018,P1.03:29,F,F|E,C,outside_options,rejected,stem and cross strokes visible
+schmeh_2018,P1.04:22,G,G|E|6,E,within_options,already an option,
+schmeh_2018,P1.04:26,W,W|IN,IN,within_options,already an option,
+schmeh_2018,P1.04:27,L,L,C,outside_options,accepted,L is a single curved stroke
+schmeh_2018,P1.05:4+,,,C,extra_character,rejected,only one C is visible
+schmeh_2018,P1.05:14,G,G|6|S,S,within_options,already an option,
+schmeh_2018,P1.05:30,I,I|L|Z,L,within_options,already an option,
+schmeh_2018,P1.06:4,L,L,C,outside_options,accepted,"L is a single curved stroke, touching the next character"
+schmeh_2018,P1.06:5,D,D,P,outside_options,accepted,bowl sits high on the stem
+schmeh_2018,P1.09:8,R,R,Q,outside_options,accepted,R has a closed round bowl and short tail
+schmeh_2018,P1.10:8,R,R,Q,outside_options,accepted,R has a closed round bowl and short tail
+schmeh_2018,P1.12:5,R,R|Q|A,B,outside_options,rejected,no lower bowl
+schmeh_2018,P2.01:13,E,E,,missing_character,rejected,E is clearly visible
+schmeh_2018,P2.03:2,N,N,U,outside_options,rejected,N form matches the other N shapes on the page
+schmeh_2018,P2.04:5,X,X,,missing_character,rejected,X is clearly visible
+schmeh_2018,P2.05:17,L,L,E,outside_options,rejected,"no middle stroke visible, though the area is smudged"
+schmeh_2018,P2.06:7,R,R|I|1,I,within_options,already an option,
+schmeh_2018,P2.08:5,6,6|S,S,within_options,already an option,
+schmeh_2018,P2.09:15,N,N|P,P,within_options,already an option,
+schmeh_2018,P2.09:23,R,R,K,outside_options,accepted,under the dark smudge; right side looks like a K
+schmeh_2018,P2.10:1,3,3|2|8,2,within_options,already an option,
+schmeh_2018,P2.10:18,E,E,C,outside_options,rejected,middle stroke visible
+schmeh_2018,P2.10:20+,,,B,extra_character,rejected,part of the overwritten character at P2.10:21
+schmeh_2018,P2.10:21,S,S|8|5|6,",",outside_options,accepted,"overwritten, with a stray stroke below that Schmeh writes as a comma"
+schmeh_2018,P2.10:27,3,3|5|S,5,within_options,already an option,
+schmeh_2018,P2.11:16,X,X|K,K,within_options,already an option,
+schmeh_2018,P2.12:6,L,L,C,outside_options,accepted,L is a single curved stroke
+schmeh_2018,P2.12:21,S,S,Q,outside_options,rejected,S is clear
+schmeh_2018,P2.13:16,N,N,U,outside_options,accepted,small raised character without a clear first upstroke
+schmeh_2018,P2.13:23,K,K|R|L,L,within_options,already an option,
+schmeh_2018,P2.13:33,B,B|R|W,R,within_options,already an option,
+schmeh_2018,P2.15:1,?,?|D|,D,within_options,already an option,
+schmeh_2018,P2.15:21,R,R,A,outside_options,accepted,under the smudge; bowl and crossbar cannot be told apart
+schmeh_2018,P2.15:28,R,R,E,outside_options,rejected,R bowl visible
+schmeh_2018,P2.16:20,E,E,G,outside_options,rejected,same form as the other E shapes in the line
+schmeh_2018,P2.16:25,A,A,N,outside_options,rejected,crossbar visible
+schmeh_2018,P2.16:29,','|,,within_options,already an option,
+schmeh_2018,P2.17:1,H,H,M,outside_options,rejected,order H then M is clear
+schmeh_2018,P2.17:2,M,M,H,outside_options,rejected,order H then M is clear
+schmeh_2018,P2.18,D-W-M-4HPLXDRLX,,,line_missing,line absent from source,
+dcode,P1.01b:5+,,,?,extra_character,rejected,"the source's question mark stands for the overwritten closing bracket, already a cell"
+dcode,P1.02:1,?,?|O|,,within_options,already an option,
+dcode,P1.02:21,B,B|R,R,within_options,already an option,
+dcode,P1.03:17,W,W|UN,N,outside_options,accepted,group is an open curve joined to an N shape; the split into characters is unclear
+dcode,P1.03:29,F,F|E,E,within_options,already an option,
+dcode,P1.04:27,L,L,C,outside_options,accepted,L is a single curved stroke
+dcode,P1.05:30,I,I|L|Z,L,within_options,already an option,
+dcode,P1.06:22,U,U|N|V,V,within_options,already an option,
+dcode,P2.05:2,U,U|V,V,within_options,already an option,
+dcode,P2.07:26,N,N,?,illegible_in_published,rejected,"smudged, but the N form is visible"
+dcode,P2.08:5,6,6|S,G,outside_options,accepted,closed loop with a raised top stroke
+dcode,P2.09:14,2,2,Z,outside_options,accepted,2 and Z are not reliably distinct in this hand
+dcode,P2.09:15,N,N|P,P,within_options,already an option,
+dcode,P2.09:24,N,N,M,outside_options,rejected,"one arch only, though the area is smudged"
+dcode,P2.11:11,U,U|N|J,V,outside_options,accepted,U and V are not reliably distinct in this hand
+dcode,P2.11:14,U,U,V,outside_options,accepted,U and V are not reliably distinct in this hand
+dcode,P2.11:16,X,X|K,R,outside_options,accepted,"crossing strokes fit X, K or R"
+dcode,P2.11:18,B,B|D|O,D,within_options,already an option,
+dcode,P2.12:6,L,L,C,outside_options,accepted,L is a single curved stroke
+dcode,P2.12:16,U,U,V,outside_options,accepted,U and V are not reliably distinct in this hand
+dcode,P2.13:7,5,5,S,outside_options,accepted,5 and S are not reliably distinct in this hand
+dcode,P2.13:8,2,2|Z,Z,within_options,already an option,
+dcode,P2.13:23,K,K|R|L,L,within_options,already an option,
+dcode,P2.13:29,K,K|R,R,within_options,already an option,
+dcode,P2.14:10,U,U|V,V,within_options,already an option,
+dcode,P2.15:1,?,?|D|,B,outside_options,rejected,blotted out; any letter would be a guess
+dcode,P2.15:10,1,1|I,I,within_options,already an option,
+dcode,P2.15:12,2,2,Z,outside_options,accepted,2 and Z are not reliably distinct in this hand
+dcode,P2.16:26,U,U|V,V,within_options,already an option,
+dcode,P2.16:29,','|,,within_options,already an option,
+dcode,P2.17b:8,D,D,P,outside_options,accepted,lower part of the bowl is faint
+dcode,P2.18:8,H,H,M,outside_options,accepted,crossbar dips; H or M
+dcode,P2.18:9,P,P,I,outside_options,rejected,bowl visible
