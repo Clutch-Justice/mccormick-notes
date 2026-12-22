@@ -9,6 +9,7 @@
 - {P0-3} files were copied unmodified from Project Zodiac at commit `38ce2c3`. Files that differ from the recorded hashes: {P0-4}.
 - Project Zodiac's own tests on those copies: {P0-5} passed, {P0-6} failed, {P0-7} skipped (it needs published Zodiac files that are not redistributed).
 - **The inherited solver runs over letters, digits and punctuation, but it is not ready to use.** On short synthetic ciphers it scored at least as well as the hidden truth in {P0-11} of {P0-10} one-to-one ciphers (exact interval {P0-12} to {P0-13}) and {P0-15} of {P0-14} ciphers with several symbols per character ({P0-16} to {P0-17}). The protocol's solver gate asks for ninety percent.
+- The principal investigator's Mac and a GitHub runner gave identical results: {P0-21} ({P0-19} replicates compared, {P0-20} different).
 
 ## What this does not show
 
@@ -17,7 +18,7 @@
 
 ## Cost
 
-The pilot projected {P0-8} CPU-seconds including a safety margin; the self-test used {P0-9}. The pilot timed one solve at a time, while the self-test ran several at once, which is slower per solve. Later pilots must be timed at full load.
+The pilot projected {P0-8} CPU-seconds including a safety margin; the self-test used {P0-9}. The pilot timed one solve at a time, while the self-test ran several at once, which is slower per solve. On GitHub the same work used {P0-22}. Later pilots must be timed at full load.
 
 ## Guards in place
 

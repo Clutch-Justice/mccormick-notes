@@ -6,10 +6,8 @@
 ## Done
 - Protocol written (CLAUDE.md v1, Dec 10) and updated with Project Zodiac lessons (v2, Dec 22).
 - Phase 0 (Dec 22): environment, vendored Project Zodiac code with hashes, wide-alphabet adaptation, CI guard, two GitHub Actions workflows, tests. Report: `reports/phase0_setup.md`; numbers: `reports/claims_ledger.csv`.
+- Mac-versus-runner check (CLAUDE.md section 1A) done Dec 22: identical results (`results/phase0/selftest_parity.json`). The separate `tests` workflow has not been run on GitHub.
 - The notes were not read or analyzed in Phase 0.
-
-## Still open from Phase 0
-- The workflows have not run on GitHub: nothing has been pushed. The Mac-versus-runner check (CLAUDE.md section 1A) is built but not done. To do it: push `main` and `run/phase0-selftest`, then `make phase0-parity`.
 
 ## Waiting on
 - Origin (URL and retrieval date) of the two image files placed in `sources/` on Dec 22. They are git-ignored until Phase 1 confirms they are FBI releases and in the public domain.
