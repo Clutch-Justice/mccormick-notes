@@ -9,8 +9,8 @@
 - Mac-versus-runner check (CLAUDE.md section 1A) done Dec 22: identical results (`results/phase0/selftest_parity.json`). The separate `tests` workflow has not been run on GitHub.
 - The notes were not read or analyzed in Phase 0.
 
-## Waiting on
-- Origin (URL and retrieval date) of the two image files placed in `sources/` on Dec 22. They are git-ignored until Phase 1 confirms they are FBI releases and in the public domain.
+## Sources
+- Both images in `sources/` are from the FBI website, as stated by the principal investigator on Dec 22. By their decision, no URL is recorded; do not ask again. In Phase 1, record this with each file's sha256 in `sources/SOURCES.md`.
 
 ## Carry forward
 - Solver: Project Zodiac's search settings do not carry over to a letters+digits+punctuation alphabet. On short synthetic text the search often misses the truth. It must be strengthened before the solver gate (one option: add moves that swap two symbols).
