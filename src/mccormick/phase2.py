@@ -18,7 +18,9 @@ TOP = 100
 def load_plan() -> Dict:
     if sha256_file(PLAN) != PLAN_SHA256:
         raise RuntimeError("the frozen Phase 2 plan changed; use a dated amendment")
-    return load_config(PLAN)
+    plan = load_config(PLAN)
+    plan["date"] = str(plan["date"])      # YAML reads it as a date, which JSON cannot store
+    return plan
 
 
 def readings(plan: Dict) -> List[Tuple[str, List[Tuple[str, str]]]]:

@@ -145,3 +145,8 @@ def test_units_are_reproducible_and_within_a_kind_files_are_distinct():
     assert a == b
     n = len(F.files("positive", F.brown_words(PLAN["corpus"]["file"], PLAN["corpus"]["sha256"])))
     assert n >= PLAN["power_gate"]["positives_per_kind"]
+
+
+def test_plan_can_be_stored_in_a_result_file():
+    import json
+    json.dumps(PLAN)
