@@ -17,3 +17,7 @@ P0-15,OBSERVATION,Homophonic ciphers where the search scored at least as well as
 P0-16,OBSERVATION,"Lower 95% limit, homophonic",0%,results/phase0/selftest_mac/merged.json,"[""summary"", ""homophonic"", ""ci95_low""]",,phase0_selftest_merge,configs/phase0/selftest.yaml,bca4cdae35de,reports/phase0_setup.md
 P0-17,OBSERVATION,"Upper 95% limit, homophonic",14.2%,results/phase0/selftest_mac/merged.json,"[""summary"", ""homophonic"", ""ci95_high""]",,phase0_selftest_merge,configs/phase0/selftest.yaml,bca4cdae35de,reports/phase0_setup.md
 P0-18,OBSERVATION,Configurations run against the real notes so far,0,registers/trial_ledger.csv,,,append-only register,,,reports/phase0_setup.md
+P0-19,OBSERVATION,Self-test replicates compared between the Mac and a GitHub runner,72,results/phase0/selftest_parity.json,"[""replicates""]",,phase0_selftest_compare,configs/phase0/selftest.yaml,bde0c6a1f463,reports/phase0_setup.md
+P0-20,OBSERVATION,Replicates that differed between the machines,0,results/phase0/selftest_parity.json,"[""different""]",len,phase0_selftest_compare,configs/phase0/selftest.yaml,bde0c6a1f463,reports/phase0_setup.md
+P0-21,OBSERVATION,"Same commit, same model and no differing replicate",yes,results/phase0/selftest_parity.json,"[""identical""]",,phase0_selftest_compare,configs/phase0/selftest.yaml,bde0c6a1f463,reports/phase0_setup.md
+P0-22,OBSERVATION,CPU seconds the self-test used on GitHub,153,results/phase0/selftest_actions/merged.json,"[""cpu_seconds""]",,phase0_selftest_merge,configs/phase0/selftest.yaml,bca4cdae35de,reports/phase0_setup.md

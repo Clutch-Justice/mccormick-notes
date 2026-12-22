@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase0_report",
     "config_file": "configs/phase0/report.yaml",
-    "config_hash": "044b4d095a77c1efe9910b7e60101bac595c638fa9de9a09aabef1186d9e142a",
+    "config_hash": "d9cb8fa462981e46ad923f3639636960ad46795fd59fa0259ade6ac6206bd73b",
     "seed": 0,
     "git": {
-      "commit": "005eb61d5db6bf3e5e8ccea9dc49b7688c6229e7",
+      "commit": "3b406d62c4c13b4d26c12cbf9b0a6f1a092793e5",
       "dirty": false
     },
-    "start_utc": "2026-12-22T19:45:23+00:00",
+    "start_utc": "2026-12-22T19:54:18+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-22T19:45:23+00:00",
-    "wall_clock_seconds": 0.038,
+    "end_utc": "2026-12-22T19:54:18+00:00",
+    "wall_clock_seconds": 0.045,
     "status": "complete"
   },
   "config": {
@@ -225,11 +225,52 @@
           ]
         },
         "fmt": "int"
+      },
+      {
+        "id": "P0-19",
+        "label": "OBSERVATION",
+        "statement": "Self-test replicates compared between the Mac and a GitHub runner",
+        "file": "results/phase0/selftest_parity.json",
+        "path": [
+          "replicates"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P0-20",
+        "label": "OBSERVATION",
+        "statement": "Replicates that differed between the machines",
+        "file": "results/phase0/selftest_parity.json",
+        "path": [
+          "different"
+        ],
+        "reduce": "len",
+        "fmt": "int"
+      },
+      {
+        "id": "P0-21",
+        "label": "OBSERVATION",
+        "statement": "Same commit, same model and no differing replicate",
+        "file": "results/phase0/selftest_parity.json",
+        "path": [
+          "identical"
+        ],
+        "fmt": "yesno"
+      },
+      {
+        "id": "P0-22",
+        "label": "OBSERVATION",
+        "statement": "CPU seconds the self-test used on GitHub",
+        "file": "results/phase0/selftest_actions/merged.json",
+        "path": [
+          "cpu_seconds"
+        ],
+        "fmt": "g3"
       }
     ]
   },
   "result": {
-    "claims": 18,
+    "claims": 22,
     "unused": []
   }
 }

@@ -9,6 +9,7 @@
 - 39 files were copied unmodified from Project Zodiac at commit `38ce2c3`. Files that differ from the recorded hashes: 0.
 - Project Zodiac's own tests on those copies: 97 passed, 0 failed, 1 skipped (it needs published Zodiac files that are not redistributed).
 - **The inherited solver runs over letters, digits and punctuation, but it is not ready to use.** On short synthetic ciphers it scored at least as well as the hidden truth in 10 of 24 one-to-one ciphers (exact interval 22.1% to 63.4%) and 0 of 24 ciphers with several symbols per character (0% to 14.2%). The protocol's solver gate asks for ninety percent.
+- The principal investigator's Mac and a GitHub runner gave identical results: yes (72 replicates compared, 0 different).
 
 ## What this does not show
 
@@ -17,7 +18,7 @@
 
 ## Cost
 
-The pilot projected 142 CPU-seconds including a safety margin; the self-test used 353. The pilot timed one solve at a time, while the self-test ran several at once, which is slower per solve. Later pilots must be timed at full load.
+The pilot projected 142 CPU-seconds including a safety margin; the self-test used 353. The pilot timed one solve at a time, while the self-test ran several at once, which is slower per solve. On GitHub the same work used 153. Later pilots must be timed at full load.
 
 ## Guards in place
 
