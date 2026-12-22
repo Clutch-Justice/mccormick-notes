@@ -1,0 +1,8 @@
+experiment: phase0_vendor_check
+output: phase0/vendor_check.json
+budget_seconds: 300
+# Zodiac's own tests, in groups that run side by side
+groups:
+  - [test_harness.py, test_glyphs.py, test_infotheory.py, test_phase9.py, test_amend4_lib.py]
+  - [test_stats.py, test_phase5_lib.py]
+  - [test_phase2_lib.py]

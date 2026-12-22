@@ -1,0 +1,45 @@
+PY := .venv/bin/python
+# Python 3.12 or newer. Override with `make setup BASE_PY=/path/to/python3.x`.
+BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
+SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
+
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report
+
+setup:
+	$(BASE_PY) -m venv .venv
+	$(PY) -m pip install --no-deps -r requirements.txt
+	$(PY) -m pip check
+	$(MAKE) check-python
+
+check-python:
+	@$(PY) -c "import sys; assert sys.version_info >= (3, 12), f'need Python >= 3.12, got {sys.version}'; print('Python', sys.version.split()[0], 'OK')"
+
+test: check-python
+	$(PY) -m pytest -q tests
+
+# Zodiac's own tests on the vendored copies, plus hash checks
+vendor-check:
+	$(PY) experiments/phase0_vendor_check.py --seed 0 --config configs/phase0/vendor_check.yaml
+
+env:
+	$(PY) experiments/env_record.py --seed 0 --config configs/phase0/env_record.yaml
+
+# Time a small pilot, project the cost, and write the Actions matrix. Stops if over budget.
+plan:
+	$(PY) experiments/phase0_selftest.py --mode pilot --seed 2026122301 --config configs/phase0/plan.yaml
+
+# Local copy of the control self-test (3 workers), then the report. Appends to the ledger, so it runs once per checkout.
+phase0: test vendor-check env
+	rm -rf results/phase0/selftest_mac/chunks
+	for k in monoalphabetic homophonic decoy_C1m; do $(PY) $(SELFTEST) --mode chunk --kind $$k --n-jobs 3 || exit 1; done
+	$(PY) $(SELFTEST) --mode merge
+	$(MAKE) report
+
+# After run/phase0-selftest has finished on GitHub: fetch its results branch and compare with this machine.
+phase0-parity:
+	git fetch origin results/phase0-selftest
+	git archive FETCH_HEAD results/phase0/selftest_actions | tar -x
+	$(PY) $(SELFTEST) --mode compare
+
+report:
+	$(PY) experiments/phase0_report.py --seed 0 --config configs/phase0/report.yaml

@@ -7,3 +7,9 @@ venv/
 .env
 .DS_Store
 .ipynb_checkpoints/
+.pytest_cache/
+
+# Images of the notes stay local until Phase 1 confirms their origin and public-domain status in sources/SOURCES.md
+sources/*.jpg
+sources/*.jpeg
+sources/*.png

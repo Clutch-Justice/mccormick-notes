@@ -1,0 +1,24 @@
+experiment: phase0_report
+output: phase0/report_run.json
+template: configs/phase0/templates/phase0_setup.md
+report: reports/phase0_setup.md
+claims_ledger: reports/claims_ledger.csv
+claims:
+  - {id: P0-1, label: OBSERVATION, statement: "Python version used", file: results/phase0/environment.json, path: [python_version], fmt: raw}
+  - {id: P0-2, label: OBSERVATION, statement: "Installed packages equal the pinned list", file: results/phase0/environment.json, path: [requirements_match_freeze], fmt: yesno}
+  - {id: P0-3, label: OBSERVATION, statement: "Files vendored from Project Zodiac", file: results/phase0/vendor_check.json, path: [manifest, files], fmt: int}
+  - {id: P0-4, label: OBSERVATION, statement: "Vendored files that differ from the manifest", file: results/phase0/vendor_check.json, path: [manifest, problems], reduce: len, fmt: int}
+  - {id: P0-5, label: OBSERVATION, statement: "Zodiac tests passed here", file: results/phase0/vendor_check.json, path: [tests, passed], fmt: int}
+  - {id: P0-6, label: OBSERVATION, statement: "Zodiac tests failed here (failures)", file: results/phase0/vendor_check.json, path: [tests, failures], fmt: int}
+  - {id: P0-7, label: OBSERVATION, statement: "Zodiac tests skipped here", file: results/phase0/vendor_check.json, path: [tests, skipped], fmt: int}
+  - {id: P0-8, label: OBSERVATION, statement: "Projected CPU seconds for the self-test, with safety factor", file: results/phase0/plan.json, path: [projected_cpu_seconds], fmt: g3}
+  - {id: P0-9, label: OBSERVATION, statement: "CPU seconds the self-test used on the Mac", file: results/phase0/selftest_mac/merged.json, path: [cpu_seconds], fmt: g3}
+  - {id: P0-10, label: OBSERVATION, statement: "Synthetic one-to-one ciphers solved", file: results/phase0/selftest_mac/merged.json, path: [summary, monoalphabetic, n], fmt: int}
+  - {id: P0-11, label: OBSERVATION, statement: "One-to-one ciphers where the search scored at least as well as the truth", file: results/phase0/selftest_mac/merged.json, path: [summary, monoalphabetic, reached_truth], fmt: int}
+  - {id: P0-12, label: OBSERVATION, statement: "Lower 95% limit, one-to-one", file: results/phase0/selftest_mac/merged.json, path: [summary, monoalphabetic, ci95_low], fmt: pct}
+  - {id: P0-13, label: OBSERVATION, statement: "Upper 95% limit, one-to-one", file: results/phase0/selftest_mac/merged.json, path: [summary, monoalphabetic, ci95_high], fmt: pct}
+  - {id: P0-14, label: OBSERVATION, statement: "Synthetic homophonic ciphers solved", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, n], fmt: int}
+  - {id: P0-15, label: OBSERVATION, statement: "Homophonic ciphers where the search scored at least as well as the truth", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, reached_truth], fmt: int}
+  - {id: P0-16, label: OBSERVATION, statement: "Lower 95% limit, homophonic", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, ci95_low], fmt: pct}
+  - {id: P0-17, label: OBSERVATION, statement: "Upper 95% limit, homophonic", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, ci95_high], fmt: pct}
+  - {id: P0-18, label: OBSERVATION, statement: "Configurations run against the real notes so far", file: registers/trial_ledger.csv, csv: {count_where: [counts_toward_denominator, "1"]}, fmt: int}

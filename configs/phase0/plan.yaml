@@ -1,0 +1,9 @@
+experiment: phase0_plan
+output: phase0/plan.json
+selftest_config: configs/phase0/selftest.yaml
+pilot_replicates: 2
+workers: 3
+local_cpu_budget_seconds: 600
+max_job_hours: 0.005      # deliberately tiny so the self-test exercises a real multi-job matrix
+safety_factor: 1.5
+matrix_output: configs/ci/phase0_matrix.json

@@ -1,0 +1,205 @@
+{
+ "repository": "https://github.com/Clutch-Justice/project-zodiac",
+ "commit": "38ce2c36910bd6b16fe0e21642e538af76e5bad2",
+ "license": "MIT",
+ "excluded": {
+  "tests/test_transcriptions.py": "tests Zodiac transcription data that is not vendored"
+ },
+ "files": [
+  {
+   "path": ".github/workflows/amend4-power.yml",
+   "sha256": "089c70c640f75391da9a4bea3d27937961fd0f70bb38c3775da1d795b2e7f62b",
+   "git_blob": "7581d7db9022cd0d486ceceec0874beb8531ebae"
+  },
+  {
+   "path": "LICENSE",
+   "sha256": "b8c7d523912e74b7feab93ef0f7995928e26b2243c85f332ccd99597f00136c7",
+   "git_blob": "580d5f38eb2ffb94578ca7c8aa0262421128af6e"
+  },
+  {
+   "path": "Makefile",
+   "sha256": "d2e4c89547060281ae867d5d1006ae0ac391531a2d4892456224b00674b2b8b0",
+   "git_blob": "fd85f9d59088745dfaf6c8ad57861d4e069b701f"
+  },
+  {
+   "path": "configs/prereg/amendment4_radians.yaml",
+   "sha256": "2759ea389825c6b3510c90c2dfff2c00a9f18513372d1a0254af6dbed7a25e56",
+   "git_blob": "1537fab5a4c9af59c984c1cc9d5dbb7d59a68e74"
+  },
+  {
+   "path": "configs/prereg/phase5.yaml",
+   "sha256": "37fc3689158f1ec8ff95adbc108407235b277f874259be01913de86b21d63e13",
+   "git_blob": "3dfb11b123e01b122a9b6d2d7ce18d05ab94cc7d"
+  },
+  {
+   "path": "configs/prereg/phase5_amendment1.yaml",
+   "sha256": "679a921db28da0f854a156cb53062b48ab356fef9c735ed0095baa8c2142e995",
+   "git_blob": "eb851990e76cd48d02408aa48bcf3c17c8f073a6"
+  },
+  {
+   "path": "configs/prereg/phase5_amendment2.yaml",
+   "sha256": "5009115bd73465d5b00106605eb89320897d2461739647eec7d4a8171a02b9cc",
+   "git_blob": "b70a2fa6cf02629f27d4015eecd96e5ac5409207"
+  },
+  {
+   "path": "configs/prereg/phase5_amendment3.yaml",
+   "sha256": "7add18522458f4f7a3815ff99714b58e212d2fb644461f5926ce0b0395625b81",
+   "git_blob": "3894a05824b50ef65b974aa377550bf072d45b94"
+  },
+  {
+   "path": "experiments/amend4_power_intervals.py",
+   "sha256": "a071d64260dcf2496f998423e4e08f17fe06a144f4e5964d827294a93d4c8972",
+   "git_blob": "cec5433879541396c0f940a7bfbc9ef45b822ff2"
+  },
+  {
+   "path": "experiments/amend4_step2.py",
+   "sha256": "cf11340bb1f4263ed0d8c2ec8417414fce6af5034efefc3b4e2310be5789aecd",
+   "git_blob": "2a02c4411bc2fdb5c4c689f99eccd02d4225505a"
+  },
+  {
+   "path": "experiments/ci_prepare_inputs.py",
+   "sha256": "c80a146577fdf08f4b03318ef24a4ca8ab34ca5afc110a2660025763b46f5272",
+   "git_blob": "3823ad35463f2faa4d79e28de408781087657b16"
+  },
+  {
+   "path": "experiments/env_record.py",
+   "sha256": "4ff0f04a5ea1a2987fadca065fd0f48aadfe9b792aebc9a3133889d891cf8f40",
+   "git_blob": "6bef1b70512d6a4b94a04a6c523d7d54ace72e92"
+  },
+  {
+   "path": "experiments/phase5_actions_plan.py",
+   "sha256": "14c8dc829d12c0fd99cadff72759831f6b72a5c818063e58ed2a7477437d90df",
+   "git_blob": "6d96acced8ad862d4ef63b2612789effe388dfbe"
+  },
+  {
+   "path": "experiments/phase5_targets.py",
+   "sha256": "23a441402e01a9cd21acedb1e67be8bcd3ee529bb89ca064a89e177afaf94102",
+   "git_blob": "4bf8ad41ed90fdd9946bcf6f72be72eb25d969e4"
+  },
+  {
+   "path": "experiments/phase9_report.py",
+   "sha256": "e179aadc821b03f80a2880d176b1715fd85bcb01f0be9aacdd537d15e344a46f",
+   "git_blob": "d3b03ea480f20461fb36fa39046163032d7ad068"
+  },
+  {
+   "path": "requirements.txt",
+   "sha256": "8563afd56427fab986918d17f3ababf240f69b570f3bd1f24799fd4d959504c2",
+   "git_blob": "30205cbf1b335ad79494ceb786cc09cff32ce223"
+  },
+  {
+   "path": "src/zodiac/__init__.py",
+   "sha256": "4a6968e3f333fc186b205c990bd267df62680526d01f500ea942377284f9f736",
+   "git_blob": "70a8b0a313340b5b59c60e737ae314aa51e8d883"
+  },
+  {
+   "path": "src/zodiac/amend4.py",
+   "sha256": "326499eadde6a6a8b363f43cbf226f64a0b74e844a8a412ea57fbeb3b82ee790",
+   "git_blob": "fea9ca82f1da90d88cb7e66e0395847293ffacd2"
+  },
+  {
+   "path": "src/zodiac/blind.py",
+   "sha256": "61dfb4be8f5fdb3712c64f3bf5a8bc7630c45c96d4cefa6ab3e2240d98428cfb",
+   "git_blob": "03732da4c23ebbc27ca315c8fef6b232184910c9"
+  },
+  {
+   "path": "src/zodiac/controls.py",
+   "sha256": "f6672576de11007c57a1472af4d4135a1d8d0ce93ae418918cec7a9c6b030d4b",
+   "git_blob": "ccc0261072506b1a6f82861053552ab770866244"
+  },
+  {
+   "path": "src/zodiac/glyphs.py",
+   "sha256": "d4bb58caff48bd2507804e52541ba20b7004e00a6c407ae77b53eab22e54f6b0",
+   "git_blob": "01133247d11099a705b08050e3cfd201958e66b1"
+  },
+  {
+   "path": "src/zodiac/habits.py",
+   "sha256": "780fd5631094b55d7226953c576ab3f722eb4bb6d50c0cf8a34b9d033bff6fb3",
+   "git_blob": "b558aeececffeb290977edda75c4e2fee2afe278"
+  },
+  {
+   "path": "src/zodiac/infotheory.py",
+   "sha256": "947f29bc1b893dc15a83453c5325f664e1092e00f9a2099ae625a32f832a1b7b",
+   "git_blob": "11c4ce8a1ae593a594ab465df4ab39940b7f5e26"
+  },
+  {
+   "path": "src/zodiac/ledger.py",
+   "sha256": "6b6212c6d49fe8ba78135bf97327ce0d56c2ef00ca9d503604be66af693fc14a",
+   "git_blob": "d59ab0e8fb63694653cc409f4fbde70f9122b544"
+  },
+  {
+   "path": "src/zodiac/lm.py",
+   "sha256": "3e8fc2fc8e63b64911de3198f7dde4aa38a04897d6d66a1aedc9db724115f68d",
+   "git_blob": "926b8bbe452dc6888490538fa637c20a6c803761"
+  },
+  {
+   "path": "src/zodiac/phase5.py",
+   "sha256": "63f57d6b257250aa01f883a9e6e1730577c50f8c44053e9d8b9d68429129b6f9",
+   "git_blob": "7fc2b1a1ed7a0cc426092b8674e247880ca7c838"
+  },
+  {
+   "path": "src/zodiac/phase9.py",
+   "sha256": "cc4843c25f2163fb2b38439279e90a13bc3cae5a7b21b89a167da2f5b7c4a336",
+   "git_blob": "51a62e8fec406bff8119681f0e73176fcb0c7d23"
+  },
+  {
+   "path": "src/zodiac/runmeta.py",
+   "sha256": "9b08adf02647c1a7f72525defc6b18b14a1a25bc684043eec66b838fe7f6b991",
+   "git_blob": "797471a83b632d7b6afd22cf8d60bc0b56c9daa0"
+  },
+  {
+   "path": "src/zodiac/solver.py",
+   "sha256": "63cb0b3da5b0fabb8b08ad793e7dca451192fe05b45c02acbd8ac45f9115577a",
+   "git_blob": "27a88052225b1ed86d269e2e81a077cef4df7e5a"
+  },
+  {
+   "path": "src/zodiac/stats.py",
+   "sha256": "be820fff9b617b2076f256aa180c452758b595741311ee781201a7dd8ee4f636",
+   "git_blob": "525443795d968771cd0b0f1f20e6ff2103993e7b"
+  },
+  {
+   "path": "src/zodiac/transposition.py",
+   "sha256": "788413c5acb514dfb7de5b4999f78e16e6becaacbe38dcab04888ed948a22526",
+   "git_blob": "0a7602666deb84719b91edacbd1a8d9876522783"
+  },
+  {
+   "path": "tests/test_amend4_lib.py",
+   "sha256": "ed67d023e4b48bf61d51517424c9d7f4092bd92cfefd5e33f026dd30f1442322",
+   "git_blob": "3f5a68904a7bbc257d7139c99bff294bcbe4e87b"
+  },
+  {
+   "path": "tests/test_glyphs.py",
+   "sha256": "dd037c17705d1e981904c22902ee7a2848e2a11f35735addb61c945e4067cb2e",
+   "git_blob": "1abe6a580fe19e1cde911a216bc3a2ff587e46d5"
+  },
+  {
+   "path": "tests/test_harness.py",
+   "sha256": "54fd4cc0a000535ee6c47c46fcd367b44ced1e41be1560acb65d8cc4f876bbfa",
+   "git_blob": "0d7f4c966868526de0d1db711e8064d056277a5d"
+  },
+  {
+   "path": "tests/test_infotheory.py",
+   "sha256": "1352a258dc0ff55ec74e02c8555b1bf21793971dc6fd0c1b419af07e7e1f130e",
+   "git_blob": "76ee969fe238a545dc5719ca151e09b650ce0767"
+  },
+  {
+   "path": "tests/test_phase2_lib.py",
+   "sha256": "aa41da1518178955dc40a0756419c96d7832560d77444081bdd6d11f315e6176",
+   "git_blob": "98849355abba12f6a40e0c09967fd046d7faab09"
+  },
+  {
+   "path": "tests/test_phase5_lib.py",
+   "sha256": "5eac9b7cde1a60b3ab04569d4c27249b7bae7ea398f2c6e31de08209e233d90e",
+   "git_blob": "df375c32ccbe44d090fe133b664e6acd8d58c12b"
+  },
+  {
+   "path": "tests/test_phase9.py",
+   "sha256": "3306c6137ca07b9667b6772a2376d5946f0347bd75770322472441d0a0f98b39",
+   "git_blob": "b1e990835e07acd92829cb8478e34a5b608957bb"
+  },
+  {
+   "path": "tests/test_stats.py",
+   "sha256": "7f949326d8d399f2003dcfccb5fb10049744cdacf5b39a6889b8a902a44d8fe7",
+   "git_blob": "64d6eee9a79fabc086f165fa88d87df2dbe99885"
+  }
+ ]
+}

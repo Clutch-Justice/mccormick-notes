@@ -1,0 +1,19 @@
+# Unit tests and vendored-file check. Runs only when run/tests is pushed. Never runs a target script.
+name: tests
+on:
+  push:
+    branches: [run/tests]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - run: python -m pytest -q tests
+      - run: python experiments/phase0_vendor_check.py --seed 0 --config configs/phase0/vendor_check.yaml

@@ -1,0 +1,5 @@
+experiment: env_record
+output: phase0/environment.json
+budget_seconds: 60
+notes:
+  - "Pins follow Project Zodiac's requirements.txt at the vendored commit, minus nltk, textblob and their dependencies, which this repository does not use."

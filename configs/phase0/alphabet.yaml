@@ -1,0 +1,5 @@
+# PROVISIONAL alphabet for building and testing code only. It was chosen without reading the notes. The real character
+# set is fixed by the Phase 1 transcription and frozen in the Phase 4 preregistration.
+letters: "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+digits: "0123456789"
+punctuation: "()-/.,:'&$#+"

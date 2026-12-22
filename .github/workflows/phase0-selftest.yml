@@ -1,0 +1,63 @@
+# Phase 0 self-test on synthetic text: plan -> matrix of chunks -> merge -> results branch. Runs only when
+# run/phase0-selftest is pushed. Template for later control runs. Never runs a target script.
+# Every replicate is seeded by (seed, kind, replicate), so the merged result does not depend on the split.
+name: phase0-selftest
+on:
+  push:
+    branches: [run/phase0-selftest]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(python3 -c 'import json;print(json.dumps(json.load(open("configs/ci/phase0_matrix.json"))))')" >> "$GITHUB_OUTPUT"
+  chunk:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - run: python experiments/phase0_selftest.py --mode chunk --seed 2026122301 --config configs/phase0/selftest.yaml --kind "${{ matrix.kind }}" --part ${{ matrix.part }} --parts ${{ matrix.parts }} --n-jobs 4 --dir results/phase0/selftest_actions
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.kind }}-${{ matrix.part }}
+          path: results/phase0/selftest_actions/chunks/
+          retention-days: 90
+  merge:
+    needs: [chunk]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: results/phase0/selftest_actions/chunks
+      - run: python experiments/phase0_selftest.py --mode merge --seed 2026122301 --config configs/phase0/selftest.yaml --dir results/phase0/selftest_actions
+      - name: Push results branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B results/phase0-selftest
+          git add -f results/phase0/selftest_actions
+          git commit -m "Actions: phase 0 self-test (run ${{ github.run_id }}, commit ${{ github.sha }})"
+          git push -f origin results/phase0-selftest

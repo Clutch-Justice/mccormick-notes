@@ -1,0 +1,11 @@
+# Plumbing check on synthetic text: does the vendored solver run over a letters+digits+punctuation alphabet, do results
+# stay the same however the work is split, and do the Mac and a GitHub runner agree? NOT a solver gate or power gate.
+experiment: phase0_selftest
+budget_seconds: 600
+seed: 2026122301
+alphabet: configs/phase0/alphabet.yaml
+line_lengths: [16, 9, 21, 12, 7, 15]   # invented; not taken from the notes
+model: {order: 3, train_seed: 11, train_lines: 6000, test_seed: 12}
+homophones: [60, 90]
+solver: {restarts: 24, sweeps: 300, tau_start_per_letter: 0.05, tau_end_per_letter: 0.0025}
+replicates: {monoalphabetic: 24, homophonic: 24, decoy_C1m: 24}
