@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -43,3 +43,8 @@ phase0-parity:
 
 report:
 	$(PY) experiments/phase0_report.py --seed 0 --config configs/phase0/report.yaml
+
+# Phase 1: build and freeze the transcription variants, then the report.
+phase1: test
+	$(PY) experiments/phase1_build.py --seed 0 --config configs/phase1/build.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase1/report.yaml

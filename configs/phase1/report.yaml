@@ -1,0 +1,21 @@
+experiment: phase1_report
+output: phase1/report_run.json
+template: configs/phase1/templates/phase1_evidence.md
+report: reports/phase1_evidence.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs: [configs/phase0/report.yaml, configs/phase1/report.yaml]   # every phase report so far, in order
+claims:
+  - {id: P1-1, label: OBSERVATION, statement: "Characters transcribed, both pages", file: results/phase1/transcriptions.json, path: [cells], fmt: int}
+  - {id: P1-2, label: OBSERVATION, statement: "Characters on page 1", file: results/phase1/transcriptions.json, path: [cells_by_page, page1], fmt: int}
+  - {id: P1-3, label: OBSERVATION, statement: "Characters on page 2", file: results/phase1/transcriptions.json, path: [cells_by_page, page2], fmt: int}
+  - {id: P1-4, label: OBSERVATION, statement: "Characters with more than one defensible reading", file: results/phase1/transcriptions.json, path: [disputed], fmt: int}
+  - {id: P1-5, label: OBSERVATION, statement: "Share of characters with more than one defensible reading", file: results/phase1/transcriptions.json, path: [disputed_share], fmt: pct}
+  - {id: P1-6, label: OBSERVATION, statement: "Characters marked uncertain in the first reading", file: results/phase1/transcriptions.json, path: [uncertain_in_project_reading], fmt: int}
+  - {id: P1-7, label: OBSERVATION, statement: "Differences between Schmeh and the project's first readings", file: results/phase1/transcriptions.json, path: [disagreements_by_source, schmeh_2018], fmt: int}
+  - {id: P1-8, label: OBSERVATION, statement: "Differences between dCode and the project's first readings", file: results/phase1/transcriptions.json, path: [disagreements_by_source, dcode], fmt: int}
+  - {id: P1-9, label: OBSERVATION, statement: "Characters where a published reading was added as defensible", file: results/phase1/transcriptions.json, path: [accepted_cells], fmt: int}
+  - {id: P1-10, label: OBSERVATION, statement: "Positions where published readings were rejected on the image", file: results/phase1/transcriptions.json, path: [rejected_cells], fmt: int}
+  - {id: P1-11, label: OBSERVATION, statement: "First readings changed by reconciliation", file: results/phase1/transcriptions.json, path: [first_readings_changed_by_reconciliation], reduce: len, fmt: int}
+  - {id: P1-12, label: OBSERVATION, statement: "Hand-drawn enclosed regions on page 2", file: results/phase1/transcriptions.json, path: [enclosed_regions_page2], fmt: int}
+  - {id: P1-13, label: OBSERVATION, statement: "Disputed characters on page 1", file: results/phase1/transcriptions.json, path: [disputed_by_page, page1], fmt: int}
+  - {id: P1-14, label: OBSERVATION, statement: "Disputed characters on page 2", file: results/phase1/transcriptions.json, path: [disputed_by_page, page2], fmt: int}

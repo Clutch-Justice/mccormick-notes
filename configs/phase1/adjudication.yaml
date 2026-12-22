@@ -1,0 +1,52 @@
+# Published readings that fell outside the project's own options, checked against the enlarged images (2026-12-22, by
+# the same AI reader who made the project reading). accept = added to the options in the reconciled variant.
+# Judged on shape only; no reading of meaning was used. A second, human check of this file is recommended.
+accept:
+  - {cell: "P1.01:6", add: [U], why: "K drawn with a rounded, U-like body"}
+  - {cell: "P1.01:20", add: [U], why: "same form as P1.01:6"}
+  - {cell: "P1.03:17", add: [U, N], why: "group is an open curve joined to an N shape; the split into characters is unclear"}
+  - {cell: "P1.04:27", add: [C], why: "L is a single curved stroke"}
+  - {cell: "P1.06:4", add: [C], why: "L is a single curved stroke, touching the next character"}
+  - {cell: "P1.06:5", add: [P], why: "bowl sits high on the stem"}
+  - {cell: "P1.09:8", add: [Q], why: "R has a closed round bowl and short tail"}
+  - {cell: "P1.10:8", add: [Q], why: "R has a closed round bowl and short tail"}
+  - {cell: "P2.08:5", add: [G], why: "closed loop with a raised top stroke"}
+  - {cell: "P2.09:14", add: [Z], why: "2 and Z are not reliably distinct in this hand"}
+  - {cell: "P2.09:23", add: [K], why: "under the dark smudge; right side looks like a K"}
+  - {cell: "P2.10:21", add: [B], why: "overwritten, with a stray stroke below that Schmeh writes as a comma"}
+  - {cell: "P2.11:11", add: [V], why: "U and V are not reliably distinct in this hand"}
+  - {cell: "P2.11:14", add: [V], why: "U and V are not reliably distinct in this hand"}
+  - {cell: "P2.11:16", add: [R], why: "crossing strokes fit X, K or R"}
+  - {cell: "P2.12:6", add: [C], why: "L is a single curved stroke"}
+  - {cell: "P2.12:16", add: [V], why: "U and V are not reliably distinct in this hand"}
+  - {cell: "P2.13:7", add: [S], why: "5 and S are not reliably distinct in this hand"}
+  - {cell: "P2.13:16", add: [U], why: "small raised character without a clear first upstroke"}
+  - {cell: "P2.15:12", add: [Z], why: "2 and Z are not reliably distinct in this hand"}
+  - {cell: "P2.15:21", add: [A], why: "under the smudge; bowl and crossbar cannot be told apart"}
+  - {cell: "P2.17b:8", add: [P], why: "lower part of the bowl is faint"}
+  - {cell: "P2.18:8", add: [M], why: "crossbar dips; H or M"}
+reject:
+  - {cell: "P1.01:17", why: "horizontal stroke level with the other dashes in the line"}
+  - {cell: "P1.01b:3", why: "no middle stroke visible"}
+  - {cell: "P1.01b:5+", why: "the source's question mark stands for the overwritten closing bracket, already a cell"}
+  - {cell: "P1.02:2", why: "T is clearly visible after the blot"}
+  - {cell: "P1.02:9", why: "a mark is visible; options already recorded"}
+  - {cell: "P1.03:29", why: "stem and cross strokes visible"}
+  - {cell: "P1.05:4+", why: "only one C is visible"}
+  - {cell: "P1.12:5", why: "no lower bowl"}
+  - {cell: "P2.01:13", why: "E is clearly visible"}
+  - {cell: "P2.03:2", why: "N form matches the other N shapes on the page"}
+  - {cell: "P2.04:5", why: "X is clearly visible"}
+  - {cell: "P2.05:17", why: "no middle stroke visible, though the area is smudged"}
+  - {cell: "P2.07:26", why: "smudged, but the N form is visible"}
+  - {cell: "P2.09:24", why: "one arch only, though the area is smudged"}
+  - {cell: "P2.10:18", why: "middle stroke visible"}
+  - {cell: "P2.10:20+", why: "part of the overwritten character at P2.10:21"}
+  - {cell: "P2.12:21", why: "S is clear"}
+  - {cell: "P2.15:1", why: "blotted out; any letter would be a guess"}
+  - {cell: "P2.15:28", why: "R bowl visible"}
+  - {cell: "P2.16:20", why: "same form as the other E shapes in the line"}
+  - {cell: "P2.16:25", why: "crossbar visible"}
+  - {cell: "P2.17:1", why: "order H then M is clear"}
+  - {cell: "P2.17:2", why: "order H then M is clear"}
+  - {cell: "P2.18:9", why: "bowl visible"}

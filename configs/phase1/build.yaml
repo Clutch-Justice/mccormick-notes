@@ -1,0 +1,14 @@
+experiment: phase1_transcriptions
+output: phase1/transcriptions.json
+budget_seconds: 60
+variants:
+  project: {raw: transcriptions/raw/project_first_reading.txt, source: "This project, from the FBI images"}
+  schmeh_2018: {raw: transcriptions/raw/schmeh_2018.txt, source: "Klaus Schmeh, Klausis Krypto Kolumne, 2018-05-01"}
+  dcode: {raw: transcriptions/raw/dcode.txt, source: "dCode, McCormick Cipher (undated)"}
+adjudication: configs/phase1/adjudication.yaml
+layout: configs/phase1/layout.yaml
+disagreements: transcriptions/disagreements.csv
+frozen: transcriptions/FROZEN.json
+reconciliation_rule: >
+  Options = the project's options plus accepted published readings. First reading = the option chosen by most of the
+  three readers, counting only readings among the options; a tie goes to the project's first reading.
