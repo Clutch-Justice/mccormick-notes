@@ -1,0 +1,9 @@
+# Hypothesis Register
+
+| ID | Family | Hypothesis | Source (human / AI / prior work) | Status | Falsified by | Last updated |
+|---|---|---|---|---|---|---|
+| H1 | Cipher | The notes are a true cipher | FBI 2011 framing | Open | Phase 2 controls, Phase 5 | 2026-12-10 |
+| H2 | Shorthand | The notes are a personal abbreviation or shorthand system | Prior work (e.g. Pelling 2016) | Open | Phase 2 controls, Phase 5 | 2026-12-10 |
+| H3 | Lists | The notes are structured lists in idiosyncratic notation | FBI (circled segments read as a to-do list, per 2012 reporting) | Open | Phase 5 | 2026-12-10 |
+| H4 | Mixed | Combination of H1 to H3 | Protocol | Open | Phase 5 | 2026-12-10 |
+| H5 | No system | No consistent system | Family account (2012 reporting) | Open | Phase 2 controls | 2026-12-10 |
