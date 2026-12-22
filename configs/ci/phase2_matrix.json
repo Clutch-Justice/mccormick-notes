@@ -1,0 +1,129 @@
+{
+ "include": [
+  {
+   "kind": "C1",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C2",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C3",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C4_light_running",
+   "part": 0,
+   "parts": 3
+  },
+  {
+   "kind": "C4_light_running",
+   "part": 1,
+   "parts": 3
+  },
+  {
+   "kind": "C4_light_running",
+   "part": 2,
+   "parts": 3
+  },
+  {
+   "kind": "C4_light_list",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C4_skeleton_running",
+   "part": 0,
+   "parts": 2
+  },
+  {
+   "kind": "C4_skeleton_running",
+   "part": 1,
+   "parts": 2
+  },
+  {
+   "kind": "C4_skeleton_list",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C4_strong_running",
+   "part": 0,
+   "parts": 4
+  },
+  {
+   "kind": "C4_strong_running",
+   "part": 1,
+   "parts": 4
+  },
+  {
+   "kind": "C4_strong_running",
+   "part": 2,
+   "parts": 4
+  },
+  {
+   "kind": "C4_strong_running",
+   "part": 3,
+   "parts": 4
+  },
+  {
+   "kind": "C4_strong_list",
+   "part": 0,
+   "parts": 2
+  },
+  {
+   "kind": "C4_strong_list",
+   "part": 1,
+   "parts": 2
+  },
+  {
+   "kind": "C5_mono_running",
+   "part": 0,
+   "parts": 2
+  },
+  {
+   "kind": "C5_mono_running",
+   "part": 1,
+   "parts": 2
+  },
+  {
+   "kind": "C5_mono_list",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "C5_homophonic_running",
+   "part": 0,
+   "parts": 2
+  },
+  {
+   "kind": "C5_homophonic_running",
+   "part": 1,
+   "parts": 2
+  },
+  {
+   "kind": "C5_homophonic_list",
+   "part": 0,
+   "parts": 1
+  },
+  {
+   "kind": "power",
+   "part": 0,
+   "parts": 3
+  },
+  {
+   "kind": "power",
+   "part": 1,
+   "parts": 3
+  },
+  {
+   "kind": "power",
+   "part": 2,
+   "parts": 3
+  }
+ ]
+}
