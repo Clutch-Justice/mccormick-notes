@@ -1,0 +1,39 @@
+# Project's own first reading, made from the FBI images by an AI model (Claude), 2026-12-22, BEFORE opening any
+# published transcription in this project. The model's training data may have included published transcriptions, so
+# this reading is not guaranteed independent. No reading of meaning was attempted.
+# Notation: [A|B] uncertain, likeliest first; an empty option means "possibly nothing"; ? illegible; space = visible gap
+# (gaps are a judgment). M is always written in its rounded small form; no letter shows two distinct case forms, so
+# everything is recorded in capitals.
+P1.01 (MND MKNE[A|M]RSE-N-S-[M|A]-KNARE)
+P1.01b [(|T]A[C|L]SM[)|D]
+P1.02 [?|O|]TFRNE NP[T|I|1|/]NSE NP[B|R]SE RCB[B|R]NSE NPRSE [I|1]NC
+P1.03 PRSE NMRSE [O|B|D|0]PRE [H|W]LD [W|UN]LDNCBE(TFXL[F|E] TCXL NCBE)
+P1.04 AL-[P|R]RPPIT XLY[P|D]PIY NCBE M[G|E|6]KSE[W|IN]LDRCBRNSE PRSE
+P1.05 WLDRCBRNSE NT[S|O|0|8][G|6|S]NE[N|D|A]TXSE-CRSLE-C[I|L|Z]TRSE WLDNCBE
+P1.06 ALWLDNCBET[S|6]ME LRSE RLSE [U|N|V]RGLSNE AS N WLDNCBE
+P1.07 (NOPFSE NLSRE NCBE)NTE GDDMNSENCU[R|B]E RCBRNE
+P1.08 (TENE TFRNE NCB[R|P]TSENCBE [I|1]N[C|G])
+P1.09 (F[L|I]RSE PRSE ONDE 71 NCBE)
+P1.10 (CDNSE PRSE ONS[D|B|H]E 74 NCBE)
+P1.11 (PR[T|7|+]SE PRSE ONREDE 7[5|6|S] NCBE)
+P1.12 (TFN[R|Q|A]CMSP SO[L|2]E MRDE LUSE TOTE WLDN[W|IW]LDNCBE)
+P1.13 (194 WLD'S NCBE)(TRFXL)
+P2.01 A[L|K]PNTE GLSE-SE ER[T|+]E
+P2.02 VLSE MTSE-CTSE-WSE-FRTSE
+P2.03 PN[R|T]TRSE ON[D|P]RSE WLD NCBE
+P2.04 NWLDXLRCMSP NEWLD STS MEXL
+P2.05 [D|B][U|V]LMT 6 TUNSE NCBEXL
+P2.06 (M[U|V]NSA[R|I|1]STEN MUNARSE)
+P2.07 KLSE-LRSTE-TRSE-TRSE-MKSEN-MRSE
+P2.08 (SAE[6|S]NSE SE NMRSE)
+P2.09 NMNRCBRNSE P[T|+]E 2[N|P]TEWSRCBRNSE
+P2.10 [3|2|8]6 MLSE 74 SPRKSE 29KENO[S|8|5|6]OLE 17[3|5|S]R[T|7]RSE
+P2.11 3[5|S] [G|6]LE CL[G|B]SE [U|N|J]UNUT[X|K]E [B|D|O]KRSE PSESHLE
+P2.12 6[5|S]1 MTLSE HTLSE NCUTCTRS NMRE
+P2.13 99.84.5[2|Z]UNE PLSE NC[R|K]SE AO[K|R|L]TSE NS[K|R]SEN[B|R|W]SE
+P2.14 NSREONSE P[U|V]TSE WLDNCBE (3XORL)
+P2.15 [?|D|]NMSE NRSE [1|I]N2NTRLERCBRNSE NTSRCR[S|G|6|0]NE
+P2.16 LSPNSENGSPSE MKSERBSE NCBE A[U|V] XL['|]R
+P2.17 HMCRENMRE NCBE
+P2.17b 1/2 MUNDDLSE
+P2.18 D-W-M[-|,|.][4|Y] HPL XDRLX
