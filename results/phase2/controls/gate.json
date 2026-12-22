@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "experiment": "phase2_merge",
+    "config_file": "configs/phase2/plan.yaml",
+    "config_hash": "e3815cdbec55b73e48a27777fd69792fbabfb7dedd3c10741c606bc39904d7b6",
+    "seed": 2026122401,
+    "git": {
+      "commit": "ab01cd61ad9736b7defab5e44fa9637d2bc9f8d1",
+      "dirty": false
+    },
+    "start_utc": "2026-12-22T20:59:30+00:00",
+    "budget_seconds": 5400.0,
+    "end_utc": "2026-12-22T20:59:31+00:00",
+    "wall_clock_seconds": 0.846,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase2_plan",
+    "date": "2026-12-22",
+    "seed": 2026122401,
+    "sequence": {
+      "unit": "Letters and digits of a transcription, by line. Gaps are ignored (they are a judgment). Illegible '?' cells are dropped.",
+      "held_fixed": "Every mark that is not a letter or digit stays in place in every decoy, as do line lengths and parentheses.",
+      "runs": "A run is an unbroken stretch between marks or line ends. Repeats and entropies never cross a run boundary."
+    },
+    "readings": {
+      "frozen": [
+        "project",
+        "schmeh_2018",
+        "dcode",
+        "reconciled"
+      ],
+      "sampled": 100,
+      "rule": "A result holds only if it is the same in all four frozen variants and all sampled readings."
+    },
+    "measures": {
+      "R3": "share of 3-character sequences that repeat an earlier one",
+      "R5": "share of 5-character sequences that repeat an earlier one",
+      "H1": "entropy of single characters",
+      "H2": "entropy of a character given the one before it",
+      "H3": "entropy of a character given the two before it",
+      "LI": "information between a character and being first in its line",
+      "LF": "information between a character and being last in its line",
+      "GI": "information between a character and being first inside parentheses",
+      "GF": "information between a character and being last inside parentheses",
+      "BD": "information between a character and which of eight consecutive blocks of lines it is in (change across segments)",
+      "PU": "information between a character and its page",
+      "PT": "share of page 2's 3-character sequences that also occur on page 1"
+    },
+    "families": {
+      "C1": {
+        "rule": "uniform over the letters and digits of the reading"
+      },
+      "C2": {
+        "rule": "the reading's own characters, shuffled within each page"
+      },
+      "C3": {
+        "rule": "shuffle within each page that keeps every count of adjacent character pairs (pairs counted along the page, punctuation and line breaks skipped)"
+      },
+      "C4": {
+        "rule": "English fitted to the layout by whole words, abbreviated; the reading's digits are held in place",
+        "strengths": {
+          "light": "each non-initial vowel dropped with probability one half, one fixed form per word token",
+          "skeleton": "all non-initial vowels dropped, doubled letters collapsed",
+          "strong": "phonetic respelling, then skeleton, then cut to four letters"
+        }
+      },
+      "C5": {
+        "rule": "simple ciphers of unabbreviated English",
+        "ciphers": {
+          "mono": "one-to-one substitution (same patterns as the plain English); digits held in place",
+          "homophonic": "several symbols per letter; as many distinct symbols as the reading has"
+        }
+      }
+    },
+    "genres": {
+      "running": "consecutive words of one Brown file",
+      "list": "words drawn from a small vocabulary (15 to 80 words) of one Brown file, frequencies falling as 1/rank"
+    },
+    "character_set_match": {
+      "distinct_letters_within": 3,
+      "max_tries": 60
+    },
+    "test": {
+      "statistic": "largest absolute z over the measures, z taken against the family's own decoys; a measure the family holds constant is skipped",
+      "replicates": 2000,
+      "alpha": 0.01,
+      "correction": "Bonferroni over the 13 families",
+      "verdicts": {
+        "distinguishable": "corrected p <= alpha in every reading",
+        "not_distinguishable": "corrected p > alpha in every reading",
+        "depends_on_reading": "anything else"
+      }
+    },
+    "power_gate": {
+      "positives_per_kind": 40,
+      "against_C1_C2_C3": "positives are C4 and C5 imitation notes on the reconciled layout; each is tested against decoys made from itself. The gate uses all kinds pooled; power per kind is also reported.",
+      "against_C4_C5": "positives are C3 shuffles of the reconciled reading, the closest writing without a system; the gate uses these. C1 and C2 shuffles are also reported.",
+      "calibration": "one extra C3 shuffle of each imitation note, tested against that note's C3 decoys as if it were a note; the share with p <= 0.05 should be near 0.05",
+      "interval": "95% Clopper-Pearson. Within a kind every positive comes from a different Brown file. Pooled figures count one Brown file as one cluster: successes = sum of the clusters' own rates, trials = number of clusters, successes rounded down for the lower bound and up for the upper bound.",
+      "threshold": 0.5
+    },
+    "ledger": "One row per family compared with the notes. The verdict needs all readings together, so the readings are one trial, not many.",
+    "run": {
+      "budget_seconds": 5400,
+      "pilot": {
+        "units": 3,
+        "decoys": 300,
+        "workers": 3
+      },
+      "matrix": {
+        "workers": 4,
+        "max_job_hours": 0.25,
+        "safety": 1.5
+      },
+      "max_total_cpu_hours": 40
+    },
+    "corpus": {
+      "file": "corpora/brown_raw/brown.zip",
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/brown.zip",
+      "sha256": "9b275f9b3b95d7bd66ccfb7cd259f445a13bbe5d1f4107aba09fd3e8364bafa6"
+    },
+    "budget_seconds": 5400
+  },
+  "result": {
+    "problems": [],
+    "chunk_commit": "ab01cd61ad9736b7defab5e44fa9637d2bc9f8d1",
+    "alpha_corrected": 0.0007692307692307692,
+    "references_sha256": "a99ee1f19b78dc84c28979bd3f5ffb3d0c8e6ecf34c0a15729ea71c73226d909",
+    "gate": {
+      "C1": {
+        "positives": 400,
+        "clusters": 203,
+        "rate": 0.9975369458128078,
+        "ci95": [
+          0.9728605487397879,
+          1.0
+        ],
+        "by_kind": {
+          "C4_light_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_light_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_skeleton_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_skeleton_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_strong_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_strong_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_homophonic_running": {
+            "successes": 39,
+            "n": 40,
+            "rate": 0.975,
+            "ci95": [
+              0.8684141415172171,
+              0.9993672550679507
+            ]
+          },
+          "C5_homophonic_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          }
+        },
+        "passes": true
+      },
+      "C2": {
+        "positives": 400,
+        "clusters": 203,
+        "rate": 0.9950738916256158,
+        "ci95": [
+          0.9728605487397879,
+          0.9998752895110672
+        ],
+        "by_kind": {
+          "C4_light_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_light_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_skeleton_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_skeleton_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_strong_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_strong_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_homophonic_running": {
+            "successes": 38,
+            "n": 40,
+            "rate": 0.95,
+            "ci95": [
+              0.8308031360405637,
+              0.993886353400649
+            ]
+          },
+          "C5_homophonic_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          }
+        },
+        "passes": true
+      },
+      "C3": {
+        "positives": 400,
+        "clusters": 203,
+        "rate": 0.8916256157635468,
+        "ci95": [
+          0.840525187022604,
+          0.9308244631253815
+        ],
+        "by_kind": {
+          "C4_light_running": {
+            "successes": 24,
+            "n": 40,
+            "rate": 0.6,
+            "ci95": [
+              0.4332670521932719,
+              0.7513500134122557
+            ]
+          },
+          "C4_light_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_skeleton_running": {
+            "successes": 38,
+            "n": 40,
+            "rate": 0.95,
+            "ci95": [
+              0.8308031360405637,
+              0.993886353400649
+            ]
+          },
+          "C4_skeleton_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C4_strong_running": {
+            "successes": 30,
+            "n": 40,
+            "rate": 0.75,
+            "ci95": [
+              0.5880380198485442,
+              0.8730852010671546
+            ]
+          },
+          "C4_strong_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_running": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_mono_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C5_homophonic_running": {
+            "successes": 24,
+            "n": 40,
+            "rate": 0.6,
+            "ci95": [
+              0.4332670521932719,
+              0.7513500134122557
+            ]
+          },
+          "C5_homophonic_list": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          }
+        },
+        "passes": true
+      },
+      "C4_light_running": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C4_light_list": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C4_skeleton_running": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C4_skeleton_list": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C4_strong_running": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C4_strong_list": {
+        "rate": 0.6,
+        "ci95": [
+          0.4332670521932719,
+          0.7513500134122557
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 24,
+            "n": 40,
+            "rate": 0.6,
+            "ci95": [
+              0.4332670521932719,
+              0.7513500134122557
+            ]
+          }
+        },
+        "passes": true
+      },
+      "C5_mono_running": {
+        "rate": 0.125,
+        "ci95": [
+          0.04185962613861002,
+          0.26803291736171975
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 5,
+            "n": 40,
+            "rate": 0.125,
+            "ci95": [
+              0.04185962613861002,
+              0.26803291736171975
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C5_mono_list": {
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.08809730287880235
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 0,
+            "n": 40,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ]
+          }
+        },
+        "passes": false
+      },
+      "C5_homophonic_running": {
+        "rate": 1.0,
+        "ci95": [
+          0.9119026971211812,
+          1.0
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          }
+        },
+        "passes": true
+      },
+      "C5_homophonic_list": {
+        "rate": 1.0,
+        "ci95": [
+          0.9119026971211812,
+          1.0
+        ],
+        "positives": 40,
+        "by_kind": {
+          "C1": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C2": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          },
+          "C3": {
+            "successes": 40,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ]
+          }
+        },
+        "passes": true
+      }
+    },
+    "calibration": {
+      "positives": 400,
+      "clusters": 203,
+      "rate": 0.03940886699507389,
+      "ci95": [
+        0.017164995927617478,
+        0.07617183176828549
+      ]
+    },
+    "matched_share_min": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "C4_light_running": 1.0,
+      "C4_light_list": 1.0,
+      "C4_skeleton_running": 1.0,
+      "C4_skeleton_list": 1.0,
+      "C4_strong_running": 1.0,
+      "C4_strong_list": 0.948,
+      "C5_mono_running": 1.0,
+      "C5_mono_list": 1.0,
+      "C5_homophonic_running": 1.0,
+      "C5_homophonic_list": 1.0
+    },
+    "positives_matched_share": 1.0,
+    "cpu_seconds": 16137.067565899999
+  }
+}

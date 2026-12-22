@@ -1,0 +1,6 @@
+experiment: phase2_parity
+output: phase2/parity.json
+budget_seconds: 60
+sample: results/phase2/mac_sample/chunks
+references: results/phase2/controls/references.json
+gate: results/phase2/controls/gate.json
