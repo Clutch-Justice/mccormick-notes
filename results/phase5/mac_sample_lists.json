@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "experiment": "phase5_mac_sample",
+    "config_file": "configs/phase5/parity_lists.yaml",
+    "config_hash": "e289c007215ec092f43a05dc2262907062c45a931bc4ca3f6a3f0b9a5d5bb066",
+    "seed": 2026122901,
+    "git": {
+      "commit": "9e2715bf1fe1c71798e6854469043944c7e5cdc4",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T04:01:32+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T04:03:10+00:00",
+    "wall_clock_seconds": 98.306,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity_lists",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "lists",
+    "sample": "mac_sample_lists.json",
+    "comparison": "parity_lists.json",
+    "names": [
+      "C4m_light_list",
+      "C4m_skeleton_list",
+      "C4m_strong_list"
+    ],
+    "units": [
+      0,
+      700,
+      1400,
+      1999
+    ]
+  },
+  "result": {
+    "rows": [
+      {
+        "kind": "one_to_one",
+        "name": "C4m_light_list",
+        "i": 0,
+        "value": -1396.739418,
+        "cpu": 6.049373999999999
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_light_list",
+        "i": 700,
+        "value": -1474.390728,
+        "cpu": 6.181634
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_light_list",
+        "i": 1400,
+        "value": -1323.377807,
+        "cpu": 6.10992
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_light_list",
+        "i": 1999,
+        "value": -1424.239102,
+        "cpu": 2.819922000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_skeleton_list",
+        "i": 0,
+        "value": -1405.745718,
+        "cpu": 2.979419000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_skeleton_list",
+        "i": 700,
+        "value": -1388.875826,
+        "cpu": 2.9246689999999997
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_skeleton_list",
+        "i": 1400,
+        "value": -1399.30291,
+        "cpu": 2.7341479999999994
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_skeleton_list",
+        "i": 1999,
+        "value": -1384.968296,
+        "cpu": 2.954466
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 0,
+        "value": -1413.651715,
+        "cpu": 3.1955649999999984
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 700,
+        "value": -1341.269737,
+        "cpu": 3.0885540000000002
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 1400,
+        "value": -1360.162269,
+        "cpu": 3.05091
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 1999,
+        "value": -1388.972149,
+        "cpu": 3.485328000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_light_list",
+        "i": 0,
+        "value": -1088.740881,
+        "cpu": 8.342106999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_light_list",
+        "i": 700,
+        "value": -1041.694724,
+        "cpu": 8.305177
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_light_list",
+        "i": 1400,
+        "value": -1076.08794,
+        "cpu": 8.328104999999997
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_light_list",
+        "i": 1999,
+        "value": -1098.784191,
+        "cpu": 7.925899999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_skeleton_list",
+        "i": 0,
+        "value": -1084.910486,
+        "cpu": 7.784176999999996
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_skeleton_list",
+        "i": 700,
+        "value": -1110.2733,
+        "cpu": 7.478418000000005
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_skeleton_list",
+        "i": 1400,
+        "value": -1103.321159,
+        "cpu": 7.655083000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_skeleton_list",
+        "i": 1999,
+        "value": -1101.108312,
+        "cpu": 7.857719000000003
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 0,
+        "value": -1065.880803,
+        "cpu": 9.342779999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 700,
+        "value": -1075.090794,
+        "cpu": 8.776727000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 1400,
+        "value": -1099.502519,
+        "cpu": 8.437601
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 1999,
+        "value": -1065.765448,
+        "cpu": 8.387972000000005
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_light_list",
+        "i": 0,
+        "value": -1654.628307,
+        "cpu": 6.778464
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_light_list",
+        "i": 700,
+        "value": -1520.686093,
+        "cpu": 6.6873039999999975
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_light_list",
+        "i": 1400,
+        "value": -1609.031662,
+        "cpu": 7.038497
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_light_list",
+        "i": 1999,
+        "value": -1565.107143,
+        "cpu": 6.5201490000000035
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_skeleton_list",
+        "i": 0,
+        "value": -1467.636605,
+        "cpu": 6.1131150000000005
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_skeleton_list",
+        "i": 700,
+        "value": -1433.945623,
+        "cpu": 6.364021000000001
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_skeleton_list",
+        "i": 1400,
+        "value": -1566.06605,
+        "cpu": 7.442489999999999
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_skeleton_list",
+        "i": 1999,
+        "value": -1544.420424,
+        "cpu": 7.066679000000001
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 0,
+        "value": -1519.503979,
+        "cpu": 7.5516350000000045
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 700,
+        "value": -1477.31572,
+        "cpu": 7.417727999999997
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 1400,
+        "value": -1507.533597,
+        "cpu": 8.028570000000002
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 1999,
+        "value": -1457.78836,
+        "cpu": 6.274737999999999
+      }
+    ],
+    "cpu_seconds_per_solve": {
+      "one_to_one": 3.79782575,
+      "homophonic": 8.2184805,
+      "columns": 6.9402824999999995
+    },
+    "model_sha256": "4816b2d81c3c59548415d93059ac21a945f3b0496d335ed075d2da37557f0a23"
+  }
+}

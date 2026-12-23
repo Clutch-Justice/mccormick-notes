@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 5, control runs. First stage done; list decoys being replaced under Amendment 1, waiting for the principal investigator to push. The notes have not been run.
+**Current phase:** Phase 5, control runs. First stage done, including the replacement lists of Amendment 1. Second stage prepared, waiting for the principal investigator. The notes have not been run.
 **Last updated:** 2026-12-22
 
 ## Done
@@ -16,7 +16,8 @@
 - Phase 4 (Dec 22): solver strengthened and passed its gate for all three simple letter ciphers on known answers. `PREREGISTRATION.md` locked by `configs/phase5/LOCK.json`. Scope set by the principal investigator: simple letter ciphers confirmatory; abbreviated English exploratory (Phase 6); codebooks and arbitrary personal shorthand untestable, not run. Nothing was run on the notes. Report: `reports/phase4_preregistration.md`.
 - Phase 5, first control stage (Dec 22): GitHub and Mac identical on the sample (`results/phase5/parity.json`). For all three cipher kinds, both shuffle families and the running-text abbreviated-English families pass the first-stage power gate; the three abbreviated-English list families fail (`results/phase5/controls/gate_first.json`). Under the locked rule no kind can now be called STATISTICALLY_SUPPORTED; NOT_SUPPORTED, INCONCLUSIVE and a held result are still possible.
 - Amendment 1 (Dec 22, approved by the principal investigator): the three list families are replaced by lists matched to the notes' repetition (36% to 41%), seed 2026122903, generated once. If they fail too, the limit stands: no second amendment of this decoy type. Cap 600 CPU-hours for all control runs together. The original failed results stay in `results/phase5/controls/gate_first.json`. Final report must show both sets.
-- Next: `run/phase5-controls` with the `lists` job list, then `configs/phase5/parity_lists.yaml`, then `--stage rest`.
+- Replacement lists run once (Dec 22); GitHub and Mac identical on the sample (`results/phase5/parity_lists.json`). One symbol per letter and reordered columns now pass against all eight families. Several symbols per letter fails against two of the three matched list families, so it can reach at most INCONCLUSIVE (or a held result); that limit stands, no further amendment. Results: `results/phase5/controls/gate_lists.json`.
+- Next: second stage (`rest` job list is on `run/phase5-controls`), then the final power gate, then ask before the run on the notes.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.

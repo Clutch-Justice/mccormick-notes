@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "experiment": "phase5_parity",
+    "config_file": "configs/phase5/parity_lists.yaml",
+    "config_hash": "e289c007215ec092f43a05dc2262907062c45a931bc4ca3f6a3f0b9a5d5bb066",
+    "seed": 2026122901,
+    "git": {
+      "commit": "9e2715bf1fe1c71798e6854469043944c7e5cdc4",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T04:03:11+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T04:03:11+00:00",
+    "wall_clock_seconds": 0.082,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity_lists",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "lists",
+    "sample": "mac_sample_lists.json",
+    "comparison": "parity_lists.json",
+    "names": [
+      "C4m_light_list",
+      "C4m_skeleton_list",
+      "C4m_strong_list"
+    ],
+    "units": [
+      0,
+      700,
+      1400,
+      1999
+    ]
+  },
+  "result": {
+    "compared": 36,
+    "identical": 36,
+    "same_model": true
+  }
+}
