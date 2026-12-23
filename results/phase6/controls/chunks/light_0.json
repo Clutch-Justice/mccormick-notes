@@ -1,0 +1,2355 @@
+{
+  "meta": {
+    "experiment": "phase6_controls",
+    "config_file": "configs/phase6/plan.yaml",
+    "config_hash": "f87581fdfe79e493629284f1efd14d1846093f271d9805907c6eb7862af04f9a",
+    "seed": 2026123101,
+    "git": {
+      "commit": "6aec0a99d920fdfee536f80e543ccad645d42c57",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T16:52:17+00:00",
+    "budget_seconds": 7200.0,
+    "end_utc": "2026-12-23T17:02:07+00:00",
+    "wall_clock_seconds": 590.428,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase6_exploratory",
+    "label": "EXPLORATORY",
+    "workers": 3,
+    "budget_seconds": 7200,
+    "seeds": {
+      "controls": 2026123101,
+      "notes": 2026123102
+    },
+    "model": {
+      "longest_form": 12,
+      "word_weight": 0.5,
+      "join": 0.3
+    },
+    "test": {
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "nulls": {
+        "C2": "letters shuffled within each page",
+        "C3": "shuffled within each page, every adjacent pair kept",
+        "C3r": "as C3, then every group that is repeated in the text is made to repeat in the same places"
+      },
+      "shuffles": 13000,
+      "batch": 500,
+      "alpha": 0.001,
+      "trials_corrected_for": 12,
+      "passes": "a reading passes if it beats all three nulls at the corrected level",
+      "outcomes": {
+        "NOT_DETECTED": "no reading passes. Public.",
+        "HELD": "at least one reading passes. Nothing public is written; the principal investigator is told and decides.",
+        "UNTESTABLE_AT_THIS_LENGTH": "the gate failed; that strength is not run on the notes"
+      }
+    },
+    "gate": {
+      "misread": 0.05,
+      "power": "known answers with reading errors that pass, running text and lists pooled equally",
+      "power_at_least": 0.5,
+      "false_alarm": "the same texts with their letters exchanged, so the structure stays but the English is gone; share whose largest p is at most 0.05",
+      "false_alarm_kinds": {
+        "relabel": "random exchange",
+        "near": "exchange among letters of similar frequency"
+      },
+      "false_alarm_shuffles": 2000,
+      "false_alarm_at_most": 0.1,
+      "gaps_ignored": "also reported, not judged: power when words are written without regard to the notes' visible gaps"
+    },
+    "run": {
+      "parts": 2,
+      "jobs_workers": 4,
+      "max_cpu_hours": 12
+    },
+    "locked_files": [
+      "configs/phase6/AMENDMENT_2.md",
+      "configs/phase6/plan.yaml",
+      "src/mccormick/abbrev.py",
+      "src/mccormick/shuffle.c",
+      "experiments/phase6_controls.py",
+      "experiments/target_phase6_abbreviated.py"
+    ]
+  },
+  "result": {
+    "strength": "light",
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566
+    ],
+    "rows": [
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": false
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "passes": true
+      },
+      {
+        "p": 0.9870064967516242
+      },
+      {
+        "p": 0.6861569215392304
+      },
+      {
+        "p": 0.9950024987506247
+      },
+      {
+        "p": 0.5577211394302849
+      },
+      {
+        "p": 0.39480259870064965
+      },
+      {
+        "p": 0.7266366816591704
+      },
+      {
+        "p": 0.5967016491754122
+      },
+      {
+        "p": 0.5787106446776612
+      },
+      {
+        "p": 0.9975012493753124
+      },
+      {
+        "p": 0.2128935532233883
+      },
+      {
+        "p": 0.9540229885057471
+      },
+      {
+        "p": 0.8980509745127436
+      },
+      {
+        "p": 0.9715142428785607
+      },
+      {
+        "p": 0.5642178910544727
+      },
+      {
+        "p": 0.791104447776112
+      },
+      {
+        "p": 0.8495752123938031
+      },
+      {
+        "p": 0.9165417291354323
+      },
+      {
+        "p": 0.3828085957021489
+      },
+      {
+        "p": 0.9910044977511244
+      },
+      {
+        "p": 0.25237381309345325
+      },
+      {
+        "p": 0.7131434282858571
+      },
+      {
+        "p": 0.8545727136431784
+      },
+      {
+        "p": 0.9300349825087456
+      },
+      {
+        "p": 0.4897551224387806
+      },
+      {
+        "p": 0.4612693653173413
+      },
+      {
+        "p": 0.3173413293353323
+      },
+      {
+        "p": 0.9300349825087456
+      },
+      {
+        "p": 0.991504247876062
+      },
+      {
+        "p": 0.8395802098950524
+      },
+      {
+        "p": 0.5577211394302849
+      },
+      {
+        "p": 0.9045477261369316
+      },
+      {
+        "p": 0.3638180909545227
+      },
+      {
+        "p": 0.7341329335332334
+      },
+      {
+        "p": 0.8140929535232384
+      },
+      {
+        "p": 0.5787106446776612
+      },
+      {
+        "p": 0.6766616691654173
+      },
+      {
+        "p": 0.5972013993003499
+      },
+      {
+        "p": 0.43478260869565216
+      },
+      {
+        "p": 0.5417291354322838
+      },
+      {
+        "p": 0.45577211394302847
+      },
+      {
+        "p": 0.3428285857071464
+      },
+      {
+        "p": 0.8265867066466767
+      },
+      {
+        "p": 0.3453273363318341
+      },
+      {
+        "p": 0.44127936031984005
+      },
+      {
+        "p": 0.624687656171914
+      },
+      {
+        "p": 0.6451774112943528
+      },
+      {
+        "p": 0.992503748125937
+      },
+      {
+        "p": 0.9560219890054973
+      },
+      {
+        "p": 0.9035482258870565
+      },
+      {
+        "p": 0.49375312343828087
+      },
+      {
+        "p": 0.9450274862568716
+      },
+      {
+        "p": 0.3488255872063968
+      },
+      {
+        "p": 0.8340829585207397
+      },
+      {
+        "p": 0.671664167916042
+      },
+      {
+        "p": 0.5752123938030984
+      },
+      {
+        "p": 0.5482258870564718
+      },
+      {
+        "p": 0.7141429285357321
+      },
+      {
+        "p": 0.6326836581709145
+      },
+      {
+        "p": 0.27786106946526734
+      },
+      {
+        "p": 0.8740629685157422
+      },
+      {
+        "p": 0.935032483758121
+      },
+      {
+        "p": 0.37831084457771114
+      },
+      {
+        "p": 0.8565717141429285
+      },
+      {
+        "p": 0.5417291354322838
+      },
+      {
+        "p": 0.6291854072963519
+      },
+      {
+        "p": 0.8930534732633684
+      },
+      {
+        "p": 0.7401299350324838
+      },
+      {
+        "p": 0.5492253873063468
+      },
+      {
+        "p": 0.9960019990004998
+      },
+      {
+        "p": 0.527736131934033
+      },
+      {
+        "p": 0.9920039980009995
+      },
+      {
+        "p": 0.1984007996001999
+      },
+      {
+        "p": 0.15092453773113443
+      },
+      {
+        "p": 0.7426286856571714
+      },
+      {
+        "p": 0.7401299350324838
+      },
+      {
+        "p": 0.5557221389305347
+      },
+      {
+        "p": 0.9735132433783108
+      },
+      {
+        "p": 0.543728135932034
+      },
+      {
+        "p": 0.8755622188905547
+      },
+      {
+        "p": 0.6876561719140429
+      },
+      {
+        "p": 0.9995002498750625
+      }
+    ]
+  }
+}
