@@ -90,4 +90,25 @@ Abbreviated English is measured in Phase 6, after the confirmatory test, and eve
 
 ## Amendments
 
-None.
+### Amendment 1, 2026-12-22: list decoys matched to the notes' repetition
+
+Approved by the principal investigator before any new list was generated. The notes have not been run. Settings: `amendment_1` in `configs/phase5/plan.yaml`.
+
+**What happened.** In the first control stage, true ciphers with reading errors almost never beat the three abbreviated-English list families, so all three failed the power gate for every cipher kind. Under the rules above, no kind could then be called STATISTICALLY SUPPORTED.
+
+**Why the decoys are being replaced.** Decoys must match the notes, and these did not. The old lists drew on only 15 to 80 different words, so they repeated themselves far more than the notes do. Repetitive text gives the solver few constraints, and it can find English-looking text in almost anything. The old lists also often used too few different letters: the Phase 2 rule on that was left out of the Phase 5 code by mistake. Both faults were in the drafting, by an AI model, and should have been caught before the lock.
+
+**What changes.**
+- **Target, fixed before any new list was generated:** the share of three-character strings that repeat an earlier one must be from 36% to 41%. This is the range measured on the notes across all readings in Phase 2. There is no tolerance outside it: a list that misses is discarded and drawn again before it is ever solved.
+- **Still abbreviated-English lists.** The abbreviation rules, three strengths, layout, source files and the way word use falls off with rank are unchanged. To make the target reachable, the number of different words in a list is drawn from a wider range, 15 to 600, evenly on a logarithmic scale.
+- **Different letters:** within 3 of the reading's own count, the existing Phase 2 rule.
+- **Generated once,** from seed 2026122903. No regenerating and no retuning after the results are seen.
+- **The new families replace the old ones** in the power gate and the decision rule: `C4m_light_list`, `C4m_skeleton_list`, `C4m_strong_list`. There are still eight families. The other five keep their first-stage results and are not re-run.
+
+**What does not change.** The solver, the known answers, the thresholds, the verdicts, the hold-back rule and everything about how the notes are judged.
+
+**No second attempt.** If the new lists also fail the power gate, the limit stands and is reported. There will be no further amendment of this decoy type.
+
+**On the record.** The failed first-stage results stay public in `results/phase5/controls/gate_first.json` and `scores_first.json`, and both sets of results go in the report.
+
+**Compute.** The cap is 600 CPU-hours for all control runs, counting those already done. This replaces the 800 in section 8.
