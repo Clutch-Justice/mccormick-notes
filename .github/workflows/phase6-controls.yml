@@ -1,0 +1,54 @@
+# Phase 6 gate for the exploratory test: known answers and false alarms on made-up texts. Runs only when
+# run/phase6-controls is pushed, and refuses unless amendment 2 is locked. The notes are never scored here.
+name: phase6-controls
+on:
+  push:
+    branches: [run/phase6-controls]
+permissions:
+  contents: read
+jobs:
+  chunk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        strength: [light, skeleton, strong]
+        part: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - run: python experiments/phase6_controls.py --mode chunk --seed 2026123101 --config configs/phase6/plan.yaml --strength ${{ matrix.strength }} --part ${{ matrix.part }} --n-jobs 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.strength }}-${{ matrix.part }}
+          path: results/phase6/controls/chunks/
+          retention-days: 90
+  merge:
+    needs: [chunk]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: results/phase6/controls/chunks
+      - run: python experiments/phase6_controls.py --mode merge --seed 2026123101 --config configs/phase6/plan.yaml
+      - name: Push results branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B results/phase6-controls
+          git add -f results/phase6/controls
+          git commit -m "Actions: phase 6 controls (run ${{ github.run_id }}, commit ${{ github.sha }})"
+          git push -f origin results/phase6-controls

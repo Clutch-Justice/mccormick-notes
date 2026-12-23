@@ -1,0 +1,7 @@
+# Development check behind the Amendment 2 draft: Brown files kept for development (number ending in 0), made-up answers only.
+experiment: phase6_development
+output: phase6/development.json
+seed: 2026123100
+budget_seconds: 600
+workers: 3
+shuffles: 500

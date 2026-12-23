@@ -1,0 +1,42 @@
+# DRAFT, not locked. Settings of the EXPLORATORY abbreviated-English test (Phase 6).
+# The reasons are in configs/phase6/AMENDMENT_2_DRAFT.md. Nothing runs until configs/phase6/LOCK.json exists.
+experiment: phase6_exploratory
+label: EXPLORATORY
+workers: 3
+budget_seconds: 7200
+seeds: {controls: 2026123101, notes: 2026123102}
+
+model:                 # fixed by judgment before the development check, not tuned
+  longest_form: 12     # longest written form the word table holds
+  word_weight: 0.5     # weight of the word table against the letter model
+  join: 0.3            # weight for each further word run together in one group
+
+test:
+  strengths: [light, skeleton, strong]       # one counted trial each
+  nulls:
+    C2: "letters shuffled within each page"
+    C3: "shuffled within each page, every adjacent pair kept"
+    C3r: "as C3, then every group that is repeated in the text is made to repeat in the same places"
+  shuffles: 13000      # of the text itself, per null
+  batch: 500
+  alpha: 0.001
+  trials_corrected_for: 12
+  passes: "a reading passes if it beats all three nulls at the corrected level"
+  outcomes:
+    NOT_DETECTED: "no reading passes. Public."
+    HELD: "at least one reading passes. Nothing public is written; the principal investigator is told and decides."
+    UNTESTABLE_AT_THIS_LENGTH: "the gate failed; that strength is not run on the notes"
+
+gate:                  # each strength on its own, on held-out files the word table has never seen
+  misread: 0.05
+  power: "known answers with reading errors that pass, running text and lists pooled equally"
+  power_at_least: 0.5
+  false_alarm: "the same texts with their letters exchanged, so the structure stays but the English is gone; share whose largest p is at most 0.05"
+  false_alarm_kinds: {relabel: "random exchange", near: "exchange among letters of similar frequency"}
+  false_alarm_shuffles: 2000
+  false_alarm_at_most: 0.10
+  gaps_ignored: "also reported, not judged: power when words are written without regard to the notes' visible gaps"
+
+run: {parts: 2, jobs_workers: 4, max_cpu_hours: 12}
+locked_files: [configs/phase6/AMENDMENT_2.md, configs/phase6/plan.yaml, src/mccormick/abbrev.py, src/mccormick/shuffle.c,
+               experiments/phase6_controls.py, experiments/target_phase6_abbreviated.py]
