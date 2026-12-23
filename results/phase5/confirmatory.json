@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "experiment": "phase5_confirmatory",
+    "config_file": "configs/phase5/plan.yaml",
+    "config_hash": "6f88538d2b5d69fb2322a066e8020de5683d55282fb9d805f8b9777f9226061e",
+    "seed": 2026122902,
+    "git": {
+      "commit": "b1ddf9ed1ca0a04abc3971d06821568d73b74d91",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T15:27:22+00:00",
+    "budget_seconds": 7200.0,
+    "end_utc": "2026-12-23T15:41:12+00:00",
+    "wall_clock_seconds": 829.857,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_confirmatory",
+    "seeds": {
+      "controls": 2026122901,
+      "notes": 2026122902
+    },
+    "budget_seconds": 7200,
+    "workers": 3,
+    "tests": {
+      "one_to_one": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "homophonic": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "columns": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "abbreviated_english": {
+        "status": "EXPLORATORY",
+        "family": "H2",
+        "phase": 6
+      },
+      "codebook": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H1",
+        "reason": "Phase 3: two pages are far below the length needed"
+      },
+      "arbitrary_personal_shorthand": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H2",
+        "reason": "Phase 3: same limit as a codebook"
+      },
+      "letters_in_arbitrary_order": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H1",
+        "reason": "Phase 3: no length is enough"
+      }
+    },
+    "readings": "the four frozen variants and the 100 sampled readings of Phase 2 (configs/phase2/plan.yaml); a verdict must hold in all of them",
+    "decoys": {
+      "families": [
+        "C2",
+        "C3",
+        "C4_light_running",
+        "C4m_light_list",
+        "C4_skeleton_running",
+        "C4m_skeleton_list",
+        "C4_strong_running",
+        "C4m_strong_list"
+      ],
+      "first_stage": 2000,
+      "total": 13000
+    },
+    "known_answers": {
+      "files": "gate",
+      "genres": [
+        "running",
+        "list"
+      ],
+      "misread": 0.05,
+      "also_reported_clean": true
+    },
+    "power_gate": {
+      "threshold": 0.5,
+      "final": "judged again on all decoys before the notes are run; below the threshold, that pair is UNTESTABLE AT THIS LENGTH",
+      "first_stage_level": "a known answer counts if it beats every first-stage decoy (generous, so no pair is dropped too early)"
+    },
+    "decision": {
+      "alpha": 0.001,
+      "trials_corrected_for": 12,
+      "required_families": [
+        "C2",
+        "C3"
+      ],
+      "must_fit_above": 0.05,
+      "reject_below": 0.01,
+      "hold_back": "everything about the run stays private if any kind is STATISTICALLY_SUPPORTED, or if in even one reading a kind beats both required families at the corrected level and the score fits a true cipher",
+      "verdicts": {
+        "STATISTICALLY_SUPPORTED": "every one of the 8 families is testable and beaten at the corrected level in every reading, and the score fits a true cipher",
+        "NOT_SUPPORTED": "in every reading the score is below reject_below for both genres",
+        "INCONCLUSIVE": "anything else",
+        "UNTESTABLE_AT_THIS_LENGTH": "solver gate failed, or a required family failed its power gate; not run on the notes"
+      }
+    },
+    "exploratory_abbreviated_english": {
+      "label": "EXPLORATORY",
+      "max_counted_trials": 3,
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "measure": "mean log probability per letter of the notes' groups under an abbreviation model of English words (single-word frequencies, Phase 2 rules), with a letter model for groups no word fits",
+      "controls": "C2 and C3 shuffles with group boundaries held; known answers are abbreviated held-out English on the same layout",
+      "gate": "same power gate (0.5) on fresh controls, else UNTESTABLE AT THIS LENGTH and not run. Phase 2 verdicts are not re-judged.",
+      "reported": [
+        "p-value",
+        "power with interval",
+        "bits of ambiguity left",
+        "share of groups that fit at least one word"
+      ],
+      "never": "a reading, a candidate word, or a list of matching groups",
+      "before_running": "code and controls are committed as a dated amendment, and the lock renewed",
+      "content_mode": "NOT AUTHORIZED. Listing candidate words needs the principal investigator's written go-ahead, recorded as a dated amendment, and is private."
+    },
+    "run": {
+      "matrix": {
+        "workers": 4,
+        "max_job_hours": 1.0,
+        "safety": 1.25
+      },
+      "max_total_cpu_hours": 600
+    },
+    "amendment_1": {
+      "replaces": {
+        "C4_light_list": "C4m_light_list",
+        "C4_skeleton_list": "C4m_skeleton_list",
+        "C4_strong_list": "C4m_strong_list"
+      },
+      "repeat_share_3": [
+        0.36,
+        0.41
+      ],
+      "distinct_letters_within": 3,
+      "different_words": [
+        15,
+        600
+      ],
+      "max_draws": 1000,
+      "seed": 2026122903,
+      "further_amendments_of_this_family": "none",
+      "first_stage_config_hash": "46dd0ce7d379b9a19f55f99019719dbeacb9dac237d3ccc66d252bcbd679f4ad"
+    },
+    "locked_files": [
+      "PREREGISTRATION.md",
+      "configs/phase5/plan.yaml",
+      "configs/phase4/solver.yaml",
+      "configs/phase2/plan.yaml",
+      "transcriptions/FROZEN.json",
+      "results/phase4/solver_gate.json",
+      "experiments/phase5_controls.py",
+      "experiments/target_phase5_confirm.py",
+      "src/mccormick/cipher.py",
+      "src/mccormick/confirm.py",
+      "src/mccormick/csolver.c",
+      "src/mccormick/families.py",
+      "src/mccormick/guard.py",
+      "src/mccormick/ledger.py",
+      "src/mccormick/matrix.py",
+      "src/mccormick/phase2.py",
+      "src/mccormick/prereg.py",
+      "src/mccormick/solver.py",
+      "src/mccormick/structure.py",
+      "SENSITIVE_FINDINGS.md",
+      "requirements.txt"
+    ]
+  },
+  "result": {
+    "kinds": {
+      "one_to_one": {
+        "verdict": "NOT_SUPPORTED",
+        "readings": 104,
+        "readings_beating_all_decoys": 0,
+        "score_min": -1415.1928665785997,
+        "score_max": -1339.6021080368907,
+        "p_max": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.6002615183447427,
+          "C4_light_running": 0.4319667717867856,
+          "C4m_light_list": 0.5632643642796707,
+          "C4_skeleton_running": 0.002076763325898008,
+          "C4m_skeleton_list": 0.743173602030613,
+          "C4_strong_running": 0.004153526651796016,
+          "C4m_strong_list": 0.8792400584570418
+        }
+      },
+      "homophonic": {
+        "verdict": "INCONCLUSIVE",
+        "readings": 104,
+        "readings_beating_all_decoys": 0,
+        "score_min": -1099.3525721455458,
+        "score_max": -1063.7097989949748,
+        "p_max": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.2133682024459657,
+          "C4_light_running": 0.0027690177678640106,
+          "C4m_light_list": 0.7641179410294853,
+          "C4_skeleton_running": 0.010153065148834704,
+          "C4m_skeleton_list": 0.743128435782109,
+          "C4_strong_running": 0.016614106607184063,
+          "C4m_strong_list": 0.7610953003615106
+        }
+      },
+      "columns": {
+        "verdict": "INCONCLUSIVE",
+        "readings": 104,
+        "readings_beating_all_decoys": 0,
+        "score_min": -1517.2121212121212,
+        "score_max": -1443.9537037037037,
+        "p_max": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.9445427274825013,
+          "C4_light_running": 0.38673948157834015,
+          "C4m_light_list": 0.4757326359510807,
+          "C4_skeleton_running": 0.0010768402430582262,
+          "C4m_skeleton_list": 0.5794938850857626,
+          "C4_strong_running": 0.001999846165679563,
+          "C4m_strong_list": 0.7737097146373356
+        }
+      }
+    },
+    "level": 8.333333333333333e-05
+  }
+}
