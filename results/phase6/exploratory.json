@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "experiment": "phase6_exploratory",
+    "config_file": "configs/phase6/plan.yaml",
+    "config_hash": "f87581fdfe79e493629284f1efd14d1846093f271d9805907c6eb7862af04f9a",
+    "seed": 2026123102,
+    "git": {
+      "commit": "2e8fc516994704774ee5dc7950aa1768bb62c393",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T20:55:52+00:00",
+    "budget_seconds": 7200.0,
+    "end_utc": "2026-12-23T21:09:20+00:00",
+    "wall_clock_seconds": 807.749,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase6_exploratory",
+    "label": "EXPLORATORY",
+    "workers": 3,
+    "budget_seconds": 7200,
+    "seeds": {
+      "controls": 2026123101,
+      "notes": 2026123102
+    },
+    "model": {
+      "longest_form": 12,
+      "word_weight": 0.5,
+      "join": 0.3
+    },
+    "test": {
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "nulls": {
+        "C2": "letters shuffled within each page",
+        "C3": "shuffled within each page, every adjacent pair kept",
+        "C3r": "as C3, then every group that is repeated in the text is made to repeat in the same places"
+      },
+      "shuffles": 13000,
+      "batch": 500,
+      "alpha": 0.001,
+      "trials_corrected_for": 12,
+      "passes": "a reading passes if it beats all three nulls at the corrected level",
+      "outcomes": {
+        "NOT_DETECTED": "no reading passes. Public.",
+        "HELD": "at least one reading passes. Nothing public is written; the principal investigator is told and decides.",
+        "UNTESTABLE_AT_THIS_LENGTH": "the gate failed; that strength is not run on the notes"
+      }
+    },
+    "gate": {
+      "misread": 0.05,
+      "power": "known answers with reading errors that pass, running text and lists pooled equally",
+      "power_at_least": 0.5,
+      "false_alarm": "the same texts with their letters exchanged, so the structure stays but the English is gone; share whose largest p is at most 0.05",
+      "false_alarm_kinds": {
+        "relabel": "random exchange",
+        "near": "exchange among letters of similar frequency"
+      },
+      "false_alarm_shuffles": 2000,
+      "false_alarm_at_most": 0.1,
+      "gaps_ignored": "also reported, not judged: power when words are written without regard to the notes' visible gaps"
+    },
+    "run": {
+      "parts": 2,
+      "jobs_workers": 4,
+      "max_cpu_hours": 12
+    },
+    "locked_files": [
+      "configs/phase6/AMENDMENT_2.md",
+      "configs/phase6/plan.yaml",
+      "src/mccormick/abbrev.py",
+      "src/mccormick/shuffle.c",
+      "experiments/phase6_controls.py",
+      "experiments/target_phase6_abbreviated.py"
+    ]
+  },
+  "result": {
+    "kinds": {
+      "light": {
+        "outcome": "NOT_DETECTED",
+        "readings": 104,
+        "readings_passing": 0,
+        "p_min": {
+          "C2": 7.691716021844474e-05,
+          "C3": 7.691716021844474e-05,
+          "C3r": 0.05945696484885778
+        },
+        "p_max": {
+          "C2": 0.0016152603645873394,
+          "C3": 0.04068917775555726,
+          "C3r": 0.2640566110299208
+        },
+        "share_fit_shuffles": 0.26869618670800793,
+        "share_fit_min": 0.225,
+        "share_fit_max": 0.3522012578616352,
+        "bits_per_fitting_group_min": 0.6481846034249187,
+        "bits_per_fitting_group_max": 0.8698806129141285
+      },
+      "skeleton": {
+        "outcome": "NOT_DETECTED",
+        "readings": 104,
+        "readings_passing": 0,
+        "p_min": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.007460964541189139,
+          "C3r": 0.2545188831628336
+        },
+        "p_max": {
+          "C2": 0.08383970463810476,
+          "C3": 0.5104222752095993,
+          "C3r": 0.5269594646565648
+        },
+        "share_fit_shuffles": 0.1867790458282515,
+        "share_fit_min": 0.11666666666666667,
+        "share_fit_max": 0.1949685534591195,
+        "bits_per_fitting_group_min": 0.6124193236299137,
+        "bits_per_fitting_group_max": 1.1687115362382678
+      },
+      "strong": {
+        "outcome": "NOT_DETECTED",
+        "readings": 104,
+        "readings_passing": 0,
+        "p_min": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.028997769402353664,
+          "C3r": 0.40035381893700484
+        },
+        "p_max": {
+          "C2": 0.08083993538958542,
+          "C3": 0.6681024536574109,
+          "C3r": 0.5638797015614183
+        },
+        "share_fit_shuffles": 0.17096073944098564,
+        "share_fit_min": 0.10833333333333334,
+        "share_fit_max": 0.18867924528301888,
+        "bits_per_fitting_group_min": 0.7470541645456084,
+        "bits_per_fitting_group_max": 1.3203835239443857
+      }
+    },
+    "level": 8.333333333333333e-05
+  }
+}
