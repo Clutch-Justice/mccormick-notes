@@ -1,7 +1,7 @@
 # STATE
 
-**Current phase:** Phase 5, control runs. First stage done, including the replacement lists of Amendment 1. Second stage prepared, waiting for the principal investigator. The notes have not been run.
-**Last updated:** 2026-12-22
+**Current phase:** Phase 5. All control runs and the final power gate are done. Waiting for the principal investigator's word on the run on the notes. The notes have not been run.
+**Last updated:** 2026-12-23
 
 ## Done
 - Protocol written (CLAUDE.md v1, Dec 10) and updated with Project Zodiac lessons (v2, Dec 22).
@@ -17,7 +17,8 @@
 - Phase 5, first control stage (Dec 22): GitHub and Mac identical on the sample (`results/phase5/parity.json`). For all three cipher kinds, both shuffle families and the running-text abbreviated-English families pass the first-stage power gate; the three abbreviated-English list families fail (`results/phase5/controls/gate_first.json`). Under the locked rule no kind can now be called STATISTICALLY_SUPPORTED; NOT_SUPPORTED, INCONCLUSIVE and a held result are still possible.
 - Amendment 1 (Dec 22, approved by the principal investigator): the three list families are replaced by lists matched to the notes' repetition (36% to 41%), seed 2026122903, generated once. If they fail too, the limit stands: no second amendment of this decoy type. Cap 600 CPU-hours for all control runs together. The original failed results stay in `results/phase5/controls/gate_first.json`. Final report must show both sets.
 - Replacement lists run once (Dec 22); GitHub and Mac identical on the sample (`results/phase5/parity_lists.json`). One symbol per letter and reordered columns now pass against all eight families. Several symbols per letter fails against two of the three matched list families, so it can reach at most INCONCLUSIVE (or a held result); that limit stands, no further amendment. Results: `results/phase5/controls/gate_lists.json`.
-- Next: second stage (`rest` job list is on `run/phase5-controls`), then the final power gate, then ask before the run on the notes.
+- Second stage and final power gate (Dec 23): GitHub and Mac identical on the sample (`results/phase5/parity_rest.json`). One symbol per letter and reordered columns pass against all eight families on the full decoy sets, so every verdict is open to them. Several symbols per letter passes against both shuffle families and the running-text families but fails against all three matched list families (the third dropped out in this stage), so it can reach at most INCONCLUSIVE (or a held result). Total control compute stayed under the 600 CPU-hour cap. Results: `results/phase5/controls/gate_rest.json`.
+- Next: ask before the run on the notes (`experiments/target_phase5_confirm.py`, once, on the Mac).
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -40,5 +41,4 @@
 
 ## Next (Phase 5, only on the principal investigator's word)
 1. Recommended first: a person checks `configs/phase1/adjudication.yaml` against the images. A changed transcription needs a dated amendment.
-2. `experiments/phase5_controls.py --mode plan --stage first`, time a pilot at full load on GitHub, report the size, then push `run/phase5-controls`. Fetch the results branch, then the same with `--stage rest`. Check that a sample matches this Mac.
-3. Only if the power gate passes: `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.
+2. `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.

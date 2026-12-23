@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "experiment": "phase5_parity",
+    "config_file": "configs/phase5/parity_rest.yaml",
+    "config_hash": "ed1accbb03c3f749d3c23d711d09ce72f2d1d8e77a2c54ecea5d049c1122c8d1",
+    "seed": 2026122901,
+    "git": {
+      "commit": "9e2951f9b8d35eb01d7a6027cf5a12074c775f2a",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T10:38:43+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T10:38:43+00:00",
+    "wall_clock_seconds": 0.181,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity_rest",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "rest",
+    "sample": "mac_sample_rest.json",
+    "comparison": "parity_rest.json",
+    "names": [
+      "C3",
+      "C4_light_running",
+      "C4m_strong_list"
+    ],
+    "units": [
+      2000,
+      5000,
+      9000,
+      12999
+    ]
+  },
+  "result": {
+    "compared": 36,
+    "identical": 36,
+    "same_model": true
+  }
+}

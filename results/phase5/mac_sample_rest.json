@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "experiment": "phase5_mac_sample",
+    "config_file": "configs/phase5/parity_rest.yaml",
+    "config_hash": "ed1accbb03c3f749d3c23d711d09ce72f2d1d8e77a2c54ecea5d049c1122c8d1",
+    "seed": 2026122901,
+    "git": {
+      "commit": "9e2951f9b8d35eb01d7a6027cf5a12074c775f2a",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T10:05:09+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T10:38:42+00:00",
+    "wall_clock_seconds": 75.798,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity_rest",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "rest",
+    "sample": "mac_sample_rest.json",
+    "comparison": "parity_rest.json",
+    "names": [
+      "C3",
+      "C4_light_running",
+      "C4m_strong_list"
+    ],
+    "units": [
+      2000,
+      5000,
+      9000,
+      12999
+    ]
+  },
+  "result": {
+    "rows": [
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 2000,
+        "value": -1408.380449,
+        "cpu": 5.820119
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 5000,
+        "value": -1404.603175,
+        "cpu": 5.851585
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 9000,
+        "value": -1396.875332,
+        "cpu": 5.6945500000000004
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 12999,
+        "value": -1404.683794,
+        "cpu": 2.698988
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_light_running",
+        "i": 2000,
+        "value": -1381.218421,
+        "cpu": 2.685244000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_light_running",
+        "i": 5000,
+        "value": -1533.549801,
+        "cpu": 2.738244000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_light_running",
+        "i": 9000,
+        "value": -1272.202381,
+        "cpu": 2.704821000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_light_running",
+        "i": 12999,
+        "value": -1449.968338,
+        "cpu": 2.8110930000000014
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 2000,
+        "value": -1391.332893,
+        "cpu": 4.047539
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 5000,
+        "value": -1373.115232,
+        "cpu": 4.110042
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 9000,
+        "value": -1317.675066,
+        "cpu": 3.2271779999999985
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4m_strong_list",
+        "i": 12999,
+        "value": -1376.259654,
+        "cpu": 3.350470999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 2000,
+        "value": -1112.446675,
+        "cpu": 6.979491999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 5000,
+        "value": -1096.451815,
+        "cpu": 6.919936
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 9000,
+        "value": -1112.591479,
+        "cpu": 7.063783999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 12999,
+        "value": -1091.748428,
+        "cpu": 6.612242000000002
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_light_running",
+        "i": 2000,
+        "value": -1163.012563,
+        "cpu": 6.772607000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_light_running",
+        "i": 5000,
+        "value": -1118.002513,
+        "cpu": 6.781268999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_light_running",
+        "i": 9000,
+        "value": -1160.118687,
+        "cpu": 6.886060999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_light_running",
+        "i": 12999,
+        "value": -1147.037688,
+        "cpu": 7.191974000000002
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 2000,
+        "value": -1085.447799,
+        "cpu": 7.416139000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 5000,
+        "value": -1077.895597,
+        "cpu": 7.630302999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 9000,
+        "value": -1079.406053,
+        "cpu": 7.162464999999997
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4m_strong_list",
+        "i": 12999,
+        "value": -1075.081761,
+        "cpu": 7.5415610000000015
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 2000,
+        "value": -1475.784676,
+        "cpu": 5.543538000000005
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 5000,
+        "value": -1507.343046,
+        "cpu": 5.438019000000004
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 9000,
+        "value": -1504.083223,
+        "cpu": 5.799832000000002
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 12999,
+        "value": -1482.745695,
+        "cpu": 5.5388069999999985
+      },
+      {
+        "kind": "columns",
+        "name": "C4_light_running",
+        "i": 2000,
+        "value": -1488.38247,
+        "cpu": 5.723689999999998
+      },
+      {
+        "kind": "columns",
+        "name": "C4_light_running",
+        "i": 5000,
+        "value": -1532.865789,
+        "cpu": 5.6823809999999995
+      },
+      {
+        "kind": "columns",
+        "name": "C4_light_running",
+        "i": 9000,
+        "value": -1591.875826,
+        "cpu": 6.426534000000004
+      },
+      {
+        "kind": "columns",
+        "name": "C4_light_running",
+        "i": 12999,
+        "value": -1595.797886,
+        "cpu": 6.486317
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 2000,
+        "value": -1554.067819,
+        "cpu": 6.227897999999996
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 5000,
+        "value": -1529.863517,
+        "cpu": 4.635244999999998
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 9000,
+        "value": -1442.633952,
+        "cpu": 4.352929000000003
+      },
+      {
+        "kind": "columns",
+        "name": "C4m_strong_list",
+        "i": 12999,
+        "value": -1459.454545,
+        "cpu": 3.7945040000000034
+      }
+    ],
+    "cpu_seconds_per_solve": {
+      "one_to_one": 3.811656166666667,
+      "homophonic": 7.079819416666666,
+      "columns": 5.4708078333333345
+    },
+    "model_sha256": "4816b2d81c3c59548415d93059ac21a945f3b0496d335ed075d2da37557f0a23"
+  }
+}
