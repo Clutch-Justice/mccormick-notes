@@ -3,7 +3,9 @@ from __future__ import annotations
 
 import json
 import subprocess
-from typing import Dict
+from typing import Dict, Sequence
+
+import numpy as np
 
 from .guard import private_path, refuse_on_ci
 from .runmeta import ROOT, load_config, sha256_file
@@ -11,7 +13,7 @@ from .runmeta import ROOT, load_config, sha256_file
 LOCK = ROOT / "configs/phase5/LOCK.json"
 PLAN = ROOT / "configs/phase5/plan.yaml"
 STATUS = ("CONFIRMATORY", "EXPLORATORY", "UNTESTABLE_DO_NOT_RUN")
-VERDICTS = ("UNTESTABLE_AT_THIS_LENGTH", "NOT_SUPPORTED", "INCONCLUSIVE", "HELD_FOR_PRINCIPAL_INVESTIGATOR")
+VERDICTS = ("UNTESTABLE_AT_THIS_LENGTH", "NOT_SUPPORTED", "INCONCLUSIVE")
 
 
 class NotPermitted(RuntimeError):
@@ -57,8 +59,27 @@ def public(x, path: str = "result"):
 
 
 PUBLIC_KEYS = {"one_to_one", "homophonic", "columns", "verdict", "readings", "readings_beating_all_decoys", "score_min",
-               "score_max", "p_max", "decoys", "level", "C2", "C3", "C4_light_running", "C4_light_list",
+               "score_max", "p_max", "level", "C2", "C3", "C4_light_running", "C4_light_list",
                "C4_skeleton_running", "C4_skeleton_list", "C4_strong_running", "C4_strong_list", "kinds"}
+
+
+def summary(scores: Sequence[float], decoys: Dict, power: Dict, lev: float, plan: Dict) -> Dict:
+    """Public-style statistics for one cipher kind, plus whether the result must be held back.
+
+    hold_back is wider than the verdict: a score that beats the shuffles and looks like a true cipher in even one
+    reading could mean that the text found is right, whatever the other families say."""
+    from . import confirm as T
+
+    ans = {g: np.array([r["score"] for r in decoys["answers"] if r["genre"] == g and r["misread"]]) for g in T.GENRES}
+    fam = {f: np.array(decoys[f]) for f in plan["decoys"]["families"]}
+    gate = {f: power[f]["passes"] for f in fam}
+    ps = {f: [T.p_high(s, d) for s in scores] for f, d in fam.items()}
+    d = plan["decision"]
+    fits = [max(T.p_low(s, a) for a in ans.values()) > d["must_fit_above"] for s in scores]
+    near = [all(ps[f][i] < lev for f in d["required_families"]) and fits[i] for i in range(len(scores))]
+    return {"verdict": T.verdict(scores, fam, ans, gate, lev, plan), "hold_back": any(near), "readings": len(scores),
+            "readings_beating_all_decoys": sum(all(ps[f][i] < lev for f in ps) for i in range(len(scores))),
+            "score_min": float(min(scores)), "score_max": float(max(scores)), "p_max": {f: max(v) for f, v in ps.items()}}
 
 
 def hold(rel: str, payload: Dict) -> None:

@@ -38,7 +38,7 @@ def main():
                 ok = [r["ge_truth"] for r in rows]
                 part = lambda m: [r for r in rows if r["misread"] == m]      # noqa: E731
                 res[k]["genres"][g] = {"n": n, "successes": sum(ok), "share": float(np.mean(ok)),
-                                       "ci95": list(clopper_pearson(sum(ok), n)),
+                                       "ci95": list(clopper_pearson(sum(ok), n, 0.95)),
                                        "share_clean": float(np.mean([r["ge_truth"] for r in part(False)])),
                                        "share_misread": float(np.mean([r["ge_truth"] for r in part(True)])),
                                        "letters_correct_clean": float(np.mean([r["letters_correct"] for r in part(False)])),

@@ -86,9 +86,9 @@ def power(answers: Dict[str, np.ndarray], decoys: np.ndarray, lev: float, thresh
     ok = {g: np.array([p_high(s, decoys) < lev for s in v]) for g, v in answers.items()}
     both = np.logical_and(*ok.values())
     share = float(np.mean([v.mean() for v in ok.values()]))
-    return {"share": share, "by_genre": {g: {"share": float(v.mean()), "ci95": list(clopper_pearson(int(v.sum()), len(v)))}
+    return {"share": share, "by_genre": {g: {"share": float(v.mean()), "ci95": list(clopper_pearson(int(v.sum()), len(v), 0.95))}
                                          for g, v in ok.items()},
-            "files_both_succeed": {"share": float(both.mean()), "ci95": list(clopper_pearson(int(both.sum()), len(both)))},
+            "files_both_succeed": {"share": float(both.mean()), "ci95": list(clopper_pearson(int(both.sum()), len(both), 0.95))},
             "passes": share >= threshold}
 
 
