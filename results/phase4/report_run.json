@@ -1,0 +1,788 @@
+{
+  "meta": {
+    "experiment": "phase4_report",
+    "config_file": "configs/phase4/report.yaml",
+    "config_hash": "ade89529a5ef33a532cbb1b8ddcca6b2a8ab3863d898ccc28fa8448ec65f3c04",
+    "seed": 0,
+    "git": {
+      "commit": "c5ad6aff8bbe20fc371a9c98483d53a244fca1e8",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T01:00:04+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-23T01:00:04+00:00",
+    "wall_clock_seconds": 0.276,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase4_report",
+    "output": "phase4/report_run.json",
+    "template": "configs/phase4/templates/phase4_preregistration.md",
+    "report": "reports/phase4_preregistration.md",
+    "claims_ledger": "reports/claims_ledger.csv",
+    "ledger_configs": [
+      "configs/phase0/report.yaml",
+      "configs/phase1/report.yaml",
+      "configs/phase2/report.yaml",
+      "configs/phase3/report.yaml",
+      "configs/phase4/report.yaml"
+    ],
+    "claims": [
+      {
+        "id": "P4-1",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-2",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-3",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-4",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-5",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-6",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-7",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-8",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, running: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "running",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-9",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-10",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-11",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-12",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-13",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-14",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-15",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-16",
+        "label": "CONTROL",
+        "statement": "Solver gate, one_to_one, list: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "genres",
+          "list",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-17",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-18",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-19",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-20",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-21",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-22",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-23",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-24",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, running: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "running",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-25",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-26",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-27",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-28",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-29",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-30",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-31",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-32",
+        "label": "CONTROL",
+        "statement": "Solver gate, homophonic, list: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "genres",
+          "list",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-33",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-34",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-35",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-36",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-37",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-38",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-39",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-40",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, running: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "running",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-41",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: successes",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-42",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: n",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-43",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: share",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-44",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: lower 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-45",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: upper 95% bound",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-46",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: share_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "share_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-47",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: letters_correct_clean",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "letters_correct_clean"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-48",
+        "label": "CONTROL",
+        "statement": "Solver gate, columns, list: letters_correct_misread",
+        "file": "results/phase4/solver_gate.json",
+        "path": [
+          "kinds",
+          "columns",
+          "genres",
+          "list",
+          "letters_correct_misread"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P4-49",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: first_stage_cpu_hours",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "first_stage_cpu_hours"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P4-50",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: total_at_most",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "total_at_most"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P4-51",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: total_with_margin",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "total_with_margin"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "P4-52",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: budget",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "budget"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-53",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: decoys_solved_at_most",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "decoys_solved_at_most"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P4-54",
+        "label": "CONTROL",
+        "statement": "Phase 5 projection: notes_minutes_on_mac",
+        "file": "results/phase4/cost.json",
+        "path": [
+          "notes_minutes_on_mac"
+        ],
+        "fmt": "int"
+      }
+    ]
+  },
+  "result": {
+    "claims": 54,
+    "unused": [
+      "P4-14",
+      "P4-22",
+      "P4-30",
+      "P4-38",
+      "P4-46",
+      "P4-6"
+    ]
+  }
+}
