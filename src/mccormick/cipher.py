@@ -11,7 +11,8 @@ from .structure import CODE, Layout
 
 KINDS = ["one_to_one", "homophonic", "columns"]
 SHUFFLES = ["C2", "C3"]
-DECOYS = SHUFFLES + F.C4
+MATCHED_LISTS = ["C4m_light_list", "C4m_skeleton_list", "C4m_strong_list"]      # Phase 5 amendment 1
+DECOYS = SHUFFLES + F.C4 + MATCHED_LISTS      # append only: the position seeds the random numbers
 
 
 def pool(role: str, words: Dict, cfg: Dict) -> List[str]:
@@ -78,6 +79,29 @@ def known_answer(kind: str, L: Layout, plan: Dict, cfg: Dict, genre: str, fid: s
     return y, runs, page, (page if kind == "columns" else runs), np.array([key[v] for v in y[m].tolist()])
 
 
+def repeat_share(x: np.ndarray, L: Layout) -> float:
+    """Share of three-character strings inside runs that repeat an earlier one (Phase 2 measure R3)."""
+    s = L.starts[3]
+    g = (x[s] * 64 + x[s + 1]) * 64 + x[s + 2]
+    return 1 - len(np.unique(g)) / len(g)
+
+
+def matched_list(strength: str, L: Layout, plan: Dict, cfg: Dict, rng) -> np.ndarray:
+    """An abbreviated-English list that repeats itself about as much as the notes do (Phase 5 amendment 1)."""
+    a = cfg["amendment_1"]
+    path, sha = plan["corpus"]["file"], plan["corpus"]["sha256"]
+    files = pool("decoy", F.brown_words(path, sha), cfg)
+    digit = L.code >= 26
+    want, (lo, hi), (v0, v1) = len(np.unique(L.code[~digit])), a["repeat_share_3"], a["different_words"]
+    for _ in range(a["max_draws"]):
+        words = F.forms(path, sha, files[int(rng.integers(len(files)))], strength)
+        entries = int(np.exp(rng.uniform(np.log(v0), np.log(v1 + 1))))
+        x = F.fill(L, digit, words, "list", rng, entries)
+        if lo <= repeat_share(x, L) <= hi and abs(len(np.unique(x[~digit])) - want) <= a["distinct_letters_within"]:
+            return x
+    raise RuntimeError("no list met the matching target; amendment 1 says to stop")
+
+
 def decoy(name: str, kind: str, L: Layout, plan: Dict, cfg: Dict, rng) -> np.ndarray:
     """Symbols of one decoy as the solver sees them."""
     if name in SHUFFLES:
@@ -86,6 +110,9 @@ def decoy(name: str, kind: str, L: Layout, plan: Dict, cfg: Dict, rng) -> np.nda
             return code
         return code[code < 26]                  # same number of letters on each page
     _, strength, genre = name.split("_")
+    if name in MATCHED_LISTS:
+        x = matched_list(strength, L, plan, cfg, rng)
+        return x if kind == "homophonic" else x[L.code < 26]
     path, sha = plan["corpus"]["file"], plan["corpus"]["sha256"]
     files = pool("decoy", F.brown_words(path, sha), cfg)
     fid = files[int(rng.integers(len(files)))]

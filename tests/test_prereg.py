@@ -78,12 +78,12 @@ def test_verdicts():
     assert r["verdict"] == "NOT_SUPPORTED" and not r["hold_back"]
     assert run([-1000.0] * 103 + [-1350.0])["verdict"] == "INCONCLUSIVE"           # must hold in every reading
     assert run(-1000, gate=["C3"])["verdict"] == "UNTESTABLE_AT_THIS_LENGTH"
-    assert run(-1000, gate=["C4_strong_list"])["verdict"] == "INCONCLUSIVE"        # capped
+    assert run(-1000, gate=["C4m_strong_list"])["verdict"] == "INCONCLUSIVE"        # capped
     assert run(-1000, c4=-1000)["verdict"] == "INCONCLUSIVE"
 
 
 def test_near_miss_is_held_back():
-    assert run(-1000, gate=["C4_strong_list"])["hold_back"]
+    assert run(-1000, gate=["C4m_strong_list"])["hold_back"]
     assert run([-1000.0] + [-1350.0] * 103)["hold_back"]
 
 
@@ -116,7 +116,36 @@ def test_preregistration_agrees_with_the_plan():
     lo, hi = c["solver"]["columns"]["widths"]
     for s in (f"({lo} to {hi})", f"p < {d['alpha']}", f"covers {d['trials_corrected_for']} trials", "all 104",
               f"at least {c['gate']['threshold']:.0%} of cases", f"errors in {PLAN['known_answers']['misread']:.0%} of characters",
-              f"at most {PLAN['run']['max_total_cpu_hours']} CPU-hours", f"lower than {1 - d['reject_below']:.0%} of true ciphers",
+              f"The cap is {PLAN['run']['max_total_cpu_hours']} CPU-hours", f"lower than {1 - d['reject_below']:.0%} of true ciphers",
               "Eight families"):
         assert s in text, s
     assert "Z13" not in text and "Z32" not in text
+
+
+def test_amendment_1_lists_meet_their_target_and_nothing_else_moved():
+    from mccormick import cipher as K
+    from mccormick.structure import MEASURES, measure
+    a = PLAN["amendment_1"]
+    text = (ROOT / "PREREGISTRATION.md").read_text()
+    lo, hi = a["repeat_share_3"]
+    for s in (f"from {lo:.0%} to {hi:.0%}", str(a["seed"]), "There will be no further amendment of this decoy type"):
+        assert s in text, s
+    assert set(a["replaces"].values()) == set(K.MATCHED_LISTS) and len(FAM) == 8 and not set(a["replaces"]) & set(FAM)
+    cfg, plan2, _, layouts = T.setup()
+    c = {**cfg["solver"], "file_roles": cfg["file_roles"], "amendment_1": a}
+    for name in K.MATCHED_LISTS:
+        for i in range(4):
+            L = layouts[i * 30]
+            x = K.decoy(name, "homophonic", L, plan2, c, np.random.default_rng([5, i]))      # not the recorded seed
+            y = K.decoy(name, "homophonic", L, plan2, c, np.random.default_rng([5, i]))
+            r3 = K.repeat_share(x, L)
+            assert (x == y).all() and lo <= r3 <= hi
+            assert r3 == pytest.approx(measure(x, L)[0][MEASURES.index("R3")])
+            assert (x[L.code >= 26] == L.code[L.code >= 26]).all()
+
+
+def test_other_decoys_are_unchanged_by_amendment_1():
+    """Rebuild two first-stage decoys' text: the generator must give what it gave before the amendment."""
+    from mccormick import cipher as K
+    assert K.DECOYS[:8] == ["C2", "C3", "C4_light_running", "C4_light_list", "C4_skeleton_running", "C4_skeleton_list",
+                            "C4_strong_running", "C4_strong_list"]

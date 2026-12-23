@@ -1,0 +1,10 @@
+# As parity.yaml, for the replacement list decoys (amendment 1). Run on the Mac only after GitHub has finished.
+experiment: phase5_parity_lists
+seed: 2026122901        # the list decoys themselves use the seed recorded in amendment 1
+budget_seconds: 900
+workers: 3
+stage: lists
+sample: mac_sample_lists.json
+comparison: parity_lists.json
+names: [C4m_light_list, C4m_skeleton_list, C4m_strong_list]
+units: [0, 700, 1400, 1999]

@@ -60,7 +60,8 @@ def public(x, path: str = "result"):
 
 PUBLIC_KEYS = {"one_to_one", "homophonic", "columns", "verdict", "readings", "readings_beating_all_decoys", "score_min",
                "score_max", "p_max", "level", "C2", "C3", "C4_light_running", "C4_light_list",
-               "C4_skeleton_running", "C4_skeleton_list", "C4_strong_running", "C4_strong_list", "kinds"}
+               "C4_skeleton_running", "C4_skeleton_list", "C4_strong_running", "C4_strong_list", "kinds",
+               "C4m_light_list", "C4m_skeleton_list", "C4m_strong_list"}
 
 
 def summary(scores: Sequence[float], decoys: Dict, power: Dict, lev: float, plan: Dict) -> Dict:

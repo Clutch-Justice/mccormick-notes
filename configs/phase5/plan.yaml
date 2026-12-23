@@ -16,7 +16,7 @@ tests:                 # the only things that may be run on the notes, and how e
 readings: "the four frozen variants and the 100 sampled readings of Phase 2 (configs/phase2/plan.yaml); a verdict must hold in all of them"
 
 decoys:                # each decoy is laid out on, or shuffled from, a randomly drawn reading, and solved exactly as the notes are
-  families: [C2, C3, C4_light_running, C4_light_list, C4_skeleton_running, C4_skeleton_list, C4_strong_running, C4_strong_list]
+  families: [C2, C3, C4_light_running, C4m_light_list, C4_skeleton_running, C4m_skeleton_list, C4_strong_running, C4m_strong_list]     # C4m: amendment 1
   first_stage: 2000    # per family and cipher kind
   total: 13000         # second stage only for pairs whose power reaches the threshold in the first stage
 known_answers: {files: gate, genres: [running, list], misread: 0.05, also_reported_clean: true}
@@ -52,14 +52,14 @@ exploratory_abbreviated_english:
   content_mode: "NOT AUTHORIZED. Listing candidate words needs the principal investigator's written go-ahead, recorded as a dated amendment, and is private."
 
 run:                   # control runs on GitHub Actions
-  matrix: {workers: 4, max_job_hours: 1.0, safety: 1.5}
-  max_total_cpu_hours: 800
+  matrix: {workers: 4, max_job_hours: 1.0, safety: 1.25}     # margin on speeds measured on GitHub in the first stage
+  max_total_cpu_hours: 600     # amendment 1; all control runs together, those already done included
 
 amendment_1:           # 2026-12-22; explained in PREREGISTRATION.md. Fixed before any new list was generated.
   replaces: {C4_light_list: C4m_light_list, C4_skeleton_list: C4m_skeleton_list, C4_strong_list: C4m_strong_list}
   repeat_share_3: [0.36, 0.41]      # Phase 2 measure R3; inclusive, nothing accepted outside
   distinct_letters_within: 3        # the Phase 2 rule, omitted by mistake from the first Phase 5 lists
-  different_words: [15, 600]        # drawn evenly on a logarithmic scale; use falls as 1/rank, as before
+  different_words: [15, 600]        # entries in the list (a common word can be entered twice, as before), drawn evenly on a logarithmic scale; use falls as 1/rank, as before
   max_draws: 1000                   # per decoy; if none fits, the run stops with an error
   seed: 2026122903
   further_amendments_of_this_family: none

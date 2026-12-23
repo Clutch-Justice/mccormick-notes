@@ -110,12 +110,13 @@ def forms(path: str, sha: str, fid: str, strength: str) -> List[np.ndarray]:
     return [np.array([CODE[c] for c in w]) for w in out if w]
 
 
-def fill(L: Layout, hold: np.ndarray, words: List[np.ndarray], genre: str, rng: np.random.Generator) -> np.ndarray:
+def fill(L: Layout, hold: np.ndarray, words: List[np.ndarray], genre: str, rng: np.random.Generator,
+         entries: int | None = None) -> np.ndarray:
     """Fill the free positions run by run with whole words. The last word in a run is one that fits exactly if the
     source has one, otherwise a word cut to fit."""
     out = L.code.copy()
     if genre == "list":
-        V = int(rng.integers(15, 81))
+        V = int(rng.integers(15, 81)) if entries is None else entries      # entries: Phase 5 amendment 1
         long = [i for i, w in enumerate(words) if len(w) >= 2]
         pick = [words[i] for i in rng.choice(long, size=V, replace=False)]
         p = 1 / np.arange(1, V + 1)

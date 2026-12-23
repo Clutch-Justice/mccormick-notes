@@ -53,7 +53,7 @@ jobs:
           path: results/phase5/controls/chunks
       - run: |
           STAGE=$(python3 -c 'import json;print(json.load(open("configs/ci/phase5_matrix.json"))["include"][0]["stage"])')
-          if [ "$STAGE" = rest ]; then
+          if [ "$STAGE" != first ]; then
             git fetch origin results/phase5-controls
             git archive FETCH_HEAD results/phase5/controls/chunks | tar -x
           fi

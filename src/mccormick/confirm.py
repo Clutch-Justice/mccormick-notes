@@ -52,7 +52,8 @@ def decoy(kind: str, name: str, i: int, seed: Sequence[int]) -> float:
     rng = np.random.default_rng([*seed, K.KINDS.index(kind), K.DECOYS.index(name), i])
     L = layouts[int(rng.integers(len(layouts)))]
     _, runs, page = K.view(kind, L)
-    x = K.decoy(name, kind, L, plan2, {**cfg["solver"], "file_roles": cfg["file_roles"]}, rng)
+    x = K.decoy(name, kind, L, plan2, {**cfg["solver"], "file_roles": cfg["file_roles"],
+                                       "amendment_1": load_config(PLAN)["amendment_1"]}, rng)
     return S.solve(kind, x, runs, page, model(), rng, cfg["solver"])["score"] / len(x)
 
 

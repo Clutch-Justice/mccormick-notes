@@ -14,7 +14,6 @@ from mccormick.prereg import check_lock  # noqa: E402
 from mccormick.runmeta import ROOT, Run, load_config  # noqa: E402
 from phase5_controls import DIR, work  # noqa: E402
 
-SAMPLE = ROOT / "results/phase5/mac_sample.json"
 
 
 def timed(kind, name, i, seed):
@@ -30,16 +29,17 @@ def main():
     args = p.parse_args()
     check_lock()
     cfg = load_config(args.config)
+    sample = ROOT / "results/phase5" / cfg.get("sample", "mac_sample.json")
     if args.mode == "sample":
-        with Run("phase5_mac_sample", args, cfg, out_path=SAMPLE) as run:
+        with Run("phase5_mac_sample", args, cfg, out_path=sample) as run:
             T.model()
             rows = Parallel(cfg["workers"])(delayed(timed)(k, n, i, cfg["seed"])
                                             for k in K.KINDS for n in cfg["names"] for i in cfg["units"])
             cpu = {k: sum(r["cpu"] for r in rows if r["kind"] == k) / sum(r["kind"] == k for r in rows) for k in K.KINDS}
             run.result.update({"rows": rows, "cpu_seconds_per_solve": cpu, "model_sha256": T.model().sha256})
         return
-    with Run("phase5_parity", args, cfg, out_path=ROOT / "results/phase5/parity.json") as run:
-        mine = json.loads(SAMPLE.read_text())["result"]
+    with Run("phase5_parity", args, cfg, out_path=ROOT / "results/phase5" / cfg.get("comparison", "parity.json")) as run:
+        mine = json.loads(sample.read_text())["result"]
         theirs, models = {}, set()
         for f in (DIR / "chunks").glob(f"{cfg['stage']}_*.json"):
             r = json.loads(f.read_text())["result"]

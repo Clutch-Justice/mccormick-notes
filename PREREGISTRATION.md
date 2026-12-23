@@ -100,7 +100,7 @@ Approved by the principal investigator before any new list was generated. The no
 
 **What changes.**
 - **Target, fixed before any new list was generated:** the share of three-character strings that repeat an earlier one must be from 36% to 41%. This is the range measured on the notes across all readings in Phase 2. There is no tolerance outside it: a list that misses is discarded and drawn again before it is ever solved.
-- **Still abbreviated-English lists.** The abbreviation rules, three strengths, layout, source files and the way word use falls off with rank are unchanged. To make the target reachable, the number of different words in a list is drawn from a wider range, 15 to 600, evenly on a logarithmic scale.
+- **Still abbreviated-English lists.** The abbreviation rules, three strengths, layout, source files and the way word use falls off with rank are unchanged. To make the target reachable, the number of word entries in a list is drawn from a wider range, 15 to 600, evenly on a logarithmic scale. As before, a common word can be entered more than once.
 - **Different letters:** within 3 of the reading's own count, the existing Phase 2 rule.
 - **Generated once,** from seed 2026122903. No regenerating and no retuning after the results are seen.
 - **The new families replace the old ones** in the power gate and the decision rule: `C4m_light_list`, `C4m_skeleton_list`, `C4m_strong_list`. There are still eight families. The other five keep their first-stage results and are not re-run.
