@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "experiment": "phase5_parity",
+    "config_file": "configs/phase5/parity.yaml",
+    "config_hash": "440e54d740ab399fa70adf47946ebf2fd77b5d1be7a4370bb741a99ddf846311",
+    "seed": 2026122901,
+    "git": {
+      "commit": "8a5705112ea9dd79651c020c57000a15b61a7cba",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T02:40:26+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T02:40:26+00:00",
+    "wall_clock_seconds": 0.062,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "first",
+    "names": [
+      "C2",
+      "C3",
+      "C4_strong_list",
+      "answers"
+    ],
+    "units": [
+      0,
+      1,
+      200,
+      400
+    ]
+  },
+  "result": {
+    "compared": 48,
+    "identical": 48,
+    "same_model": true
+  }
+}

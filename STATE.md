@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 4 complete and locked. Phase 5 not started; waiting for the principal investigator.
+**Current phase:** Phase 5, control runs. First stage done; second stage prepared, waiting for the principal investigator. The notes have not been run.
 **Last updated:** 2026-12-22
 
 ## Done
@@ -14,6 +14,7 @@
 - Phase 2 (Dec 22): notes compared with matched decoys in all readings. Different from random and shuffled strings and from the one homophonic cipher design tested; most abbreviated-English types and one-to-one ciphers failed the power gate and are UNTESTABLE AT THIS LENGTH (not run on the notes). No hypothesis eliminated. Plan `configs/phase2/plan.yaml` was not amended. Report: `reports/phase2_system.md`.
 - Phase 3 (Dec 22): information limits. Two pages are enough in principle for simple letter ciphers, not enough for a codebook or arbitrary personal forms, and leave abbreviated English without one certain reading even when the rule is known. No test of the notes was made. Report: `reports/phase3_limits.md`.
 - Phase 4 (Dec 22): solver strengthened and passed its gate for all three simple letter ciphers on known answers. `PREREGISTRATION.md` locked by `configs/phase5/LOCK.json`. Scope set by the principal investigator: simple letter ciphers confirmatory; abbreviated English exploratory (Phase 6); codebooks and arbitrary personal shorthand untestable, not run. Nothing was run on the notes. Report: `reports/phase4_preregistration.md`.
+- Phase 5, first control stage (Dec 22): GitHub and Mac identical on the sample (`results/phase5/parity.json`). For all three cipher kinds, both shuffle families and the running-text abbreviated-English families pass the first-stage power gate; the three abbreviated-English list families fail (`results/phase5/controls/gate_first.json`). Under the locked rule no kind can now be called STATISTICALLY_SUPPORTED; NOT_SUPPORTED, INCONCLUSIVE and a held result are still possible.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
