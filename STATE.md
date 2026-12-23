@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 5 complete. Phase 6 (exploratory) not started; it needs the principal investigator's word.
+**Current phase:** Phase 6, amendment drafted (`configs/phase6/AMENDMENT_2_DRAFT.md`), waiting for the principal investigator's approval. Nothing is locked and nothing of Phase 6 has been run on the notes.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -40,5 +40,7 @@
 - Never open or print anything in `private/` without the principal investigator's direction.
 
 ## Next (Phase 6, only on the principal investigator's word)
-1. Exploratory abbreviated-English test, statistics only (PREREGISTRATION.md section 7). Its code and controls are committed as a dated amendment and the lock is renewed before anything runs on the notes. It must pass its own power gate, and may turn out to be untestable.
-2. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
+1. On approval of the Amendment 2 draft: rename it to `configs/phase6/AMENDMENT_2.md`, commit, run `experiments/phase6_lock.py`, commit the lock. The Phase 5 lock and PREREGISTRATION.md stay untouched.
+2. Gate: push `run/phase6-controls` (6 jobs). Compare a sample with the Mac, report, stop.
+3. Strengths that pass: `experiments/target_phase6_abbreviated.py`, once, on the Mac, only on the principal investigator's word. If it prints HELD, stop and tell the principal investigator; commit nothing.
+4. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
