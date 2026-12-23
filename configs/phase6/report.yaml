@@ -1,0 +1,1331 @@
+experiment: phase6_report
+output: phase6/report_run.json
+template: configs/phase6/templates/phase6_exploratory.md
+report: reports/phase6_exploratory.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs:
+- configs/phase0/report.yaml
+- configs/phase1/report.yaml
+- configs/phase2/report.yaml
+- configs/phase3/report.yaml
+- configs/phase4/report.yaml
+- configs/phase5/report.yaml
+- configs/phase6/report.yaml
+claims:
+- id: P6-1
+  label: NOTES
+  statement: EXPLORATORY kinds.light.outcome
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - outcome
+  fmt: raw
+- id: P6-2
+  label: NOTES
+  statement: EXPLORATORY kinds.light.readings_passing
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - readings_passing
+  fmt: int
+- id: P6-3
+  label: NOTES
+  statement: EXPLORATORY kinds.light.readings
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - readings
+  fmt: int
+- id: P6-4
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_min.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_min
+  - C3r
+  fmt: g3
+- id: P6-5
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_max.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_max
+  - C3r
+  fmt: g3
+- id: P6-6
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.outcome
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - outcome
+  fmt: raw
+- id: P6-7
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.readings_passing
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - readings_passing
+  fmt: int
+- id: P6-8
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.readings
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - readings
+  fmt: int
+- id: P6-9
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_min.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_min
+  - C3r
+  fmt: g3
+- id: P6-10
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_max.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_max
+  - C3r
+  fmt: g3
+- id: P6-11
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.outcome
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - outcome
+  fmt: raw
+- id: P6-12
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.readings_passing
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - readings_passing
+  fmt: int
+- id: P6-13
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.readings
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - readings
+  fmt: int
+- id: P6-14
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_min.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_min
+  - C3r
+  fmt: g3
+- id: P6-15
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_max.C3r
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_max
+  - C3r
+  fmt: g3
+- id: P6-16
+  label: NOTES
+  statement: EXPLORATORY level
+  file: results/phase6/exploratory.json
+  path:
+  - level
+  fmt: g3
+- id: P6-17
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_min.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_min
+  - C2
+  fmt: g3
+- id: P6-18
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_max.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_max
+  - C2
+  fmt: g3
+- id: P6-19
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_min.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_min
+  - C3
+  fmt: g3
+- id: P6-20
+  label: NOTES
+  statement: EXPLORATORY kinds.light.p_max.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_max
+  - C3
+  fmt: g3
+- id: P6-21
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_min.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_min
+  - C2
+  fmt: g3
+- id: P6-22
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_max.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_max
+  - C2
+  fmt: g3
+- id: P6-23
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_min.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_min
+  - C3
+  fmt: g3
+- id: P6-24
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.p_max.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - p_max
+  - C3
+  fmt: g3
+- id: P6-25
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_min.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_min
+  - C2
+  fmt: g3
+- id: P6-26
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_max.C2
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_max
+  - C2
+  fmt: g3
+- id: P6-27
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_min.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_min
+  - C3
+  fmt: g3
+- id: P6-28
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.p_max.C3
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - p_max
+  - C3
+  fmt: g3
+- id: P6-29
+  label: NOTES
+  statement: EXPLORATORY kinds.light.share_fit_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - share_fit_min
+  fmt: pct
+- id: P6-30
+  label: NOTES
+  statement: EXPLORATORY kinds.light.share_fit_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - share_fit_max
+  fmt: pct
+- id: P6-31
+  label: NOTES
+  statement: EXPLORATORY kinds.light.share_fit_shuffles
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - share_fit_shuffles
+  fmt: pct
+- id: P6-32
+  label: NOTES
+  statement: EXPLORATORY kinds.light.bits_per_fitting_group_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - bits_per_fitting_group_min
+  fmt: g3
+- id: P6-33
+  label: NOTES
+  statement: EXPLORATORY kinds.light.bits_per_fitting_group_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - bits_per_fitting_group_max
+  fmt: g3
+- id: P6-34
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.share_fit_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - share_fit_min
+  fmt: pct
+- id: P6-35
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.share_fit_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - share_fit_max
+  fmt: pct
+- id: P6-36
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.share_fit_shuffles
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - share_fit_shuffles
+  fmt: pct
+- id: P6-37
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.bits_per_fitting_group_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - bits_per_fitting_group_min
+  fmt: g3
+- id: P6-38
+  label: NOTES
+  statement: EXPLORATORY kinds.skeleton.bits_per_fitting_group_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - skeleton
+  - bits_per_fitting_group_max
+  fmt: g3
+- id: P6-39
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.share_fit_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - share_fit_min
+  fmt: pct
+- id: P6-40
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.share_fit_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - share_fit_max
+  fmt: pct
+- id: P6-41
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.share_fit_shuffles
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - share_fit_shuffles
+  fmt: pct
+- id: P6-42
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.bits_per_fitting_group_min
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - bits_per_fitting_group_min
+  fmt: g3
+- id: P6-43
+  label: NOTES
+  statement: EXPLORATORY kinds.strong.bits_per_fitting_group_max
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - strong
+  - bits_per_fitting_group_max
+  fmt: g3
+- id: P6-44
+  label: CONTROL
+  statement: strengths.light.power.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - power
+  - by_file
+  - successes
+  fmt: int
+- id: P6-45
+  label: CONTROL
+  statement: strengths.light.power.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - power
+  - by_file
+  - n
+  fmt: int
+- id: P6-46
+  label: CONTROL
+  statement: strengths.light.power.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - power
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-47
+  label: CONTROL
+  statement: strengths.light.power.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - power
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-48
+  label: CONTROL
+  statement: strengths.light.gaps_ignored.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - gaps_ignored
+  - by_file
+  - successes
+  fmt: int
+- id: P6-49
+  label: CONTROL
+  statement: strengths.light.gaps_ignored.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - gaps_ignored
+  - by_file
+  - n
+  fmt: int
+- id: P6-50
+  label: CONTROL
+  statement: strengths.light.gaps_ignored.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-51
+  label: CONTROL
+  statement: strengths.light.gaps_ignored.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-52
+  label: CONTROL
+  statement: strengths.light.relabel.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - by_file
+  - successes
+  fmt: int
+- id: P6-53
+  label: CONTROL
+  statement: strengths.light.relabel.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - by_file
+  - n
+  fmt: int
+- id: P6-54
+  label: CONTROL
+  statement: strengths.light.relabel.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-55
+  label: CONTROL
+  statement: strengths.light.relabel.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-56
+  label: CONTROL
+  statement: strengths.light.near.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - by_file
+  - successes
+  fmt: int
+- id: P6-57
+  label: CONTROL
+  statement: strengths.light.near.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - by_file
+  - n
+  fmt: int
+- id: P6-58
+  label: CONTROL
+  statement: strengths.light.near.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-59
+  label: CONTROL
+  statement: strengths.light.near.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-60
+  label: CONTROL
+  statement: strengths.skeleton.power.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - power
+  - by_file
+  - successes
+  fmt: int
+- id: P6-61
+  label: CONTROL
+  statement: strengths.skeleton.power.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - power
+  - by_file
+  - n
+  fmt: int
+- id: P6-62
+  label: CONTROL
+  statement: strengths.skeleton.power.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - power
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-63
+  label: CONTROL
+  statement: strengths.skeleton.power.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - power
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-64
+  label: CONTROL
+  statement: strengths.skeleton.gaps_ignored.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - gaps_ignored
+  - by_file
+  - successes
+  fmt: int
+- id: P6-65
+  label: CONTROL
+  statement: strengths.skeleton.gaps_ignored.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - gaps_ignored
+  - by_file
+  - n
+  fmt: int
+- id: P6-66
+  label: CONTROL
+  statement: strengths.skeleton.gaps_ignored.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-67
+  label: CONTROL
+  statement: strengths.skeleton.gaps_ignored.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-68
+  label: CONTROL
+  statement: strengths.skeleton.relabel.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - by_file
+  - successes
+  fmt: int
+- id: P6-69
+  label: CONTROL
+  statement: strengths.skeleton.relabel.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - by_file
+  - n
+  fmt: int
+- id: P6-70
+  label: CONTROL
+  statement: strengths.skeleton.relabel.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-71
+  label: CONTROL
+  statement: strengths.skeleton.relabel.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-72
+  label: CONTROL
+  statement: strengths.skeleton.near.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - by_file
+  - successes
+  fmt: int
+- id: P6-73
+  label: CONTROL
+  statement: strengths.skeleton.near.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - by_file
+  - n
+  fmt: int
+- id: P6-74
+  label: CONTROL
+  statement: strengths.skeleton.near.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-75
+  label: CONTROL
+  statement: strengths.skeleton.near.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-76
+  label: CONTROL
+  statement: strengths.strong.power.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - power
+  - by_file
+  - successes
+  fmt: int
+- id: P6-77
+  label: CONTROL
+  statement: strengths.strong.power.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - power
+  - by_file
+  - n
+  fmt: int
+- id: P6-78
+  label: CONTROL
+  statement: strengths.strong.power.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - power
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-79
+  label: CONTROL
+  statement: strengths.strong.power.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - power
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-80
+  label: CONTROL
+  statement: strengths.strong.gaps_ignored.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - gaps_ignored
+  - by_file
+  - successes
+  fmt: int
+- id: P6-81
+  label: CONTROL
+  statement: strengths.strong.gaps_ignored.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - gaps_ignored
+  - by_file
+  - n
+  fmt: int
+- id: P6-82
+  label: CONTROL
+  statement: strengths.strong.gaps_ignored.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-83
+  label: CONTROL
+  statement: strengths.strong.gaps_ignored.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - gaps_ignored
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-84
+  label: CONTROL
+  statement: strengths.strong.relabel.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - by_file
+  - successes
+  fmt: int
+- id: P6-85
+  label: CONTROL
+  statement: strengths.strong.relabel.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - by_file
+  - n
+  fmt: int
+- id: P6-86
+  label: CONTROL
+  statement: strengths.strong.relabel.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-87
+  label: CONTROL
+  statement: strengths.strong.relabel.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-88
+  label: CONTROL
+  statement: strengths.strong.near.by_file.successes
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - by_file
+  - successes
+  fmt: int
+- id: P6-89
+  label: CONTROL
+  statement: strengths.strong.near.by_file.n
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - by_file
+  - n
+  fmt: int
+- id: P6-90
+  label: CONTROL
+  statement: strengths.strong.near.by_file.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - by_file
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-91
+  label: CONTROL
+  statement: strengths.strong.near.by_file.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - by_file
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-92
+  label: CONTROL
+  statement: strengths.light.relabel.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - pooled
+  fmt: pct
+- id: P6-93
+  label: CONTROL
+  statement: strengths.light.relabel.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-94
+  label: CONTROL
+  statement: strengths.light.relabel.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-95
+  label: CONTROL
+  statement: strengths.light.relabel.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-96
+  label: CONTROL
+  statement: strengths.light.relabel.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-97
+  label: CONTROL
+  statement: strengths.light.near.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - pooled
+  fmt: pct
+- id: P6-98
+  label: CONTROL
+  statement: strengths.light.near.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-99
+  label: CONTROL
+  statement: strengths.light.near.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-100
+  label: CONTROL
+  statement: strengths.light.near.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-101
+  label: CONTROL
+  statement: strengths.light.near.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - light
+  - near
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-102
+  label: CONTROL
+  statement: strengths.skeleton.relabel.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - pooled
+  fmt: pct
+- id: P6-103
+  label: CONTROL
+  statement: strengths.skeleton.relabel.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-104
+  label: CONTROL
+  statement: strengths.skeleton.relabel.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-105
+  label: CONTROL
+  statement: strengths.skeleton.relabel.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-106
+  label: CONTROL
+  statement: strengths.skeleton.relabel.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - relabel
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-107
+  label: CONTROL
+  statement: strengths.skeleton.near.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - pooled
+  fmt: pct
+- id: P6-108
+  label: CONTROL
+  statement: strengths.skeleton.near.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-109
+  label: CONTROL
+  statement: strengths.skeleton.near.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-110
+  label: CONTROL
+  statement: strengths.skeleton.near.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-111
+  label: CONTROL
+  statement: strengths.skeleton.near.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - skeleton
+  - near
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-112
+  label: CONTROL
+  statement: strengths.strong.relabel.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - pooled
+  fmt: pct
+- id: P6-113
+  label: CONTROL
+  statement: strengths.strong.relabel.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-114
+  label: CONTROL
+  statement: strengths.strong.relabel.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-115
+  label: CONTROL
+  statement: strengths.strong.relabel.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-116
+  label: CONTROL
+  statement: strengths.strong.relabel.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - relabel
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-117
+  label: CONTROL
+  statement: strengths.strong.near.pooled
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - pooled
+  fmt: pct
+- id: P6-118
+  label: CONTROL
+  statement: strengths.strong.near.running.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-119
+  label: CONTROL
+  statement: strengths.strong.near.running.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-120
+  label: CONTROL
+  statement: strengths.strong.near.list.ci95.0
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-121
+  label: CONTROL
+  statement: strengths.strong.near.list.ci95.1
+  file: results/phase6/controls/gate.json
+  path:
+  - strengths
+  - strong
+  - near
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-122
+  label: CONTROL
+  statement: identical
+  file: results/phase6/parity.json
+  path:
+  - identical
+  fmt: int
+- id: P6-123
+  label: CONTROL
+  statement: compared
+  file: results/phase6/parity.json
+  path:
+  - compared
+  fmt: int
