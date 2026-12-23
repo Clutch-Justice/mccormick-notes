@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "experiment": "phase6_mac_sample",
+    "config_file": "configs/phase6/parity.yaml",
+    "config_hash": "4951c9ad342d7db9a8b7d2076b8a3706c9caeaaf8e8b8b7f41a7f54566f5f6d6",
+    "seed": 2026123101,
+    "git": {
+      "commit": "24a596103e4ae49d97052276e85dbe24c8f8147f",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T16:43:41+00:00",
+    "budget_seconds": 600.0,
+    "end_utc": "2026-12-23T16:45:45+00:00",
+    "wall_clock_seconds": 125.109,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase6_parity",
+    "seed": 2026123101,
+    "workers": 3,
+    "budget_seconds": 600,
+    "files": [
+      0,
+      100
+    ]
+  },
+  "result": {
+    "rows": [
+      {
+        "strength": "light",
+        "unit": 0,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 100,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 162,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 262,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 324,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 424,
+        "value": {
+          "passes": false
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 486,
+        "value": {
+          "p": 0.9870064967516242
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 586,
+        "value": {
+          "p": 0.5752123938030984
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 648,
+        "value": {
+          "p": 0.6776611694152923
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 748,
+        "value": {
+          "p": 0.49725137431284355
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 810,
+        "value": {
+          "p": 0.8495752123938031
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 910,
+        "value": {
+          "p": 0.4002998500749625
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 972,
+        "value": {
+          "p": 0.05547226386806597
+        }
+      },
+      {
+        "strength": "light",
+        "unit": 1072,
+        "value": {
+          "p": 0.8610694652673663
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 0,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 100,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 162,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 262,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 324,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 424,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 486,
+        "value": {
+          "p": 0.1794102948525737
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 586,
+        "value": {
+          "p": 0.9930034982508745
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 648,
+        "value": {
+          "p": 0.10144927536231885
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 748,
+        "value": {
+          "p": 0.8380809595202399
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 810,
+        "value": {
+          "p": 0.9780109945027486
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 910,
+        "value": {
+          "p": 0.9010494752623688
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 972,
+        "value": {
+          "p": 0.04847576211894053
+        }
+      },
+      {
+        "strength": "skeleton",
+        "unit": 1072,
+        "value": {
+          "p": 0.191904047976012
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 0,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 100,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 162,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 262,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 324,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 424,
+        "value": {
+          "passes": true
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 486,
+        "value": {
+          "p": 0.968015992003998
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 586,
+        "value": {
+          "p": 0.5582208895552224
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 648,
+        "value": {
+          "p": 0.9270364817591205
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 748,
+        "value": {
+          "p": 0.999000499750125
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 810,
+        "value": {
+          "p": 0.4512743628185907
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 910,
+        "value": {
+          "p": 0.01249375312343828
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 972,
+        "value": {
+          "p": 0.42528735632183906
+        }
+      },
+      {
+        "strength": "strong",
+        "unit": 1072,
+        "value": {
+          "p": 0.6681659170414792
+        }
+      }
+    ]
+  }
+}
