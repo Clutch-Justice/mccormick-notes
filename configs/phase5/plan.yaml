@@ -53,7 +53,7 @@ exploratory_abbreviated_english:
 
 run:                   # control runs on GitHub Actions
   matrix: {workers: 4, max_job_hours: 1.0, safety: 1.5}
-  max_total_cpu_hours: 600
+  max_total_cpu_hours: 800
 
 locked_files:
 - PREREGISTRATION.md

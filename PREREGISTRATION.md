@@ -84,7 +84,7 @@ Abbreviated English is measured in Phase 6, after the confirmatory test, and eve
 
 ## 8. Budget and changes
 
-- Control runs: at most 600 CPU-hours on GitHub Actions. Runs on the notes: at most 2 hours on the Mac with 3 workers.
+- Control runs: at most 800 CPU-hours on GitHub Actions. Runs on the notes: at most 2 hours on the Mac with 3 workers.
 - Recommended before Phase 5: a person checks the disputed characters (`configs/phase1/adjudication.yaml`) against the images. A changed transcription is a dated amendment and must come before the notes are run.
 - Any change is a dated amendment below, committed before the runs it affects, with the lock renewed. Once a test has been run on the notes, nothing may change how it is judged.
 

@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 3 complete. Phase 4 not started; waiting for the principal investigator.
+**Current phase:** Phase 4 complete and locked. Phase 5 not started; waiting for the principal investigator.
 **Last updated:** 2026-12-22
 
 ## Done
@@ -13,6 +13,7 @@
 - The two files first placed in `sources/` both showed page 2. Page 1 was downloaded from the FBI image repository on Dec 22 with the principal investigator's approval.
 - Phase 2 (Dec 22): notes compared with matched decoys in all readings. Different from random and shuffled strings and from the one homophonic cipher design tested; most abbreviated-English types and one-to-one ciphers failed the power gate and are UNTESTABLE AT THIS LENGTH (not run on the notes). No hypothesis eliminated. Plan `configs/phase2/plan.yaml` was not amended. Report: `reports/phase2_system.md`.
 - Phase 3 (Dec 22): information limits. Two pages are enough in principle for simple letter ciphers, not enough for a codebook or arbitrary personal forms, and leave abbreviated English without one certain reading even when the rule is known. No test of the notes was made. Report: `reports/phase3_limits.md`.
+- Phase 4 (Dec 22): solver strengthened and passed its gate for all three simple letter ciphers on known answers. `PREREGISTRATION.md` locked by `configs/phase5/LOCK.json`. Scope set by the principal investigator: simple letter ciphers confirmatory; abbreviated English exploratory (Phase 6); codebooks and arbitrary personal shorthand untestable, not run. Nothing was run on the notes. Report: `reports/phase4_preregistration.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -22,16 +23,18 @@
 - A human check of the disputed characters (`configs/phase1/adjudication.yaml`) against the images. The reading and the judgments were made by an AI model.
 
 ## Carry forward
-- Solver: Project Zodiac's search settings do not carry over to a letters+digits+punctuation alphabet. On short synthetic text the search often misses the truth. It must be strengthened before the solver gate (one option: add moves that swap two symbols).
 - Model memory grows steeply with alphabet size; `fit_lm` refuses models that would not fit on the 8 GB Mac.
-- Line breaks: decoys keep the notes' line lengths, but the language model still reads across line breaks, as in Zodiac. Decide in Phase 4 whether lines are scored separately.
-- Power intervals: Zodiac counts a cluster of overlapping passages as a success if any passage in it succeeds, which leans toward higher power. Decide the rule in Phase 4.
-- Alphabet: `configs/phase0/alphabet.yaml` is provisional. Phase 1 found no letter written in two distinct case forms, so capitals are enough. Freeze the final character set in Phase 4.
 - Decoy families C1 to C5 are in `src/mccormick/families.py`, structure measures in `src/mccormick/structure.py`.
 - Phase 2 measures cannot separate abbreviated English or one-to-one ciphers from pair-keeping shuffles of the notes. Phase 3 should say how much more text would be needed. Any new measure is a dated amendment tested on fresh controls, and may not re-judge the Phase 2 configurations.
 - The Brown corpus is non-commercial and git-ignored; runners download it by hash.
 - Pilots must be timed at full load; the Phase 0 pilot underestimated the cost.
 - Ledger: added the `counts_toward_denominator` column. Control runs never count toward the correction for multiple trials.
 
-## Next
-- Phase 4: preregistration. Replace the Zodiac placeholder text in `PREREGISTRATION.md`. Choose which families are worth a confirmatory test given the Phase 2 power gate and the Phase 3 limits, and say how partial readings are judged when no unique reading is expected.
+- Solver: `src/mccormick/csolver.c` (compiled on first use into `build/`), settings in `configs/phase4/solver.yaml`. Column orders of 16 or more were often missed in development and are outside the test.
+- Locked files must not change without a dated amendment and a renewed lock; `prereg.check_lock()` refuses otherwise.
+- Never open or print anything in `private/` without the principal investigator's direction.
+
+## Next (Phase 5, only on the principal investigator's word)
+1. Recommended first: a person checks `configs/phase1/adjudication.yaml` against the images. A changed transcription needs a dated amendment.
+2. `experiments/phase5_controls.py --mode plan --stage first`, time a pilot at full load on GitHub, report the size, then push `run/phase5-controls`. Fetch the results branch, then the same with `--stage rest`. Check that a sample matches this Mac.
+3. Only if the power gate passes: `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.

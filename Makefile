@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -59,3 +59,10 @@ phase2-report:
 phase3:
 	$(PY) experiments/phase3_limits.py --seed 2026122501 --config configs/phase3/plan.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase3/report.yaml
+
+# Phase 4: solver gate (known answers only, about half an hour with three workers), cost projection, report.
+# The lock (experiments/phase4_lock.py) is made once, by hand, and is not part of this target.
+phase4:
+	$(PY) experiments/phase4_gate.py --seed 2026122801 --config configs/phase4/solver.yaml
+	$(PY) experiments/phase4_cost.py --seed 0 --config configs/phase5/plan.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase4/report.yaml
