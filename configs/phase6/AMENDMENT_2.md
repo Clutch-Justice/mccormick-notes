@@ -1,6 +1,6 @@
-# Amendment 2 (DRAFT): the exploratory test of abbreviated English
+# Amendment 2, 2026-12-23: the exploratory test of abbreviated English
 
-**Status: draft of 2026-12-23. Not approved, not locked.** Nothing here has been run on the notes, and the code refuses to run until the principal investigator approves it. Drafted by an AI model (Claude), which also wrote the code.
+**Status: approved as drafted by Rita Williams, principal investigator, on 2026-12-23, before the gate and before anything here was run on the notes.** In force once `configs/phase6/LOCK.json` is committed. Drafted by an AI model (Claude), which also wrote the code.
 
 This fills in section 7 of [PREREGISTRATION.md](../../PREREGISTRATION.md). Settings: [plan.yaml](plan.yaml). If this text and that file disagree, the file wins.
 
@@ -75,13 +75,13 @@ Also reported if nothing is held back: p-values, power, the share of groups that
 - **Gate:** about 3 to 4 CPU-hours, as 6 jobs on GitHub Actions, probably 15 to 30 minutes. Cap: 12.
 - **Notes:** about 15 minutes on the Mac with 3 workers.
 
-## How it would be locked
+## How it is locked
 
-The Phase 5 lock covers PREREGISTRATION.md, and its tool refuses any change now that the notes have been run. That protection stays as it is. If approved, this file is renamed `AMENDMENT_2.md` and gets its own lock (`configs/phase6/LOCK.json`), which also covers every file under the Phase 5 lock. The locked plan expected the amendment to be written into PREREGISTRATION.md, so this is a departure in where it is filed, not in what is allowed.
+The Phase 5 lock covers PREREGISTRATION.md, and its tool refuses any change now that the notes have been run. That protection stays as it is. This file has its own lock (`configs/phase6/LOCK.json`), which also covers every file under the Phase 5 lock. The locked plan expected the amendment to be written into PREREGISTRATION.md, so this is a departure in where it is filed, not in what is allowed.
 
 ## Order of events
 
-1. The principal investigator approves or changes this draft.
+1. The principal investigator approved the draft.
 2. It is locked and committed. The gate runs on GitHub, and a sample is compared with the Mac.
 3. The gate is reported. Work stops.
 4. Strengths that passed are run on the notes once, only on her word.

@@ -1,0 +1,6 @@
+# A few gate units computed on the Mac, to compare with GitHub's. Made-up texts only.
+experiment: phase6_parity
+seed: 2026123101
+workers: 3
+budget_seconds: 600
+files: [0, 100]

@@ -1,5 +1,5 @@
-# DRAFT, not locked. Settings of the EXPLORATORY abbreviated-English test (Phase 6).
-# The reasons are in configs/phase6/AMENDMENT_2_DRAFT.md. Nothing runs until configs/phase6/LOCK.json exists.
+# Settings of the EXPLORATORY abbreviated-English test (Phase 6).
+# The reasons are in configs/phase6/AMENDMENT_2.md. Nothing runs until configs/phase6/LOCK.json is committed.
 experiment: phase6_exploratory
 label: EXPLORATORY
 workers: 3
