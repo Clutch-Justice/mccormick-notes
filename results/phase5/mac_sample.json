@@ -1,0 +1,454 @@
+{
+  "meta": {
+    "experiment": "phase5_mac_sample",
+    "config_file": "configs/phase5/parity.yaml",
+    "config_hash": "440e54d740ab399fa70adf47946ebf2fd77b5d1be7a4370bb741a99ddf846311",
+    "seed": 2026122901,
+    "git": {
+      "commit": "3bc5d682e9341300b979c03e509ec289da07328b",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T01:32:18+00:00",
+    "budget_seconds": 900.0,
+    "end_utc": "2026-12-23T01:33:41+00:00",
+    "wall_clock_seconds": 82.871,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_parity",
+    "seed": 2026122901,
+    "budget_seconds": 900,
+    "workers": 3,
+    "stage": "first",
+    "names": [
+      "C2",
+      "C3",
+      "C4_strong_list",
+      "answers"
+    ],
+    "units": [
+      0,
+      1,
+      200,
+      400
+    ]
+  },
+  "result": {
+    "rows": [
+      {
+        "kind": "one_to_one",
+        "name": "C2",
+        "i": 0,
+        "value": -1666.382586,
+        "cpu": 1.901022
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C2",
+        "i": 1,
+        "value": -1678.126816,
+        "cpu": 1.8864779999999999
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C2",
+        "i": 200,
+        "value": -1631.884768,
+        "cpu": 1.898384
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C2",
+        "i": 400,
+        "value": -1646.664011,
+        "cpu": 0.7822900000000002
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 0,
+        "value": -1418.422517,
+        "cpu": 0.847083
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 1,
+        "value": -1407.494723,
+        "cpu": 0.8374919999999997
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 200,
+        "value": -1417.137203,
+        "cpu": 0.9269880000000001
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C3",
+        "i": 400,
+        "value": -1406.096561,
+        "cpu": 0.9763190000000002
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_strong_list",
+        "i": 0,
+        "value": -1301.633729,
+        "cpu": 0.988343
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_strong_list",
+        "i": 1,
+        "value": -1211.140026,
+        "cpu": 1.0681390000000004
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_strong_list",
+        "i": 200,
+        "value": -1231.637931,
+        "cpu": 1.1182760000000003
+      },
+      {
+        "kind": "one_to_one",
+        "name": "C4_strong_list",
+        "i": 400,
+        "value": -1280.141347,
+        "cpu": 1.0985239999999998
+      },
+      {
+        "kind": "one_to_one",
+        "name": "answers",
+        "i": 0,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 0,
+          "score": -1059.647292,
+          "ge_truth": true
+        },
+        "cpu": 1.1753860000000005
+      },
+      {
+        "kind": "one_to_one",
+        "name": "answers",
+        "i": 1,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 1,
+          "score": -1136.864901,
+          "ge_truth": true
+        },
+        "cpu": 1.236911
+      },
+      {
+        "kind": "one_to_one",
+        "name": "answers",
+        "i": 200,
+        "value": {
+          "genre": "running",
+          "misread": false,
+          "file": 38,
+          "score": -879.808201,
+          "ge_truth": true
+        },
+        "cpu": 1.2146860000000004
+      },
+      {
+        "kind": "one_to_one",
+        "name": "answers",
+        "i": 400,
+        "value": {
+          "genre": "list",
+          "misread": true,
+          "file": 76,
+          "score": -1069.613072,
+          "ge_truth": true
+        },
+        "cpu": 1.458539
+      },
+      {
+        "kind": "homophonic",
+        "name": "C2",
+        "i": 0,
+        "value": -1227.46608,
+        "cpu": 4.175929
+      },
+      {
+        "kind": "homophonic",
+        "name": "C2",
+        "i": 1,
+        "value": -1230.013819,
+        "cpu": 4.242844
+      },
+      {
+        "kind": "homophonic",
+        "name": "C2",
+        "i": 200,
+        "value": -1215.440955,
+        "cpu": 4.794377
+      },
+      {
+        "kind": "homophonic",
+        "name": "C2",
+        "i": 400,
+        "value": -1214.412579,
+        "cpu": 6.203755000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 0,
+        "value": -1115.583438,
+        "cpu": 6.782188
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 1,
+        "value": -1098.003769,
+        "cpu": 7.251204000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 200,
+        "value": -1110.138365,
+        "cpu": 7.2886929999999985
+      },
+      {
+        "kind": "homophonic",
+        "name": "C3",
+        "i": 400,
+        "value": -1101.40276,
+        "cpu": 7.499597999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_strong_list",
+        "i": 0,
+        "value": -1007.397985,
+        "cpu": 8.592227999999999
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_strong_list",
+        "i": 1,
+        "value": -970.090452,
+        "cpu": 8.400506999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_strong_list",
+        "i": 200,
+        "value": -1026.907945,
+        "cpu": 8.474796000000001
+      },
+      {
+        "kind": "homophonic",
+        "name": "C4_strong_list",
+        "i": 400,
+        "value": -969.309824,
+        "cpu": 8.870745000000003
+      },
+      {
+        "kind": "homophonic",
+        "name": "answers",
+        "i": 0,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 0,
+          "score": -1087.001256,
+          "ge_truth": true
+        },
+        "cpu": 7.731949999999998
+      },
+      {
+        "kind": "homophonic",
+        "name": "answers",
+        "i": 1,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 1,
+          "score": -998.651134,
+          "ge_truth": true
+        },
+        "cpu": 7.6788839999999965
+      },
+      {
+        "kind": "homophonic",
+        "name": "answers",
+        "i": 200,
+        "value": {
+          "genre": "running",
+          "misread": false,
+          "file": 38,
+          "score": -889.516896,
+          "ge_truth": true
+        },
+        "cpu": 7.880214000000002
+      },
+      {
+        "kind": "homophonic",
+        "name": "answers",
+        "i": 400,
+        "value": {
+          "genre": "list",
+          "misread": true,
+          "file": 76,
+          "score": -937.036478,
+          "ge_truth": true
+        },
+        "cpu": 7.2858189999999965
+      },
+      {
+        "kind": "columns",
+        "name": "C2",
+        "i": 0,
+        "value": -1728.791005,
+        "cpu": 7.664121999999999
+      },
+      {
+        "kind": "columns",
+        "name": "C2",
+        "i": 1,
+        "value": -1742.59127,
+        "cpu": 6.9565880000000035
+      },
+      {
+        "kind": "columns",
+        "name": "C2",
+        "i": 200,
+        "value": -1773.682477,
+        "cpu": 7.004578000000002
+      },
+      {
+        "kind": "columns",
+        "name": "C2",
+        "i": 400,
+        "value": -1794.02356,
+        "cpu": 7.0465970000000056
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 0,
+        "value": -1505.417655,
+        "cpu": 6.066891999999996
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 1,
+        "value": -1479.871693,
+        "cpu": 6.459264999999995
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 200,
+        "value": -1513.813648,
+        "cpu": 6.513272999999998
+      },
+      {
+        "kind": "columns",
+        "name": "C3",
+        "i": 400,
+        "value": -1499.683511,
+        "cpu": 6.307939000000005
+      },
+      {
+        "kind": "columns",
+        "name": "C4_strong_list",
+        "i": 0,
+        "value": -1257.463158,
+        "cpu": 6.485644000000001
+      },
+      {
+        "kind": "columns",
+        "name": "C4_strong_list",
+        "i": 1,
+        "value": -1389.126984,
+        "cpu": 6.354748000000001
+      },
+      {
+        "kind": "columns",
+        "name": "C4_strong_list",
+        "i": 200,
+        "value": -1291.442536,
+        "cpu": 6.548000999999999
+      },
+      {
+        "kind": "columns",
+        "name": "C4_strong_list",
+        "i": 400,
+        "value": -1188.558355,
+        "cpu": 6.5639090000000095
+      },
+      {
+        "kind": "columns",
+        "name": "answers",
+        "i": 0,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 0,
+          "score": -951.647292,
+          "ge_truth": true
+        },
+        "cpu": 7.407894999999996
+      },
+      {
+        "kind": "columns",
+        "name": "answers",
+        "i": 1,
+        "value": {
+          "genre": "running",
+          "misread": true,
+          "file": 1,
+          "score": -1067.690885,
+          "ge_truth": true
+        },
+        "cpu": 7.0142840000000035
+      },
+      {
+        "kind": "columns",
+        "name": "answers",
+        "i": 200,
+        "value": {
+          "genre": "running",
+          "misread": false,
+          "file": 38,
+          "score": -836.915232,
+          "ge_truth": true
+        },
+        "cpu": 5.898459000000003
+      },
+      {
+        "kind": "columns",
+        "name": "answers",
+        "i": 400,
+        "value": {
+          "genre": "list",
+          "misread": true,
+          "file": 76,
+          "score": -1060.155378,
+          "ge_truth": true
+        },
+        "cpu": 5.178839999999994
+      }
+    ],
+    "cpu_seconds_per_solve": {
+      "one_to_one": 1.21342875,
+      "homophonic": 7.0721081875,
+      "columns": 6.591939625
+    },
+    "model_sha256": "4816b2d81c3c59548415d93059ac21a945f3b0496d335ed075d2da37557f0a23"
+  }
+}
