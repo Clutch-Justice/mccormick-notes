@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report phase6-report
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report
 
 setup:
 	$(BASE_PY) -m venv .venv

@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 6. The gate of the EXPLORATORY abbreviated-English test is done: all three strengths passed. Waiting for the principal investigator's word on the run on the notes. Nothing of Phase 6 has been run on the notes.
+**Current phase:** Phase 6. The EXPLORATORY abbreviated-English test has been run once on the notes: NOT_DETECTED at all three strengths, nothing held back. Report written. Waiting for the principal investigator's word on what comes next.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -19,6 +19,7 @@
 - Replacement lists run once (Dec 22); GitHub and Mac identical on the sample (`results/phase5/parity_lists.json`). One symbol per letter and reordered columns now pass against all eight families. Several symbols per letter fails against two of the three matched list families, so it can reach at most INCONCLUSIVE (or a held result); that limit stands, no further amendment. Results: `results/phase5/controls/gate_lists.json`.
 - Second stage and final power gate (Dec 23): GitHub and Mac identical on the sample (`results/phase5/parity_rest.json`). One symbol per letter and reordered columns pass against all eight families on the full decoy sets, so every verdict is open to them. Several symbols per letter passes against both shuffle families and the running-text families but fails against all three matched list families (the third dropped out in this stage), so it can reach at most INCONCLUSIVE (or a held result). Total control compute stayed under the 600 CPU-hour cap. Results: `results/phase5/controls/gate_rest.json`.
 - Confirmatory test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. One symbol per letter NOT_SUPPORTED; several symbols per letter and reordered columns INCONCLUSIVE; no reading beat every decoy family; nothing met the hold-back rule. Three counted trials added to the ledger. Text output is in `private/` and has not been opened. The verdicts are final and may not be re-judged. Report: `reports/phase5_confirmatory.md`.
+- Phase 6 EXPLORATORY test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. NOT_DETECTED at all three strengths. For light abbreviation the control added by Amendment 2 may have decided this, which the report discloses. Three counted trials added. No words were worked out. The outcome is final and may not be re-judged. Report: `reports/phase6_exploratory.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -39,8 +40,7 @@
 - Locked files must not change without a dated amendment and a renewed lock; `prereg.check_lock()` refuses otherwise.
 - Never open or print anything in `private/` without the principal investigator's direction.
 
-## Next (Phase 6, only on the principal investigator's word)
-1. Done: Amendment 2 (`configs/phase6/AMENDMENT_2.md`) locked by `configs/phase6/LOCK.json`. The Phase 5 lock and PREREGISTRATION.md are untouched.
-2. Done (Dec 23): gate run on GitHub, identical to the Mac on the sample (`results/phase6/parity.json`). All three strengths passed on power and false alarms (`results/phase6/controls/gate.json`).
-3. Strengths that pass: `experiments/target_phase6_abbreviated.py`, once, on the Mac, only on the principal investigator's word. If it prints HELD, stop and tell the principal investigator; commit nothing.
-4. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
+## Next (only on the principal investigator's word)
+1. Phase 7: audit of published proposed readings. Record methods only; no proposed plaintext that names people or places in public files.
+2. Any further Phase 6 idea needs a new dated amendment tested on fresh controls, and may not re-judge a finished test.
+3. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
