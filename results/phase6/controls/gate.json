@@ -1,0 +1,426 @@
+{
+  "meta": {
+    "experiment": "phase6_gate",
+    "config_file": "configs/phase6/plan.yaml",
+    "config_hash": "f87581fdfe79e493629284f1efd14d1846093f271d9805907c6eb7862af04f9a",
+    "seed": 2026123101,
+    "git": {
+      "commit": "6aec0a99d920fdfee536f80e543ccad645d42c57",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T17:04:01+00:00",
+    "budget_seconds": 7200.0,
+    "end_utc": "2026-12-23T17:04:03+00:00",
+    "wall_clock_seconds": 1.722,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase6_exploratory",
+    "label": "EXPLORATORY",
+    "workers": 3,
+    "budget_seconds": 7200,
+    "seeds": {
+      "controls": 2026123101,
+      "notes": 2026123102
+    },
+    "model": {
+      "longest_form": 12,
+      "word_weight": 0.5,
+      "join": 0.3
+    },
+    "test": {
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "nulls": {
+        "C2": "letters shuffled within each page",
+        "C3": "shuffled within each page, every adjacent pair kept",
+        "C3r": "as C3, then every group that is repeated in the text is made to repeat in the same places"
+      },
+      "shuffles": 13000,
+      "batch": 500,
+      "alpha": 0.001,
+      "trials_corrected_for": 12,
+      "passes": "a reading passes if it beats all three nulls at the corrected level",
+      "outcomes": {
+        "NOT_DETECTED": "no reading passes. Public.",
+        "HELD": "at least one reading passes. Nothing public is written; the principal investigator is told and decides.",
+        "UNTESTABLE_AT_THIS_LENGTH": "the gate failed; that strength is not run on the notes"
+      }
+    },
+    "gate": {
+      "misread": 0.05,
+      "power": "known answers with reading errors that pass, running text and lists pooled equally",
+      "power_at_least": 0.5,
+      "false_alarm": "the same texts with their letters exchanged, so the structure stays but the English is gone; share whose largest p is at most 0.05",
+      "false_alarm_kinds": {
+        "relabel": "random exchange",
+        "near": "exchange among letters of similar frequency"
+      },
+      "false_alarm_shuffles": 2000,
+      "false_alarm_at_most": 0.1,
+      "gaps_ignored": "also reported, not judged: power when words are written without regard to the notes' visible gaps"
+    },
+    "run": {
+      "parts": 2,
+      "jobs_workers": 4,
+      "max_cpu_hours": 12
+    },
+    "locked_files": [
+      "configs/phase6/AMENDMENT_2.md",
+      "configs/phase6/plan.yaml",
+      "src/mccormick/abbrev.py",
+      "src/mccormick/shuffle.c",
+      "experiments/phase6_controls.py",
+      "experiments/target_phase6_abbreviated.py"
+    ]
+  },
+  "result": {
+    "strengths": {
+      "light": {
+        "power": {
+          "running": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "pooled": 1.0,
+          "by_file": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          }
+        },
+        "gaps_ignored": {
+          "running": {
+            "n": 162,
+            "successes": 148,
+            "share": 0.9135802469135802,
+            "ci95": [
+              0.8592533363789836,
+              0.9519465224829813
+            ]
+          },
+          "pooled": 0.9135802469135802,
+          "by_file": {
+            "n": 162,
+            "successes": 148,
+            "share": 0.9135802469135802,
+            "ci95": [
+              0.8592533363789836,
+              0.9519465224829813
+            ]
+          }
+        },
+        "relabel": {
+          "running": {
+            "n": 162,
+            "successes": 0,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 1,
+            "share": 0.006172839506172839,
+            "ci95": [
+              0.00015627055381991014,
+              0.03391147897483521
+            ]
+          },
+          "pooled": 0.0030864197530864196,
+          "by_file": {
+            "n": 162,
+            "successes": 1,
+            "share": 0.006172839506172839,
+            "ci95": [
+              0.00015627055381991014,
+              0.03391147897483521
+            ]
+          }
+        },
+        "near": {
+          "running": {
+            "n": 162,
+            "successes": 6,
+            "share": 0.037037037037037035,
+            "ci95": [
+              0.013711154061043465,
+              0.07886821807640917
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 7,
+            "share": 0.043209876543209874,
+            "ci95": [
+              0.017546524810740906,
+              0.08700014077823828
+            ]
+          },
+          "pooled": 0.040123456790123455,
+          "by_file": {
+            "n": 162,
+            "successes": 13,
+            "share": 0.08024691358024691,
+            "ci95": [
+              0.04341973614450684,
+              0.13331539074138044
+            ]
+          }
+        },
+        "passes": true
+      },
+      "skeleton": {
+        "power": {
+          "running": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "pooled": 1.0,
+          "by_file": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          }
+        },
+        "gaps_ignored": {
+          "running": {
+            "n": 162,
+            "successes": 147,
+            "share": 0.9074074074074074,
+            "ci95": [
+              0.8518829085219934,
+              0.9472465221003648
+            ]
+          },
+          "pooled": 0.9074074074074074,
+          "by_file": {
+            "n": 162,
+            "successes": 147,
+            "share": 0.9074074074074074,
+            "ci95": [
+              0.8518829085219934,
+              0.9472465221003648
+            ]
+          }
+        },
+        "relabel": {
+          "running": {
+            "n": 162,
+            "successes": 3,
+            "share": 0.018518518518518517,
+            "ci95": [
+              0.0038353671719539894,
+              0.05316307646924279
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 3,
+            "share": 0.018518518518518517,
+            "ci95": [
+              0.0038353671719539894,
+              0.05316307646924279
+            ]
+          },
+          "pooled": 0.018518518518518517,
+          "by_file": {
+            "n": 162,
+            "successes": 6,
+            "share": 0.037037037037037035,
+            "ci95": [
+              0.013711154061043465,
+              0.07886821807640917
+            ]
+          }
+        },
+        "near": {
+          "running": {
+            "n": 162,
+            "successes": 5,
+            "share": 0.030864197530864196,
+            "ci95": [
+              0.010095983509508466,
+              0.0705542827523239
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 5,
+            "share": 0.030864197530864196,
+            "ci95": [
+              0.010095983509508466,
+              0.0705542827523239
+            ]
+          },
+          "pooled": 0.030864197530864196,
+          "by_file": {
+            "n": 162,
+            "successes": 10,
+            "share": 0.06172839506172839,
+            "ci95": [
+              0.029995129040224902,
+              0.11058937192676521
+            ]
+          }
+        },
+        "passes": true
+      },
+      "strong": {
+        "power": {
+          "running": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          },
+          "pooled": 1.0,
+          "by_file": {
+            "n": 162,
+            "successes": 162,
+            "share": 1.0,
+            "ci95": [
+              0.977486438547204,
+              1.0
+            ]
+          }
+        },
+        "gaps_ignored": {
+          "running": {
+            "n": 162,
+            "successes": 126,
+            "share": 0.7777777777777778,
+            "ci95": [
+              0.7058666393257216,
+              0.8392425716372636
+            ]
+          },
+          "pooled": 0.7777777777777778,
+          "by_file": {
+            "n": 162,
+            "successes": 126,
+            "share": 0.7777777777777778,
+            "ci95": [
+              0.7058666393257216,
+              0.8392425716372636
+            ]
+          }
+        },
+        "relabel": {
+          "running": {
+            "n": 162,
+            "successes": 0,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 0,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          },
+          "pooled": 0.0,
+          "by_file": {
+            "n": 162,
+            "successes": 0,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          }
+        },
+        "near": {
+          "running": {
+            "n": 162,
+            "successes": 6,
+            "share": 0.037037037037037035,
+            "ci95": [
+              0.013711154061043465,
+              0.07886821807640917
+            ]
+          },
+          "list": {
+            "n": 162,
+            "successes": 5,
+            "share": 0.030864197530864196,
+            "ci95": [
+              0.010095983509508466,
+              0.0705542827523239
+            ]
+          },
+          "pooled": 0.033950617283950615,
+          "by_file": {
+            "n": 162,
+            "successes": 9,
+            "share": 0.05555555555555555,
+            "ci95": [
+              0.025715161557832975,
+              0.10283997147053911
+            ]
+          }
+        },
+        "passes": true
+      }
+    }
+  }
+}

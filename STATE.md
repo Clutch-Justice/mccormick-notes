@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 6. Amendment 2 approved by the principal investigator and locked (Dec 23). The gate has not been run; it waits for the principal investigator to push `run/phase6-controls`. Nothing of Phase 6 has been run on the notes.
+**Current phase:** Phase 6. The gate of the EXPLORATORY abbreviated-English test is done: all three strengths passed. Waiting for the principal investigator's word on the run on the notes. Nothing of Phase 6 has been run on the notes.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -41,6 +41,6 @@
 
 ## Next (Phase 6, only on the principal investigator's word)
 1. Done: Amendment 2 (`configs/phase6/AMENDMENT_2.md`) locked by `configs/phase6/LOCK.json`. The Phase 5 lock and PREREGISTRATION.md are untouched.
-2. Gate: push `run/phase6-controls` (6 jobs). Fetch the results branch, then `experiments/phase6_parity.py --mode compare`, report, stop.
+2. Done (Dec 23): gate run on GitHub, identical to the Mac on the sample (`results/phase6/parity.json`). All three strengths passed on power and false alarms (`results/phase6/controls/gate.json`).
 3. Strengths that pass: `experiments/target_phase6_abbreviated.py`, once, on the Mac, only on the principal investigator's word. If it prints HELD, stop and tell the principal investigator; commit nothing.
 4. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
