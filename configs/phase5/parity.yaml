@@ -1,0 +1,8 @@
+# Same control units computed on the Mac and on GitHub must agree exactly. Controls only.
+experiment: phase5_parity
+seed: 2026122901
+budget_seconds: 900
+workers: 3
+stage: first
+names: [C2, C3, C4_strong_list, answers]
+units: [0, 1, 200, 400]     # answers: running and list, with and without reading errors
