@@ -1,0 +1,5352 @@
+{
+  "meta": {
+    "experiment": "phase5_controls",
+    "config_file": "configs/phase5/plan.yaml",
+    "config_hash": "46dd0ce7d379b9a19f55f99019719dbeacb9dac237d3ccc66d252bcbd679f4ad",
+    "seed": 2026122901,
+    "git": {
+      "commit": "8a5705112ea9dd79651c020c57000a15b61a7cba",
+      "dirty": false
+    },
+    "start_utc": "2026-12-23T01:35:04+00:00",
+    "budget_seconds": 7200.0,
+    "end_utc": "2026-12-23T01:41:18+00:00",
+    "wall_clock_seconds": 373.31,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase5_confirmatory",
+    "seeds": {
+      "controls": 2026122901,
+      "notes": 2026122902
+    },
+    "budget_seconds": 7200,
+    "workers": 3,
+    "tests": {
+      "one_to_one": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "homophonic": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "columns": {
+        "status": "CONFIRMATORY",
+        "family": "H1"
+      },
+      "abbreviated_english": {
+        "status": "EXPLORATORY",
+        "family": "H2",
+        "phase": 6
+      },
+      "codebook": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H1",
+        "reason": "Phase 3: two pages are far below the length needed"
+      },
+      "arbitrary_personal_shorthand": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H2",
+        "reason": "Phase 3: same limit as a codebook"
+      },
+      "letters_in_arbitrary_order": {
+        "status": "UNTESTABLE_DO_NOT_RUN",
+        "family": "H1",
+        "reason": "Phase 3: no length is enough"
+      }
+    },
+    "readings": "the four frozen variants and the 100 sampled readings of Phase 2 (configs/phase2/plan.yaml); a verdict must hold in all of them",
+    "decoys": {
+      "families": [
+        "C2",
+        "C3",
+        "C4_light_running",
+        "C4_light_list",
+        "C4_skeleton_running",
+        "C4_skeleton_list",
+        "C4_strong_running",
+        "C4_strong_list"
+      ],
+      "first_stage": 2000,
+      "total": 13000
+    },
+    "known_answers": {
+      "files": "gate",
+      "genres": [
+        "running",
+        "list"
+      ],
+      "misread": 0.05,
+      "also_reported_clean": true
+    },
+    "power_gate": {
+      "threshold": 0.5,
+      "final": "judged again on all decoys before the notes are run; below the threshold, that pair is UNTESTABLE AT THIS LENGTH",
+      "first_stage_level": "a known answer counts if it beats every first-stage decoy (generous, so no pair is dropped too early)"
+    },
+    "decision": {
+      "alpha": 0.001,
+      "trials_corrected_for": 12,
+      "required_families": [
+        "C2",
+        "C3"
+      ],
+      "must_fit_above": 0.05,
+      "reject_below": 0.01,
+      "hold_back": "everything about the run stays private if any kind is STATISTICALLY_SUPPORTED, or if in even one reading a kind beats both required families at the corrected level and the score fits a true cipher",
+      "verdicts": {
+        "STATISTICALLY_SUPPORTED": "every one of the 8 families is testable and beaten at the corrected level in every reading, and the score fits a true cipher",
+        "NOT_SUPPORTED": "in every reading the score is below reject_below for both genres",
+        "INCONCLUSIVE": "anything else",
+        "UNTESTABLE_AT_THIS_LENGTH": "solver gate failed, or a required family failed its power gate; not run on the notes"
+      }
+    },
+    "exploratory_abbreviated_english": {
+      "label": "EXPLORATORY",
+      "max_counted_trials": 3,
+      "strengths": [
+        "light",
+        "skeleton",
+        "strong"
+      ],
+      "measure": "mean log probability per letter of the notes' groups under an abbreviation model of English words (single-word frequencies, Phase 2 rules), with a letter model for groups no word fits",
+      "controls": "C2 and C3 shuffles with group boundaries held; known answers are abbreviated held-out English on the same layout",
+      "gate": "same power gate (0.5) on fresh controls, else UNTESTABLE AT THIS LENGTH and not run. Phase 2 verdicts are not re-judged.",
+      "reported": [
+        "p-value",
+        "power with interval",
+        "bits of ambiguity left",
+        "share of groups that fit at least one word"
+      ],
+      "never": "a reading, a candidate word, or a list of matching groups",
+      "before_running": "code and controls are committed as a dated amendment, and the lock renewed",
+      "content_mode": "NOT AUTHORIZED. Listing candidate words needs the principal investigator's written go-ahead, recorded as a dated amendment, and is private."
+    },
+    "run": {
+      "matrix": {
+        "workers": 4,
+        "max_job_hours": 1.0,
+        "safety": 1.5
+      },
+      "max_total_cpu_hours": 800
+    },
+    "locked_files": [
+      "PREREGISTRATION.md",
+      "configs/phase5/plan.yaml",
+      "configs/phase4/solver.yaml",
+      "configs/phase2/plan.yaml",
+      "transcriptions/FROZEN.json",
+      "results/phase4/solver_gate.json",
+      "experiments/phase5_controls.py",
+      "experiments/target_phase5_confirm.py",
+      "src/mccormick/cipher.py",
+      "src/mccormick/confirm.py",
+      "src/mccormick/csolver.c",
+      "src/mccormick/families.py",
+      "src/mccormick/guard.py",
+      "src/mccormick/ledger.py",
+      "src/mccormick/matrix.py",
+      "src/mccormick/phase2.py",
+      "src/mccormick/prereg.py",
+      "src/mccormick/solver.py",
+      "src/mccormick/structure.py",
+      "SENSITIVE_FINDINGS.md",
+      "requirements.txt"
+    ]
+  },
+  "result": {
+    "stage": "first",
+    "kind": "one_to_one",
+    "name": "answers",
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549,
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579,
+      580,
+      581,
+      582,
+      583,
+      584,
+      585,
+      586,
+      587,
+      588,
+      589,
+      590,
+      591,
+      592,
+      593,
+      594,
+      595,
+      596,
+      597,
+      598,
+      599,
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637,
+      638,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647
+    ],
+    "rows": [
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 0,
+        "score": -1059.647292,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 1,
+        "score": -1136.864901,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 2,
+        "score": -1069.62037,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 3,
+        "score": -1072.517976,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 4,
+        "score": -1112.017219,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 5,
+        "score": -1159.88992,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 6,
+        "score": -1024.688742,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 7,
+        "score": -1062.335526,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 8,
+        "score": -1180.84106,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 9,
+        "score": -1076.534301,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 10,
+        "score": -1090.786561,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 11,
+        "score": -1030.328912,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 12,
+        "score": -1085.75853,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 13,
+        "score": -1131.164675,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 14,
+        "score": -1026.492042,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 15,
+        "score": -1131.170828,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 16,
+        "score": -1076.117414,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 17,
+        "score": -1063.660079,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 18,
+        "score": -1124.01054,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 19,
+        "score": -1045.153439,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 20,
+        "score": -1063.960159,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 21,
+        "score": -1023.167109,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 22,
+        "score": -1019.55277,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 23,
+        "score": -1047.426099,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 24,
+        "score": -1070.459709,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 25,
+        "score": -1138.674202,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 26,
+        "score": -1081.174541,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 27,
+        "score": -1047.67107,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 28,
+        "score": -1023.655172,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 29,
+        "score": -1102.100662,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 30,
+        "score": -1017.429139,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 31,
+        "score": -1064.083333,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 32,
+        "score": -1172.770861,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 33,
+        "score": -1130.364362,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 34,
+        "score": -1028.193122,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 35,
+        "score": -1035.062087,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 36,
+        "score": -1156.747688,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 37,
+        "score": -1056.737401,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 38,
+        "score": -1073.473062,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 39,
+        "score": -1078.931308,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 40,
+        "score": -1083.981555,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 41,
+        "score": -1029.394702,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 42,
+        "score": -1016.354497,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 43,
+        "score": -1089.155172,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 44,
+        "score": -1163.620872,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 45,
+        "score": -1009.529178,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 46,
+        "score": -1057.172414,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 47,
+        "score": -1057.568421,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 48,
+        "score": -986.700265,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 49,
+        "score": -1097.944809,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 50,
+        "score": -1047.167325,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 51,
+        "score": -995.166887,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 52,
+        "score": -1039.748021,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 53,
+        "score": -1129.379947,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 54,
+        "score": -1118.59181,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 55,
+        "score": -1045.095112,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 56,
+        "score": -1025.112434,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 57,
+        "score": -1065.261559,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 58,
+        "score": -1064.03963,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 59,
+        "score": -994.606101,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 60,
+        "score": -1091.093791,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 61,
+        "score": -1046.167768,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 62,
+        "score": -1091.723545,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 63,
+        "score": -1006.560686,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 64,
+        "score": -1024.824769,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 65,
+        "score": -1044.137203,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 66,
+        "score": -1004.267905,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 67,
+        "score": -1085.28628,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 68,
+        "score": -1163.363636,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 69,
+        "score": -1069.580132,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 70,
+        "score": -1043.737401,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 71,
+        "score": -999.781915,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 72,
+        "score": -1096.277778,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 73,
+        "score": -1077.031704,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 74,
+        "score": -1084.696286,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 75,
+        "score": -1066.227696,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 76,
+        "score": -958.684697,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 77,
+        "score": -1086.596817,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 78,
+        "score": -1059.846457,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 79,
+        "score": -993.137384,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 80,
+        "score": -1086.864542,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 81,
+        "score": -975.509259,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 82,
+        "score": -1087.613636,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 83,
+        "score": -1052.956693,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 84,
+        "score": -997.809775,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 85,
+        "score": -1072.318362,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 86,
+        "score": -1033.400264,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 87,
+        "score": -988.341755,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 88,
+        "score": -1047.238532,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 89,
+        "score": -984.255599,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 90,
+        "score": -1074.42876,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 91,
+        "score": -1054.90753,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 92,
+        "score": -1040.209211,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 93,
+        "score": -1062.360634,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 94,
+        "score": -1013.541995,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 95,
+        "score": -1013.633729,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 96,
+        "score": -1004.606101,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 97,
+        "score": -1046.383598,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 98,
+        "score": -997.585885,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 99,
+        "score": -1004.435419,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 100,
+        "score": -1090.138705,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 101,
+        "score": -1085.260582,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 102,
+        "score": -1056.102258,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 103,
+        "score": -1043.02649,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 104,
+        "score": -945.417437,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 105,
+        "score": -1073.780876,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 106,
+        "score": -994.632138,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 107,
+        "score": -1021.435013,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 108,
+        "score": -998.69685,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 109,
+        "score": -978.24734,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 110,
+        "score": -1019.200793,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 111,
+        "score": -1019.531746,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 112,
+        "score": -995.896732,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 113,
+        "score": -1016.785619,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 114,
+        "score": -1061.748353,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 115,
+        "score": -1020.044914,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 116,
+        "score": -1082.496021,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 117,
+        "score": -988.139842,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 118,
+        "score": -1144.969657,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 119,
+        "score": -1037.248349,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 120,
+        "score": -1078.680739,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 121,
+        "score": -1069.530423,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 122,
+        "score": -1036.351779,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 123,
+        "score": -1121.189404,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 124,
+        "score": -1129.486842,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 125,
+        "score": -1058.764706,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 126,
+        "score": -1086.08971,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 127,
+        "score": -1055.208223,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 128,
+        "score": -1036.227332,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 129,
+        "score": -1040.960106,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 130,
+        "score": -1087.504624,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 131,
+        "score": -1046.615588,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 132,
+        "score": -1073.082557,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 133,
+        "score": -1146.758893,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 134,
+        "score": -1034.0,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 135,
+        "score": -1144.785244,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 136,
+        "score": -1040.577483,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 137,
+        "score": -1108.44709,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 138,
+        "score": -1160.308707,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 139,
+        "score": -1066.663144,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 140,
+        "score": -1073.437252,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 141,
+        "score": -1139.297619,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 142,
+        "score": -1076.446215,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 143,
+        "score": -1019.095491,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 144,
+        "score": -1014.358268,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 145,
+        "score": -1072.681217,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 146,
+        "score": -1131.02681,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 147,
+        "score": -1114.261214,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 148,
+        "score": -1031.129458,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 149,
+        "score": -1053.689655,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 150,
+        "score": -1125.62037,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 151,
+        "score": -1055.072944,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 152,
+        "score": -1145.046419,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 153,
+        "score": -1065.194188,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 154,
+        "score": -1100.231788,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 155,
+        "score": -1039.28496,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 156,
+        "score": -1035.30343,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 157,
+        "score": -1106.957672,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 158,
+        "score": -1044.981506,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 159,
+        "score": -1039.246377,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 160,
+        "score": -1077.0,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": true,
+        "file": 161,
+        "score": -1090.629435,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 0,
+        "score": -895.583113,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 1,
+        "score": -878.782895,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 2,
+        "score": -864.693122,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 3,
+        "score": -963.136243,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 4,
+        "score": -977.581242,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 5,
+        "score": -921.333333,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 6,
+        "score": -876.887715,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 7,
+        "score": -872.693527,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 8,
+        "score": -902.934211,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 9,
+        "score": -892.91555,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 10,
+        "score": -943.449007,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 11,
+        "score": -817.592838,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 12,
+        "score": -872.19683,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 13,
+        "score": -946.507266,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 14,
+        "score": -832.623342,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 15,
+        "score": -898.956349,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 16,
+        "score": -876.953704,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 17,
+        "score": -876.912698,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 18,
+        "score": -884.687003,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 19,
+        "score": -891.53562,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 20,
+        "score": -935.540789,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 21,
+        "score": -883.885638,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 22,
+        "score": -848.959157,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 23,
+        "score": -924.419312,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 24,
+        "score": -926.060766,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 25,
+        "score": -906.315445,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 26,
+        "score": -875.015957,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 27,
+        "score": -985.793923,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 28,
+        "score": -879.270449,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 29,
+        "score": -852.396325,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 30,
+        "score": -844.722589,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 31,
+        "score": -864.754967,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 32,
+        "score": -904.507285,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 33,
+        "score": -895.606383,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 34,
+        "score": -833.019789,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 35,
+        "score": -926.007895,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 36,
+        "score": -921.457895,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 37,
+        "score": -931.735799,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 38,
+        "score": -879.808201,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 39,
+        "score": -902.844122,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 40,
+        "score": -947.965654,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 41,
+        "score": -890.583443,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 42,
+        "score": -890.186262,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 43,
+        "score": -942.319261,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 44,
+        "score": -866.501982,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 45,
+        "score": -863.8687,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 46,
+        "score": -855.564581,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 47,
+        "score": -879.603175,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 48,
+        "score": -862.092593,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 49,
+        "score": -922.107285,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 50,
+        "score": -859.71771,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 51,
+        "score": -927.752318,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 52,
+        "score": -840.18435,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 53,
+        "score": -908.813984,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 54,
+        "score": -894.200787,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 55,
+        "score": -881.238095,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 56,
+        "score": -861.700787,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 57,
+        "score": -911.803689,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 58,
+        "score": -862.50133,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 59,
+        "score": -851.724503,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 60,
+        "score": -910.613032,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 61,
+        "score": -911.557769,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 62,
+        "score": -817.10686,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 63,
+        "score": -865.956291,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 64,
+        "score": -823.16095,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 65,
+        "score": -874.153439,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 66,
+        "score": -828.856764,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 67,
+        "score": -848.328063,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 68,
+        "score": -887.668883,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 69,
+        "score": -881.992021,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 70,
+        "score": -859.630952,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 71,
+        "score": -888.530962,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 72,
+        "score": -886.609211,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 73,
+        "score": -881.659631,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 74,
+        "score": -897.678191,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 75,
+        "score": -897.901726,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 76,
+        "score": -865.365691,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 77,
+        "score": -863.013193,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 78,
+        "score": -925.881963,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 79,
+        "score": -890.221636,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 80,
+        "score": -867.685601,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 81,
+        "score": -895.571805,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 82,
+        "score": -865.754293,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 83,
+        "score": -871.545695,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 84,
+        "score": -848.481627,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 85,
+        "score": -821.789683,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 86,
+        "score": -886.912698,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 87,
+        "score": -864.606101,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 88,
+        "score": -845.091984,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 89,
+        "score": -878.896689,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 90,
+        "score": -877.745358,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 91,
+        "score": -817.63144,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 92,
+        "score": -892.557923,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 93,
+        "score": -824.821429,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 94,
+        "score": -842.581457,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 95,
+        "score": -832.623016,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 96,
+        "score": -854.278215,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 97,
+        "score": -917.88274,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 98,
+        "score": -912.733333,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 99,
+        "score": -877.034529,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 100,
+        "score": -919.736424,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 101,
+        "score": -863.132275,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 102,
+        "score": -933.070292,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 103,
+        "score": -830.654402,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 104,
+        "score": -798.498024,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 105,
+        "score": -879.288181,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 106,
+        "score": -876.693824,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 107,
+        "score": -883.372185,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 108,
+        "score": -891.870199,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 109,
+        "score": -840.021136,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 110,
+        "score": -864.743009,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 111,
+        "score": -854.428005,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 112,
+        "score": -875.251656,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 113,
+        "score": -798.772668,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 114,
+        "score": -895.485411,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 115,
+        "score": -849.734828,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 116,
+        "score": -850.596053,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 117,
+        "score": -839.809019,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 118,
+        "score": -959.52996,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 119,
+        "score": -854.375661,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 120,
+        "score": -899.342593,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 121,
+        "score": -912.029062,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 122,
+        "score": -889.640687,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 123,
+        "score": -1007.424042,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 124,
+        "score": -944.795812,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 125,
+        "score": -888.482713,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 126,
+        "score": -873.244681,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 127,
+        "score": -895.713342,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 128,
+        "score": -874.77675,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 129,
+        "score": -909.843215,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 130,
+        "score": -893.542328,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 131,
+        "score": -853.451783,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 132,
+        "score": -835.372185,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 133,
+        "score": -940.165125,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 134,
+        "score": -895.009223,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 135,
+        "score": -938.462963,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 136,
+        "score": -888.396552,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 137,
+        "score": -930.851656,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 138,
+        "score": -926.832232,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 139,
+        "score": -928.52324,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 140,
+        "score": -879.706897,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 141,
+        "score": -913.698413,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 142,
+        "score": -936.871011,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 143,
+        "score": -921.358466,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 144,
+        "score": -915.686922,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 145,
+        "score": -929.409574,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 146,
+        "score": -935.256275,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 147,
+        "score": -939.421751,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 148,
+        "score": -874.333333,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 149,
+        "score": -945.005291,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 150,
+        "score": -928.063325,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 151,
+        "score": -898.091633,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 152,
+        "score": -916.645586,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 153,
+        "score": -905.554677,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 154,
+        "score": -912.647757,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 155,
+        "score": -884.64106,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 156,
+        "score": -900.109188,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 157,
+        "score": -932.776596,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 158,
+        "score": -941.932361,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 159,
+        "score": -956.994709,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 160,
+        "score": -879.184697,
+        "ge_truth": true
+      },
+      {
+        "genre": "running",
+        "misread": false,
+        "file": 161,
+        "score": -958.665782,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 0,
+        "score": -1094.998672,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 1,
+        "score": -1051.198946,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 2,
+        "score": -1029.686763,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 3,
+        "score": -1104.014474,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 4,
+        "score": -1101.637795,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 5,
+        "score": -1147.807133,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 6,
+        "score": -1041.348745,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 7,
+        "score": -1038.759477,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 8,
+        "score": -1152.249007,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 9,
+        "score": -1019.492021,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 10,
+        "score": -1146.59552,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 11,
+        "score": -1067.358839,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 12,
+        "score": -1009.927345,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 13,
+        "score": -1065.276821,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 14,
+        "score": -982.617725,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 15,
+        "score": -1050.216535,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 16,
+        "score": -1031.645418,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 17,
+        "score": -1083.756291,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 18,
+        "score": -1011.621192,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 19,
+        "score": -1124.221192,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 20,
+        "score": -1060.621192,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 21,
+        "score": -1009.046419,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 22,
+        "score": -1049.399471,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 23,
+        "score": -1091.98946,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 24,
+        "score": -1080.61823,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 25,
+        "score": -1084.940318,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 26,
+        "score": -1161.606299,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 27,
+        "score": -1131.094541,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 28,
+        "score": -1117.111695,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 29,
+        "score": -976.233113,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 30,
+        "score": -963.621838,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 31,
+        "score": -1048.375,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 32,
+        "score": -1025.782034,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 33,
+        "score": -1118.037037,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 34,
+        "score": -1048.485411,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 35,
+        "score": -1069.727756,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 36,
+        "score": -1089.430279,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 37,
+        "score": -1107.017173,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 38,
+        "score": -1000.443857,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 39,
+        "score": -1066.222812,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 40,
+        "score": -1162.528628,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 41,
+        "score": -1036.629139,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 42,
+        "score": -1035.198675,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 43,
+        "score": -1030.220317,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 44,
+        "score": -1022.962815,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 45,
+        "score": -906.70751,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 46,
+        "score": -1059.211921,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 47,
+        "score": -1132.470199,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 48,
+        "score": -1033.691899,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 49,
+        "score": -1207.458388,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 50,
+        "score": -984.011921,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 51,
+        "score": -1129.827177,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 52,
+        "score": -1075.509908,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 53,
+        "score": -1117.870321,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 54,
+        "score": -1132.216755,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 55,
+        "score": -1095.579921,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 56,
+        "score": -1093.045093,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 57,
+        "score": -1216.02649,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 58,
+        "score": -1019.627141,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 59,
+        "score": -995.047936,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 60,
+        "score": -1087.423077,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 61,
+        "score": -1088.930079,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 62,
+        "score": -1057.071523,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 63,
+        "score": -1113.260638,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 64,
+        "score": -946.068511,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 65,
+        "score": -1080.951123,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 66,
+        "score": -1020.366534,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 67,
+        "score": -1178.251647,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 68,
+        "score": -1018.440318,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 69,
+        "score": -1080.719577,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 70,
+        "score": -1023.013158,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 71,
+        "score": -1096.126316,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 72,
+        "score": -1074.790514,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 73,
+        "score": -1035.077939,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 74,
+        "score": -1038.61753,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 75,
+        "score": -976.377984,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 76,
+        "score": -1069.613072,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 77,
+        "score": -1019.507979,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 78,
+        "score": -965.044796,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 79,
+        "score": -964.816138,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 80,
+        "score": -1076.029062,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 81,
+        "score": -1015.027668,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 82,
+        "score": -1136.988048,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 83,
+        "score": -1204.086842,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 84,
+        "score": -1098.399204,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 85,
+        "score": -1035.414795,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 86,
+        "score": -1000.001319,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 87,
+        "score": -993.149867,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 88,
+        "score": -1122.973545,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 89,
+        "score": -1113.665786,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 90,
+        "score": -1064.496706,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 91,
+        "score": -1017.334214,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 92,
+        "score": -1061.010568,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 93,
+        "score": -972.934124,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 94,
+        "score": -947.519894,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 95,
+        "score": -1023.207672,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 96,
+        "score": -1026.388594,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 97,
+        "score": -1006.895641,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 98,
+        "score": -1126.477573,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 99,
+        "score": -985.650396,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 100,
+        "score": -1021.386034,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 101,
+        "score": -1098.617725,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 102,
+        "score": -1038.886093,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 103,
+        "score": -969.06422,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 104,
+        "score": -1109.070013,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 105,
+        "score": -1037.247028,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 106,
+        "score": -1051.608753,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 107,
+        "score": -1007.784676,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 108,
+        "score": -1076.940476,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 109,
+        "score": -1011.944518,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 110,
+        "score": -1049.653897,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 111,
+        "score": -1084.169089,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 112,
+        "score": -1048.167112,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 113,
+        "score": -1086.676781,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 114,
+        "score": -1145.241379,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 115,
+        "score": -1043.833554,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 116,
+        "score": -1088.527081,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 117,
+        "score": -987.197889,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 118,
+        "score": -1151.334656,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 119,
+        "score": -1169.921156,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 120,
+        "score": -1167.980106,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 121,
+        "score": -1120.811842,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 122,
+        "score": -1264.048877,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 123,
+        "score": -1045.634082,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 124,
+        "score": -1111.524374,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 125,
+        "score": -991.854881,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 126,
+        "score": -1168.901186,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 127,
+        "score": -1154.51715,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 128,
+        "score": -1014.53836,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 129,
+        "score": -1129.152116,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 130,
+        "score": -1028.292876,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 131,
+        "score": -1078.543883,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 132,
+        "score": -1145.550398,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 133,
+        "score": -1103.199203,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 134,
+        "score": -1085.535809,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 135,
+        "score": -1082.300802,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 136,
+        "score": -1109.643799,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 137,
+        "score": -1082.882119,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 138,
+        "score": -978.178808,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 139,
+        "score": -929.970861,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 140,
+        "score": -1136.314399,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 141,
+        "score": -1117.103448,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 142,
+        "score": -1178.39314,
+        "ge_truth": false
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 143,
+        "score": -1132.791831,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 144,
+        "score": -1020.883752,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 145,
+        "score": -1108.909091,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 146,
+        "score": -1038.489362,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 147,
+        "score": -1166.344782,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 148,
+        "score": -1102.370027,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 149,
+        "score": -1075.61753,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 150,
+        "score": -1148.345144,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 151,
+        "score": -1084.434783,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 152,
+        "score": -1099.150327,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 153,
+        "score": -1071.665782,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 154,
+        "score": -1163.321053,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 155,
+        "score": -1042.590969,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 156,
+        "score": -1026.733422,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 157,
+        "score": -1145.797619,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 158,
+        "score": -1065.721268,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 159,
+        "score": -987.835762,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 160,
+        "score": -1134.923382,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": true,
+        "file": 161,
+        "score": -1107.718833,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 0,
+        "score": -934.380577,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 1,
+        "score": -1010.069921,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 2,
+        "score": -987.323219,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 3,
+        "score": -1091.628947,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 4,
+        "score": -907.225892,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 5,
+        "score": -849.848404,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 6,
+        "score": -974.23822,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 7,
+        "score": -1040.896825,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 8,
+        "score": -1009.996042,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 9,
+        "score": -946.229443,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 10,
+        "score": -892.65252,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 11,
+        "score": -936.002635,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 12,
+        "score": -855.406045,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 13,
+        "score": -890.067819,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 14,
+        "score": -866.553501,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 15,
+        "score": -845.406623,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 16,
+        "score": -905.896825,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 17,
+        "score": -878.199735,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 18,
+        "score": -1012.787318,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 19,
+        "score": -910.191799,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 20,
+        "score": -843.586436,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 21,
+        "score": -882.931308,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 22,
+        "score": -896.42328,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 23,
+        "score": -844.670619,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 24,
+        "score": -945.573123,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 25,
+        "score": -974.506631,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 26,
+        "score": -982.036891,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 27,
+        "score": -975.923584,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 28,
+        "score": -886.034392,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 29,
+        "score": -863.334218,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 30,
+        "score": -885.157754,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 31,
+        "score": -919.331135,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 32,
+        "score": -831.430079,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 33,
+        "score": -827.858653,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 34,
+        "score": -802.364954,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 35,
+        "score": -916.045213,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 36,
+        "score": -996.955026,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 37,
+        "score": -931.585752,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 38,
+        "score": -877.038564,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 39,
+        "score": -858.706737,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 40,
+        "score": -978.80504,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 41,
+        "score": -901.086093,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 42,
+        "score": -903.019737,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 43,
+        "score": -959.858824,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 44,
+        "score": -902.484043,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 45,
+        "score": -836.810596,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 46,
+        "score": -853.734828,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 47,
+        "score": -850.407652,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 48,
+        "score": -927.497361,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 49,
+        "score": -873.51715,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 50,
+        "score": -914.726552,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 51,
+        "score": -935.109934,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 52,
+        "score": -840.14361,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 53,
+        "score": -917.461133,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 54,
+        "score": -985.644947,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 55,
+        "score": -1008.568212,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 56,
+        "score": -892.694555,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 57,
+        "score": -892.604497,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 58,
+        "score": -923.475131,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 59,
+        "score": -920.425363,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 60,
+        "score": -907.709379,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 61,
+        "score": -914.885677,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 62,
+        "score": -917.354414,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 63,
+        "score": -948.135458,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 64,
+        "score": -959.792328,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 65,
+        "score": -890.737401,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 66,
+        "score": -962.300395,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 67,
+        "score": -929.155878,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 68,
+        "score": -889.12533,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 69,
+        "score": -840.177719,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 70,
+        "score": -859.35733,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 71,
+        "score": -880.794466,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 72,
+        "score": -908.566711,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 73,
+        "score": -1062.24147,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 74,
+        "score": -873.873351,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 75,
+        "score": -889.00527,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 76,
+        "score": -887.895503,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 77,
+        "score": -944.513193,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 78,
+        "score": -1047.69404,
+        "ge_truth": false
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 79,
+        "score": -820.420844,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 80,
+        "score": -869.23646,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 81,
+        "score": -795.196053,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 82,
+        "score": -931.479524,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 83,
+        "score": -925.863757,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 84,
+        "score": -927.878828,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 85,
+        "score": -896.686352,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 86,
+        "score": -893.283837,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 87,
+        "score": -1007.668435,
+        "ge_truth": false
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 88,
+        "score": -832.047556,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 89,
+        "score": -986.898936,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 90,
+        "score": -931.005291,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 91,
+        "score": -845.12367,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 92,
+        "score": -951.540291,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 93,
+        "score": -828.391361,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 94,
+        "score": -865.229443,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 95,
+        "score": -835.877953,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 96,
+        "score": -918.268874,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 97,
+        "score": -806.424042,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 98,
+        "score": -899.977632,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 99,
+        "score": -934.372523,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 100,
+        "score": -795.227513,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 101,
+        "score": -926.072464,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 102,
+        "score": -1063.778808,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 103,
+        "score": -863.920424,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 104,
+        "score": -892.763926,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 105,
+        "score": -863.722876,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 106,
+        "score": -857.413474,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 107,
+        "score": -906.088042,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 108,
+        "score": -961.55308,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 109,
+        "score": -867.71618,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 110,
+        "score": -911.533069,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 111,
+        "score": -996.34702,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 112,
+        "score": -861.908367,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 113,
+        "score": -779.24967,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 114,
+        "score": -1018.181457,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 115,
+        "score": -894.678524,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 116,
+        "score": -944.701453,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 117,
+        "score": -870.687664,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 118,
+        "score": -1025.013228,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 119,
+        "score": -870.597351,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 120,
+        "score": -925.561589,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 121,
+        "score": -976.434783,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 122,
+        "score": -961.98679,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 123,
+        "score": -901.521797,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 124,
+        "score": -919.571995,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 125,
+        "score": -882.592348,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 126,
+        "score": -1000.795485,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 127,
+        "score": -973.939153,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 128,
+        "score": -868.372523,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 129,
+        "score": -891.528402,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 130,
+        "score": -832.085302,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 131,
+        "score": -888.046543,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 132,
+        "score": -874.440476,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 133,
+        "score": -966.938076,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 134,
+        "score": -874.035667,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 135,
+        "score": -1010.055777,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 136,
+        "score": -954.321716,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 137,
+        "score": -976.062834,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 138,
+        "score": -961.103038,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 139,
+        "score": -999.328912,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 140,
+        "score": -855.418543,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 141,
+        "score": -923.372523,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 142,
+        "score": -1019.398943,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 143,
+        "score": -897.64465,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 144,
+        "score": -957.567852,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 145,
+        "score": -977.07947,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 146,
+        "score": -1006.022606,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 147,
+        "score": -1078.567819,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 148,
+        "score": -928.554967,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 149,
+        "score": -875.662234,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 150,
+        "score": -952.312997,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 151,
+        "score": -910.222222,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 152,
+        "score": -892.184941,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 153,
+        "score": -903.068331,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 154,
+        "score": -983.108322,
+        "ge_truth": false
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 155,
+        "score": -865.304117,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 156,
+        "score": -968.038309,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 157,
+        "score": -931.152116,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 158,
+        "score": -969.834218,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 159,
+        "score": -1004.050938,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 160,
+        "score": -863.250991,
+        "ge_truth": true
+      },
+      {
+        "genre": "list",
+        "misread": false,
+        "file": 161,
+        "score": -919.275132,
+        "ge_truth": true
+      }
+    ],
+    "model_sha256": "4816b2d81c3c59548415d93059ac21a945f3b0496d335ed075d2da37557f0a23"
+  }
+}
