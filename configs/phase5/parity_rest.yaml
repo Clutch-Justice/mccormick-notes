@@ -1,0 +1,10 @@
+# As parity.yaml, for the second stage. Run on the Mac only after GitHub has finished. Families run in this stage for every cipher kind.
+experiment: phase5_parity_rest
+seed: 2026122901        # the list decoys themselves use the seed recorded in amendment 1
+budget_seconds: 900
+workers: 3
+stage: rest
+sample: mac_sample_rest.json
+comparison: parity_rest.json
+names: [C3, C4_light_running, C4m_strong_list]
+units: [2000, 5000, 9000, 12999]
