@@ -7,27 +7,63 @@
   "columns": true
  },
  "sha256": {
-  "PREREGISTRATION.md": "4f5608e52072c53eca3a983ea99a566e18f0df3d557ec2aaf6a3f2f47bab8c9a",
-  "configs/phase5/plan.yaml": "c96aa90c7e47fdb3f0059888c68cb097dbe5c504eb1a3d7fddeaacd7dec0a77a",
+  "PREREGISTRATION.md": "17147794b557d1f44439a2f1893a0416d48d416f4fb4fd9d273fadd1966a3682",
+  "configs/phase5/plan.yaml": "b25a81b9c1211bc108a61552200fd6bab87c1e3300a5b3449b27554d1747635e",
   "configs/phase4/solver.yaml": "308f5d911341db7e9263ad22902d21536f62c8bd9f595534043a24788d3eef3e",
   "configs/phase2/plan.yaml": "2eb27233490a1bec4ecd01214493b3711b7ca21614d646996ef853042638898f",
   "transcriptions/FROZEN.json": "ed14f2d65426d54dcd1c52ef8d446885e36776ee4268c06872b902459dd8f4bc",
   "results/phase4/solver_gate.json": "2ac5a1b49135a647ef90663731a344c011694744eb574349e98ed06907ebaaf2",
-  "experiments/phase5_controls.py": "16968f619443a1e45c4137d1bda4884272ded4daef283bdab39b51a12311347b",
+  "experiments/phase5_controls.py": "6373847db1a702a32f225d153a7a77f2cb1c498ce79e0ab8d5b3c824a5f858e6",
   "experiments/target_phase5_confirm.py": "a905485f3b59392b64af36d57d72e273ad65c516033ed80c1226609b99246b52",
-  "src/mccormick/cipher.py": "973041abcd64957d3819423bf76f9568fe2aff2106f3b685c0adf3b5e51a21c7",
-  "src/mccormick/confirm.py": "8ae72fb9547386bdda75f44968059c683d4364dc163bd5f5ad3c8e087f45acaf",
+  "src/mccormick/cipher.py": "28475bf406bfd0535e03537e401e3ec16936506ec4a48641847a195a09cf47ad",
+  "src/mccormick/confirm.py": "6d9d9d264d8cd012715bf013efcc55d747dda618f6e0fd80e9491f76c3cea817",
   "src/mccormick/csolver.c": "b242126e93b701c6a7ef8a4db3d40ca6c7f2a45c3e91b6968f2291c5747e3fe6",
-  "src/mccormick/families.py": "67f03c60d22c7e4394ee0ef7d88e462e969ac1e660f326f9f15d4d95481fe5a9",
+  "src/mccormick/families.py": "6c953be26431123153b9badceaa5a1be758a81e3050ae324f2d8a72f792751d0",
   "src/mccormick/guard.py": "f3b3f59016c65c5352cea1521fc3a8177a0b4a3ccb12ea110f91cff8379f44e5",
   "src/mccormick/ledger.py": "108307d4ec2b7b8baa3386245b32a6270ef3ad3a2df326e38aa5fa7493a99ff7",
   "src/mccormick/matrix.py": "85145742ffcb40415fa9a45e79f3446ab5f4491df8f0aab9bda259c3ac40bacb",
   "src/mccormick/phase2.py": "21603a6fab2d0ee42547464a8840de8c6b44f701f714a5d42f3b7078d53fac27",
-  "src/mccormick/prereg.py": "4d1adbe5fc19cbfbce88c5a3f12af8b41e47c8e864eeb89f31f12835e7984ccd",
+  "src/mccormick/prereg.py": "70293f523f17e58b061317b2227d89b02d1a5d22e051791c3f01bbfecacfe4e5",
   "src/mccormick/solver.py": "282ae3130629d9422594e4db35e301e7cbd9e16da4018f4f648f365db7b5baff",
   "src/mccormick/structure.py": "92043942e28e8e1b2f11230e21b79a1eb73c8ba9f40f1f20b051b15e256f31d7",
   "SENSITIVE_FINDINGS.md": "6d329fa271ba6781edc3101a9c608ab7a32a848c028373f9b125db4315b2df69",
   "requirements.txt": "b7a156561e069255ec85bc3844847351a3a58babe47f5da003d1e3215801c0e5"
  },
- "amendments": []
+ "amendments": [
+  {
+   "name": "Amendment 1",
+   "locked_utc": "2026-12-23T02:51:21+00:00",
+   "parent_commit": "798a74eebc8b9b3b5599785e390d18055097fc07",
+   "changed": {
+    "PREREGISTRATION.md": {
+     "before": "4f5608e52072c53eca3a983ea99a566e18f0df3d557ec2aaf6a3f2f47bab8c9a",
+     "after": "17147794b557d1f44439a2f1893a0416d48d416f4fb4fd9d273fadd1966a3682"
+    },
+    "configs/phase5/plan.yaml": {
+     "before": "c96aa90c7e47fdb3f0059888c68cb097dbe5c504eb1a3d7fddeaacd7dec0a77a",
+     "after": "b25a81b9c1211bc108a61552200fd6bab87c1e3300a5b3449b27554d1747635e"
+    },
+    "experiments/phase5_controls.py": {
+     "before": "16968f619443a1e45c4137d1bda4884272ded4daef283bdab39b51a12311347b",
+     "after": "6373847db1a702a32f225d153a7a77f2cb1c498ce79e0ab8d5b3c824a5f858e6"
+    },
+    "src/mccormick/cipher.py": {
+     "before": "973041abcd64957d3819423bf76f9568fe2aff2106f3b685c0adf3b5e51a21c7",
+     "after": "28475bf406bfd0535e03537e401e3ec16936506ec4a48641847a195a09cf47ad"
+    },
+    "src/mccormick/confirm.py": {
+     "before": "8ae72fb9547386bdda75f44968059c683d4364dc163bd5f5ad3c8e087f45acaf",
+     "after": "6d9d9d264d8cd012715bf013efcc55d747dda618f6e0fd80e9491f76c3cea817"
+    },
+    "src/mccormick/families.py": {
+     "before": "67f03c60d22c7e4394ee0ef7d88e462e969ac1e660f326f9f15d4d95481fe5a9",
+     "after": "6c953be26431123153b9badceaa5a1be758a81e3050ae324f2d8a72f792751d0"
+    },
+    "src/mccormick/prereg.py": {
+     "before": "4d1adbe5fc19cbfbce88c5a3f12af8b41e47c8e864eeb89f31f12835e7984ccd",
+     "after": "70293f523f17e58b061317b2227d89b02d1a5d22e051791c3f01bbfecacfe4e5"
+    }
+   }
+  }
+ ]
 }
