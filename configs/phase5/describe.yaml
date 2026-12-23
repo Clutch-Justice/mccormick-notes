@@ -1,0 +1,4 @@
+# Descriptive figures for the Phase 5 report, from public files only. Written after the verdicts; cannot change them.
+experiment: phase5_describe
+budget_seconds: 120
+output: phase5/describe.json
