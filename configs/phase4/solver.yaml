@@ -1,0 +1,37 @@
+# PHASE 4 SOLVER AND SOLVER GATE. Committed before the gate runs. Tuned only on made-up ciphers of Brown files whose
+# number ends in 0 (role dev); those files are used for nothing else afterwards.
+experiment: phase4_solver_gate
+output: phase4/solver_gate.json
+seed: 2026122801
+budget_seconds: 5400
+workers: 3
+
+file_roles: {dev: [0], gate: [1, 2, 3], model: [4, 5, 6, 7], decoy: [8, 9]}   # last digit of the Brown file number
+language_model: {order: 4, units: "log10 probability x 1000, rounded, per letter", text: "26 letters, no spaces"}
+
+kinds:
+  one_to_one: "each letter always written as one other letter; digits stay as they are and break the text"
+  homophonic: "each symbol, letters and digits alike, stands for one letter; a letter may have several symbols"
+  columns: "one-to-one, and each page's letters are also reordered by columns (2 to 12 columns, written row by row or column by column)"
+column_range_note: "Development found that orders of 16 or more columns are often missed at this length. They are outside the test and stay untested."
+
+solver:
+  one_to_one: {chains: 20, coarse: {order: 3, steps: 40000, t0: 20000, t1: 5000}, fine: {steps: 40000, t0: 6000, t1: 700}}
+  homophonic: {chains: 30, coarse: {order: 3, steps: 100000, t0: 20000, t1: 5000}, fine: {steps: 150000, t0: 6000, t1: 1000}}
+  columns:
+    widths: [2, 12]
+    order_quick: {restarts: 3, steps_per_column: 200, t0: 100, t1: 20}
+    order_long: {keep: 10, restarts: 6, steps_per_column: 2000, t0: 100, t1: 30}
+    keep: 3
+    rounds: 4
+    substitution: {chains: 4, coarse: {order: 3, steps: 40000, t0: 20000, t1: 5000}, fine: {steps: 30000, t0: 6000, t1: 700}}
+    refine: {steps_per_column: 200, t0: 6000, t1: 300}
+
+known_answers:
+  genres: [running, list]
+  misread: 0.05       # share of symbols replaced by another symbol, standing in for transcription errors
+gate:
+  units: "every gate file once per kind and genre; every second file has reading errors. Each unit uses the layout of a randomly drawn reading."
+  success: "best score found is at least the score of the true text"
+  threshold: 0.9      # share of successes needed in EACH genre; otherwise the kind fails
+  interval: "95% Clopper-Pearson per genre; within a genre every unit comes from a different file"
