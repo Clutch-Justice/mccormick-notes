@@ -24,8 +24,8 @@
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
 - The images stay git-ignored because their public-domain status is not certain.
 
-## Recommended before Phase 5
-- A human check of the disputed characters (`configs/phase1/adjudication.yaml`) against the images. The reading and the judgments were made by an AI model.
+## Transcription check
+- The reading and the judgments in `configs/phase1/adjudication.yaml` were made by an AI model. On 2026-12-23, before the run on the notes, the principal investigator reviewed the adjudication, said it looks right, and authorized the run. No change was made to the frozen transcriptions.
 
 ## Carry forward
 - Model memory grows steeply with alphabet size; `fit_lm` refuses models that would not fit on the 8 GB Mac.
@@ -40,5 +40,4 @@
 - Never open or print anything in `private/` without the principal investigator's direction.
 
 ## Next (Phase 5, only on the principal investigator's word)
-1. Recommended first: a person checks `configs/phase1/adjudication.yaml` against the images. A changed transcription needs a dated amendment.
-2. `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.
+1. `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.
