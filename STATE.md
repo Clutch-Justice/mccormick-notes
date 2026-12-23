@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 5. All control runs and the final power gate are done. Waiting for the principal investigator's word on the run on the notes. The notes have not been run.
+**Current phase:** Phase 5 complete. Phase 6 (exploratory) not started; it needs the principal investigator's word.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -18,7 +18,7 @@
 - Amendment 1 (Dec 22, approved by the principal investigator): the three list families are replaced by lists matched to the notes' repetition (36% to 41%), seed 2026122903, generated once. If they fail too, the limit stands: no second amendment of this decoy type. Cap 600 CPU-hours for all control runs together. The original failed results stay in `results/phase5/controls/gate_first.json`. Final report must show both sets.
 - Replacement lists run once (Dec 22); GitHub and Mac identical on the sample (`results/phase5/parity_lists.json`). One symbol per letter and reordered columns now pass against all eight families. Several symbols per letter fails against two of the three matched list families, so it can reach at most INCONCLUSIVE (or a held result); that limit stands, no further amendment. Results: `results/phase5/controls/gate_lists.json`.
 - Second stage and final power gate (Dec 23): GitHub and Mac identical on the sample (`results/phase5/parity_rest.json`). One symbol per letter and reordered columns pass against all eight families on the full decoy sets, so every verdict is open to them. Several symbols per letter passes against both shuffle families and the running-text families but fails against all three matched list families (the third dropped out in this stage), so it can reach at most INCONCLUSIVE (or a held result). Total control compute stayed under the 600 CPU-hour cap. Results: `results/phase5/controls/gate_rest.json`.
-- Next: ask before the run on the notes (`experiments/target_phase5_confirm.py`, once, on the Mac).
+- Confirmatory test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. One symbol per letter NOT_SUPPORTED; several symbols per letter and reordered columns INCONCLUSIVE; no reading beat every decoy family; nothing met the hold-back rule. Three counted trials added to the ledger. Text output is in `private/` and has not been opened. The verdicts are final and may not be re-judged. Report: `reports/phase5_confirmatory.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -39,5 +39,6 @@
 - Locked files must not change without a dated amendment and a renewed lock; `prereg.check_lock()` refuses otherwise.
 - Never open or print anything in `private/` without the principal investigator's direction.
 
-## Next (Phase 5, only on the principal investigator's word)
-1. `experiments/target_phase5_confirm.py`, once, on the Mac. If it prints HELD, stop and tell the principal investigator; commit nothing.
+## Next (Phase 6, only on the principal investigator's word)
+1. Exploratory abbreviated-English test, statistics only (PREREGISTRATION.md section 7). Its code and controls are committed as a dated amendment and the lock is renewed before anything runs on the notes. It must pass its own power gate, and may turn out to be untestable.
+2. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.

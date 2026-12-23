@@ -2,7 +2,7 @@
 
 | ID | Family | Hypothesis | Source (human / AI / prior work) | Status | Falsified by | Last updated |
 |---|---|---|---|---|---|---|
-| H1 | Cipher | The notes are a true cipher | FBI 2011 framing | Open | Phase 2 controls, Phase 5 | 2026-12-10 |
+| H1 | Cipher | The notes are a true cipher | FBI 2011 framing | Open | Phase 2 controls, Phase 5 | 2026-12-23 |
 | H2 | Shorthand | The notes are a personal abbreviation or shorthand system | Prior work (e.g. Pelling 2016) | Open | Phase 2 controls, Phase 5 | 2026-12-10 |
 | H3 | Lists | The notes are structured lists in idiosyncratic notation | FBI (circled segments read as a to-do list, per 2012 reporting) | Open | Phase 5 | 2026-12-10 |
 | H4 | Mixed | Combination of H1 to H3 | Protocol | Open | Phase 5 | 2026-12-10 |
@@ -17,3 +17,5 @@ Phase 2 (2026-12-22) eliminated no family. The notes differ from random and shuf
 Phase 3 (2026-12-22) estimated information limits and tested no hypothesis. All five families remain open. Two pages could single out a reading for simple letter ciphers (part of H1), but not for a codebook, arbitrary personal shorthand (H2), lists (H3) or mixtures (H4). Source: `reports/phase3_limits.md`.
 
 Phase 4 (2026-12-22) tested no hypothesis. By the principal investigator's decision: simple letter ciphers (part of H1) are the confirmatory test; abbreviated English (H2) is exploratory; codebooks (H1), arbitrary personal shorthand (H2) and letters in an arbitrary order (H1) are UNTESTABLE WITH TWO PAGES and will not be run. Untestable is not eliminated: all five families remain open. Source: `PREREGISTRATION.md`.
+
+Phase 5 (2026-12-23) tested simple letter ciphers of ordinary English (part of H1). One symbol per letter: NOT_SUPPORTED. Several symbols per letter, and one symbol per letter with reordered columns: INCONCLUSIVE. H1 as a whole is not eliminated, because codebooks and other designs remain untested, and H2 to H5 were not tested. All five families remain open. Source: `reports/phase5_confirmatory.md`.
