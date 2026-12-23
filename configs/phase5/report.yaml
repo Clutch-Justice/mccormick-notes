@@ -1,0 +1,3606 @@
+experiment: phase5_report
+output: phase5/report_run.json
+template: configs/phase5/templates/phase5_confirmatory.md
+report: reports/phase5_confirmatory.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs:
+- configs/phase0/report.yaml
+- configs/phase1/report.yaml
+- configs/phase2/report.yaml
+- configs/phase3/report.yaml
+- configs/phase4/report.yaml
+- configs/phase5/report.yaml
+claims:
+- id: P5-1
+  label: NOTES
+  statement: Readings tested
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - one_to_one
+  - readings
+  fmt: int
+- id: P5-2
+  label: NOTES
+  statement: 'one_to_one: verdict'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - one_to_one
+  - verdict
+  fmt: raw
+- id: P5-3
+  label: NOTES
+  statement: 'one_to_one: readings beating all decoys'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - one_to_one
+  - readings_beating_all_decoys
+  fmt: int
+- id: P5-4
+  label: NOTES
+  statement: 'one_to_one: known answers (running) scoring at or below the notes, max
+    reading: at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - running
+  - at_or_below
+  fmt: int
+- id: P5-5
+  label: NOTES
+  statement: 'one_to_one: known answers (running) scoring at or below the notes, max
+    reading: of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - running
+  - of
+  fmt: int
+- id: P5-6
+  label: NOTES
+  statement: 'one_to_one running: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-7
+  label: NOTES
+  statement: 'one_to_one running: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-8
+  label: NOTES
+  statement: 'one_to_one: known answers (list) scoring at or below the notes, max
+    reading: at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - list
+  - at_or_below
+  fmt: int
+- id: P5-9
+  label: NOTES
+  statement: 'one_to_one: known answers (list) scoring at or below the notes, max
+    reading: of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - list
+  - of
+  fmt: int
+- id: P5-10
+  label: NOTES
+  statement: 'one_to_one list: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-11
+  label: NOTES
+  statement: 'one_to_one list: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - answers
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-12
+  label: NOTES
+  statement: 'homophonic: verdict'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - homophonic
+  - verdict
+  fmt: raw
+- id: P5-13
+  label: NOTES
+  statement: 'homophonic: readings beating all decoys'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - homophonic
+  - readings_beating_all_decoys
+  fmt: int
+- id: P5-14
+  label: NOTES
+  statement: 'homophonic: known answers (running) scoring at or below the notes, max
+    reading: at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - running
+  - at_or_below
+  fmt: int
+- id: P5-15
+  label: NOTES
+  statement: 'homophonic: known answers (running) scoring at or below the notes, max
+    reading: of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - running
+  - of
+  fmt: int
+- id: P5-16
+  label: NOTES
+  statement: 'homophonic running: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-17
+  label: NOTES
+  statement: 'homophonic running: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-18
+  label: NOTES
+  statement: 'homophonic: known answers (list) scoring at or below the notes, max
+    reading: at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - list
+  - at_or_below
+  fmt: int
+- id: P5-19
+  label: NOTES
+  statement: 'homophonic: known answers (list) scoring at or below the notes, max
+    reading: of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - list
+  - of
+  fmt: int
+- id: P5-20
+  label: NOTES
+  statement: 'homophonic list: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-21
+  label: NOTES
+  statement: 'homophonic list: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - answers
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-22
+  label: NOTES
+  statement: 'columns: verdict'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - columns
+  - verdict
+  fmt: raw
+- id: P5-23
+  label: NOTES
+  statement: 'columns: readings beating all decoys'
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - columns
+  - readings_beating_all_decoys
+  fmt: int
+- id: P5-24
+  label: NOTES
+  statement: 'columns: known answers (running) scoring at or below the notes, max
+    reading: at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - running
+  - at_or_below
+  fmt: int
+- id: P5-25
+  label: NOTES
+  statement: 'columns: known answers (running) scoring at or below the notes, max
+    reading: of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - running
+  - of
+  fmt: int
+- id: P5-26
+  label: NOTES
+  statement: 'columns running: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-27
+  label: NOTES
+  statement: 'columns running: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-28
+  label: NOTES
+  statement: 'columns: known answers (list) scoring at or below the notes, max reading:
+    at_or_below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - list
+  - at_or_below
+  fmt: int
+- id: P5-29
+  label: NOTES
+  statement: 'columns: known answers (list) scoring at or below the notes, max reading:
+    of'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - list
+  - of
+  fmt: int
+- id: P5-30
+  label: NOTES
+  statement: 'columns list: lower bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-31
+  label: NOTES
+  statement: 'columns list: upper bound'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-32
+  label: NOTES
+  statement: 'one_to_one vs C2: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C2
+  fmt: g3
+- id: P5-33
+  label: NOTES
+  statement: 'one_to_one vs C2: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C2
+  fmt: g3
+- id: P5-34
+  label: NOTES
+  statement: 'homophonic vs C2: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C2
+  fmt: g3
+- id: P5-35
+  label: NOTES
+  statement: 'homophonic vs C2: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C2
+  fmt: g3
+- id: P5-36
+  label: NOTES
+  statement: 'columns vs C2: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C2
+  fmt: g3
+- id: P5-37
+  label: NOTES
+  statement: 'columns vs C2: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C2
+  fmt: g3
+- id: P5-38
+  label: NOTES
+  statement: 'one_to_one vs C3: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C3
+  fmt: g3
+- id: P5-39
+  label: NOTES
+  statement: 'one_to_one vs C3: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C3
+  fmt: g3
+- id: P5-40
+  label: NOTES
+  statement: 'homophonic vs C3: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C3
+  fmt: g3
+- id: P5-41
+  label: NOTES
+  statement: 'homophonic vs C3: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C3
+  fmt: g3
+- id: P5-42
+  label: NOTES
+  statement: 'columns vs C3: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C3
+  fmt: g3
+- id: P5-43
+  label: NOTES
+  statement: 'columns vs C3: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C3
+  fmt: g3
+- id: P5-44
+  label: NOTES
+  statement: 'one_to_one vs C4_light_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-45
+  label: NOTES
+  statement: 'one_to_one vs C4_light_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-46
+  label: NOTES
+  statement: 'homophonic vs C4_light_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-47
+  label: NOTES
+  statement: 'homophonic vs C4_light_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-48
+  label: NOTES
+  statement: 'columns vs C4_light_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-49
+  label: NOTES
+  statement: 'columns vs C4_light_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4_light_running
+  fmt: g3
+- id: P5-50
+  label: NOTES
+  statement: 'one_to_one vs C4_skeleton_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-51
+  label: NOTES
+  statement: 'one_to_one vs C4_skeleton_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-52
+  label: NOTES
+  statement: 'homophonic vs C4_skeleton_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-53
+  label: NOTES
+  statement: 'homophonic vs C4_skeleton_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-54
+  label: NOTES
+  statement: 'columns vs C4_skeleton_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-55
+  label: NOTES
+  statement: 'columns vs C4_skeleton_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4_skeleton_running
+  fmt: g3
+- id: P5-56
+  label: NOTES
+  statement: 'one_to_one vs C4_strong_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-57
+  label: NOTES
+  statement: 'one_to_one vs C4_strong_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-58
+  label: NOTES
+  statement: 'homophonic vs C4_strong_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-59
+  label: NOTES
+  statement: 'homophonic vs C4_strong_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-60
+  label: NOTES
+  statement: 'columns vs C4_strong_running: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-61
+  label: NOTES
+  statement: 'columns vs C4_strong_running: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4_strong_running
+  fmt: g3
+- id: P5-62
+  label: NOTES
+  statement: 'one_to_one vs C4m_light_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-63
+  label: NOTES
+  statement: 'one_to_one vs C4m_light_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-64
+  label: NOTES
+  statement: 'homophonic vs C4m_light_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-65
+  label: NOTES
+  statement: 'homophonic vs C4m_light_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-66
+  label: NOTES
+  statement: 'columns vs C4m_light_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-67
+  label: NOTES
+  statement: 'columns vs C4m_light_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4m_light_list
+  fmt: g3
+- id: P5-68
+  label: NOTES
+  statement: 'one_to_one vs C4m_skeleton_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-69
+  label: NOTES
+  statement: 'one_to_one vs C4m_skeleton_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-70
+  label: NOTES
+  statement: 'homophonic vs C4m_skeleton_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-71
+  label: NOTES
+  statement: 'homophonic vs C4m_skeleton_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-72
+  label: NOTES
+  statement: 'columns vs C4m_skeleton_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-73
+  label: NOTES
+  statement: 'columns vs C4m_skeleton_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4m_skeleton_list
+  fmt: g3
+- id: P5-74
+  label: NOTES
+  statement: 'one_to_one vs C4m_strong_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - max
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-75
+  label: NOTES
+  statement: 'one_to_one vs C4m_strong_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - one_to_one
+  - min
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-76
+  label: NOTES
+  statement: 'homophonic vs C4m_strong_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-77
+  label: NOTES
+  statement: 'homophonic vs C4m_strong_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - min
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-78
+  label: NOTES
+  statement: 'columns vs C4m_strong_list: p, highest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-79
+  label: NOTES
+  statement: 'columns vs C4m_strong_list: p, lowest-scoring reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - min
+  - p
+  - C4m_strong_list
+  fmt: g3
+- id: P5-80
+  label: CONTROL
+  statement: 'final power, one_to_one vs C2: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C2
+  - share
+  fmt: pct
+- id: P5-81
+  label: CONTROL
+  statement: 'final power, one_to_one vs C2: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-82
+  label: CONTROL
+  statement: 'final power, one_to_one vs C2: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-83
+  label: CONTROL
+  statement: 'final power, one_to_one vs C2: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-84
+  label: CONTROL
+  statement: 'final power, one_to_one vs C2: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-85
+  label: CONTROL
+  statement: 'final power, homophonic vs C2: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C2
+  - share
+  fmt: pct
+- id: P5-86
+  label: CONTROL
+  statement: 'final power, homophonic vs C2: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-87
+  label: CONTROL
+  statement: 'final power, homophonic vs C2: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-88
+  label: CONTROL
+  statement: 'final power, homophonic vs C2: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-89
+  label: CONTROL
+  statement: 'final power, homophonic vs C2: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-90
+  label: CONTROL
+  statement: 'final power, columns vs C2: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C2
+  - share
+  fmt: pct
+- id: P5-91
+  label: CONTROL
+  statement: 'final power, columns vs C2: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-92
+  label: CONTROL
+  statement: 'final power, columns vs C2: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C2
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-93
+  label: CONTROL
+  statement: 'final power, columns vs C2: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-94
+  label: CONTROL
+  statement: 'final power, columns vs C2: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C2
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-95
+  label: CONTROL
+  statement: 'final power, one_to_one vs C3: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C3
+  - share
+  fmt: pct
+- id: P5-96
+  label: CONTROL
+  statement: 'final power, one_to_one vs C3: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-97
+  label: CONTROL
+  statement: 'final power, one_to_one vs C3: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-98
+  label: CONTROL
+  statement: 'final power, one_to_one vs C3: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-99
+  label: CONTROL
+  statement: 'final power, one_to_one vs C3: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-100
+  label: CONTROL
+  statement: 'final power, homophonic vs C3: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C3
+  - share
+  fmt: pct
+- id: P5-101
+  label: CONTROL
+  statement: 'final power, homophonic vs C3: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-102
+  label: CONTROL
+  statement: 'final power, homophonic vs C3: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-103
+  label: CONTROL
+  statement: 'final power, homophonic vs C3: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-104
+  label: CONTROL
+  statement: 'final power, homophonic vs C3: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-105
+  label: CONTROL
+  statement: 'final power, columns vs C3: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C3
+  - share
+  fmt: pct
+- id: P5-106
+  label: CONTROL
+  statement: 'final power, columns vs C3: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-107
+  label: CONTROL
+  statement: 'final power, columns vs C3: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C3
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-108
+  label: CONTROL
+  statement: 'final power, columns vs C3: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-109
+  label: CONTROL
+  statement: 'final power, columns vs C3: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C3
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-110
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_light_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_running
+  - share
+  fmt: pct
+- id: P5-111
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_light_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-112
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_light_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-113
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_light_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-114
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_light_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-115
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_light_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_light_running
+  - share
+  fmt: pct
+- id: P5-116
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_light_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-117
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_light_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-118
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_light_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-119
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_light_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-120
+  label: CONTROL
+  statement: 'final power, columns vs C4_light_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_light_running
+  - share
+  fmt: pct
+- id: P5-121
+  label: CONTROL
+  statement: 'final power, columns vs C4_light_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-122
+  label: CONTROL
+  statement: 'final power, columns vs C4_light_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_light_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-123
+  label: CONTROL
+  statement: 'final power, columns vs C4_light_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-124
+  label: CONTROL
+  statement: 'final power, columns vs C4_light_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_light_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-125
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_skeleton_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_running
+  - share
+  fmt: pct
+- id: P5-126
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_skeleton_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-127
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_skeleton_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-128
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_skeleton_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-129
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_skeleton_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-130
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_skeleton_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_running
+  - share
+  fmt: pct
+- id: P5-131
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_skeleton_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-132
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_skeleton_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-133
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_skeleton_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-134
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_skeleton_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-135
+  label: CONTROL
+  statement: 'final power, columns vs C4_skeleton_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_running
+  - share
+  fmt: pct
+- id: P5-136
+  label: CONTROL
+  statement: 'final power, columns vs C4_skeleton_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-137
+  label: CONTROL
+  statement: 'final power, columns vs C4_skeleton_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-138
+  label: CONTROL
+  statement: 'final power, columns vs C4_skeleton_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-139
+  label: CONTROL
+  statement: 'final power, columns vs C4_skeleton_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-140
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_strong_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_running
+  - share
+  fmt: pct
+- id: P5-141
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_strong_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-142
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_strong_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-143
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_strong_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-144
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4_strong_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-145
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_strong_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_running
+  - share
+  fmt: pct
+- id: P5-146
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_strong_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-147
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_strong_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-148
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_strong_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-149
+  label: CONTROL
+  statement: 'final power, homophonic vs C4_strong_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-150
+  label: CONTROL
+  statement: 'final power, columns vs C4_strong_running: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_strong_running
+  - share
+  fmt: pct
+- id: P5-151
+  label: CONTROL
+  statement: 'final power, columns vs C4_strong_running: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-152
+  label: CONTROL
+  statement: 'final power, columns vs C4_strong_running: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_strong_running
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-153
+  label: CONTROL
+  statement: 'final power, columns vs C4_strong_running: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-154
+  label: CONTROL
+  statement: 'final power, columns vs C4_strong_running: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4_strong_running
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-155
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-156
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-157
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-158
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-159
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-160
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-161
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-162
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-163
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-164
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-165
+  label: CONTROL
+  statement: 'final power, columns vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-166
+  label: CONTROL
+  statement: 'final power, columns vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-167
+  label: CONTROL
+  statement: 'final power, columns vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-168
+  label: CONTROL
+  statement: 'final power, columns vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-169
+  label: CONTROL
+  statement: 'final power, columns vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-170
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-171
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-172
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-173
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-174
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-175
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-176
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-177
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-178
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-179
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-180
+  label: CONTROL
+  statement: 'final power, columns vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-181
+  label: CONTROL
+  statement: 'final power, columns vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-182
+  label: CONTROL
+  statement: 'final power, columns vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-183
+  label: CONTROL
+  statement: 'final power, columns vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-184
+  label: CONTROL
+  statement: 'final power, columns vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-185
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-186
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-187
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-188
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-189
+  label: CONTROL
+  statement: 'final power, one_to_one vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-190
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-191
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-192
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-193
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-194
+  label: CONTROL
+  statement: 'final power, homophonic vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-195
+  label: CONTROL
+  statement: 'final power, columns vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-196
+  label: CONTROL
+  statement: 'final power, columns vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-197
+  label: CONTROL
+  statement: 'final power, columns vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-198
+  label: CONTROL
+  statement: 'final power, columns vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-199
+  label: CONTROL
+  statement: 'final power, columns vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_rest.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-200
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_light_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_list
+  - share
+  fmt: pct
+- id: P5-201
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_light_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-202
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_light_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-203
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_light_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-204
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_light_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-205
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_light_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_light_list
+  - share
+  fmt: pct
+- id: P5-206
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_light_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-207
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_light_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-208
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_light_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-209
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_light_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-210
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_light_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_light_list
+  - share
+  fmt: pct
+- id: P5-211
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_light_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-212
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_light_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-213
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_light_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-214
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_light_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-215
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-216
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-217
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-218
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-219
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-220
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-221
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-222
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-223
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-224
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-225
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_light_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - share
+  fmt: pct
+- id: P5-226
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_light_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-227
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_light_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-228
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_light_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-229
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_light_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_light_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-230
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_list
+  - share
+  fmt: pct
+- id: P5-231
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_skeleton_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-232
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_skeleton_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-233
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_skeleton_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-234
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_skeleton_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-235
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_list
+  - share
+  fmt: pct
+- id: P5-236
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_skeleton_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-237
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_skeleton_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-238
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_skeleton_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-239
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_skeleton_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-240
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_list
+  - share
+  fmt: pct
+- id: P5-241
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_skeleton_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-242
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_skeleton_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-243
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_skeleton_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-244
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_skeleton_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-245
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-246
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-247
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-248
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-249
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-250
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-251
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-252
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-253
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-254
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-255
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_skeleton_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - share
+  fmt: pct
+- id: P5-256
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_skeleton_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-257
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_skeleton_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-258
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_skeleton_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-259
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_skeleton_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_skeleton_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-260
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_strong_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_list
+  - share
+  fmt: pct
+- id: P5-261
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_strong_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-262
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_strong_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-263
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_strong_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-264
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4_strong_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - one_to_one
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-265
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_strong_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_list
+  - share
+  fmt: pct
+- id: P5-266
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_strong_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-267
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_strong_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-268
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_strong_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-269
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4_strong_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - homophonic
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-270
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_strong_list: pooled share'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_strong_list
+  - share
+  fmt: pct
+- id: P5-271
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_strong_list: running lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-272
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_strong_list: running upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-273
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_strong_list: list lower'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-274
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4_strong_list: list upper'
+  file: results/phase5/controls/gate_first.json
+  path:
+  - power
+  - columns
+  - C4_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-275
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-276
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-277
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-278
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-279
+  label: CONTROL
+  statement: 'first-stage power, one_to_one vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - one_to_one
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-280
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-281
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-282
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-283
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-284
+  label: CONTROL
+  statement: 'first-stage power, homophonic vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - homophonic
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-285
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_strong_list: pooled share'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - share
+  fmt: pct
+- id: P5-286
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_strong_list: running lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-287
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_strong_list: running upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-288
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_strong_list: list lower'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-289
+  label: CONTROL
+  statement: 'first-stage power, columns vs C4m_strong_list: list upper'
+  file: results/phase5/controls/gate_lists.json
+  path:
+  - power
+  - columns
+  - C4m_strong_list
+  - by_genre
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-290
+  label: NOTES
+  statement: Corrected level each family must be beaten at
+  file: results/phase5/confirmatory.json
+  path:
+  - level
+  fmt: g3
+- id: P5-291
+  label: CONTROL
+  statement: CPU-hours, all control runs
+  file: results/phase5/describe.json
+  path:
+  - cpu_hours
+  fmt: int
+- id: P5-292
+  label: CONTROL
+  statement: Decoys the final power gate was judged on
+  file: results/phase5/describe.json
+  path:
+  - decoys_judged
+  fmt: int
+- id: P5-293
+  label: CONTROL
+  statement: 'parity: identical'
+  file: results/phase5/parity.json
+  path:
+  - identical
+  fmt: int
+- id: P5-294
+  label: CONTROL
+  statement: 'parity: compared'
+  file: results/phase5/parity.json
+  path:
+  - compared
+  fmt: int
+- id: P5-295
+  label: CONTROL
+  statement: 'parity_lists: identical'
+  file: results/phase5/parity_lists.json
+  path:
+  - identical
+  fmt: int
+- id: P5-296
+  label: CONTROL
+  statement: 'parity_lists: compared'
+  file: results/phase5/parity_lists.json
+  path:
+  - compared
+  fmt: int
+- id: P5-297
+  label: CONTROL
+  statement: 'parity_rest: identical'
+  file: results/phase5/parity_rest.json
+  path:
+  - identical
+  fmt: int
+- id: P5-298
+  label: CONTROL
+  statement: 'parity_rest: compared'
+  file: results/phase5/parity_rest.json
+  path:
+  - compared
+  fmt: int
+- id: P5-299
+  label: NOTES
+  statement: 'homophonic vs C3: p, best reading'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - homophonic
+  - max
+  - p
+  - C3
+  fmt: g3
+- id: P5-300
+  label: NOTES
+  statement: 'columns: lists at or below'
+  file: results/phase5/describe.json
+  path:
+  - kinds
+  - columns
+  - max
+  - answers
+  - list
+  - at_or_below
+  fmt: int

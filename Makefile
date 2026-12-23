@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -66,3 +66,8 @@ phase4:
 	$(PY) experiments/phase4_gate.py --seed 2026122801 --config configs/phase4/solver.yaml
 	$(PY) experiments/phase4_cost.py --seed 0 --config configs/phase5/plan.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase4/report.yaml
+
+# Phase 5: controls come from GitHub Actions and the notes are run once, by hand; this rebuilds the description and report.
+phase5-report:
+	$(PY) experiments/phase5_describe.py --seed 0 --config configs/phase5/describe.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase5/report.yaml
