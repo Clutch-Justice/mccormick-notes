@@ -1,0 +1,156 @@
+experiment: phase7_report
+output: phase7/report_run.json
+template: configs/phase7/templates/phase7_prior_claims.md
+report: reports/phase7_prior_claims.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs:
+- configs/phase0/report.yaml
+- configs/phase1/report.yaml
+- configs/phase2/report.yaml
+- configs/phase3/report.yaml
+- configs/phase4/report.yaml
+- configs/phase5/report.yaml
+- configs/phase6/report.yaml
+- configs/phase7/report.yaml
+claims:
+- id: P7-1
+  label: OBSERVATION
+  statement: entries
+  file: results/phase7/audit.json
+  path:
+  - entries
+  fmt: int
+- id: P7-2
+  label: OBSERVATION
+  statement: classes.INVALID
+  file: results/phase7/audit.json
+  path:
+  - classes
+  - INVALID
+  fmt: int
+- id: P7-3
+  label: OBSERVATION
+  statement: classes.VALID_BUT_NONUNIQUE
+  file: results/phase7/audit.json
+  path:
+  - classes
+  - VALID_BUT_NONUNIQUE
+  fmt: int
+- id: P7-4
+  label: OBSERVATION
+  statement: classes.POTENTIALLY_SUPPORTED
+  file: results/phase7/audit.json
+  path:
+  - classes
+  - POTENTIALLY_SUPPORTED
+  fmt: int
+- id: P7-5
+  label: OBSERVATION
+  statement: classes.NOT_ASSESSED
+  file: results/phase7/audit.json
+  path:
+  - classes
+  - NOT_ASSESSED
+  fmt: int
+- id: P7-6
+  label: OBSERVATION
+  statement: reasons.DISCRETIONARY
+  file: results/phase7/audit.json
+  path:
+  - reasons
+  - DISCRETIONARY
+  fmt: int
+- id: P7-7
+  label: OBSERVATION
+  statement: reasons.NO_METHOD
+  file: results/phase7/audit.json
+  path:
+  - reasons
+  - NO_METHOD
+  fmt: int
+- id: P7-8
+  label: OBSERVATION
+  statement: system_claims
+  file: results/phase7/audit.json
+  path:
+  - system_claims
+  fmt: int
+- id: P7-9
+  label: CONTROL
+  statement: hidden_letters.groups_with_author_alternatives
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - groups_with_author_alternatives
+  fmt: int
+- id: P7-10
+  label: CONTROL
+  statement: hidden_letters.author_alternatives
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - author_alternatives
+  fmt: int
+- id: P7-11
+  label: CONTROL
+  statement: hidden_letters.alternatives_that_fit
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - alternatives_that_fit
+  fmt: int
+- id: P7-12
+  label: CONTROL
+  statement: hidden_letters.words
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - words
+  fmt: int
+- id: P7-13
+  label: CONTROL
+  statement: hidden_letters.share_ambiguous
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - share_ambiguous
+  fmt: pct
+- id: P7-14
+  label: CONTROL
+  statement: hidden_letters.most_words_for_one_form
+  file: results/phase7/audit.json
+  path:
+  - hidden_letters
+  - most_words_for_one_form
+  fmt: int
+- id: P7-15
+  label: OBSERVATION
+  statement: extracts.quoted
+  file: results/phase7/audit.json
+  path:
+  - extracts
+  - quoted
+  fmt: int
+- id: P7-16
+  label: OBSERVATION
+  statement: extracts.found_in_any_reading
+  file: results/phase7/audit.json
+  path:
+  - extracts
+  - found_in_any_reading
+  fmt: int
+- id: P7-17
+  label: OBSERVATION
+  statement: extracts.readings
+  file: results/phase7/audit.json
+  path:
+  - extracts
+  - readings
+  fmt: int
+- id: P7-18
+  label: OBSERVATION
+  statement: links_withheld
+  file: results/phase7/audit.json
+  path:
+  - links_withheld
+  fmt: int

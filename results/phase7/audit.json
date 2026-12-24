@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "experiment": "phase7_audit",
+    "config_file": "configs/phase7/audit.yaml",
+    "config_hash": "5acee68eea581b0baaf649440cce0620abdf25ef1490cd0c507fd654b0711fe8",
+    "seed": 0,
+    "git": {
+      "commit": "46a71868ffcb374f6a655251a75755d0c3013e0a",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T00:52:49+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-24T00:52:51+00:00",
+    "wall_clock_seconds": 1.244,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase7_audit",
+    "output": "phase7/audit.json",
+    "register": "registers/prior_claims.csv",
+    "system_register": "registers/prior_system_claims.csv",
+    "private_inputs": "phase7/check_inputs.json",
+    "min_word_count": 10,
+    "min_word_length": 3
+  },
+  "result": {
+    "entries": 39,
+    "system_claims": 5,
+    "classes": {
+      "INVALID": 33,
+      "VALID_BUT_NONUNIQUE": 1,
+      "POTENTIALLY_SUPPORTED": 0,
+      "NOT_ASSESSED": 5
+    },
+    "reasons": {
+      "DISCRETIONARY": 24,
+      "NO_METHOD": 9,
+      "MANY_READINGS": 1,
+      "SOURCE_UNAVAILABLE": 3,
+      "SOURCE_NOT_VIEWED": 1,
+      "SOURCE_NOT_READ": 1
+    },
+    "links_withheld": 5,
+    "hidden_letters": {
+      "words": 8260,
+      "median_words_per_form": 1.0,
+      "share_ambiguous": 0.35690072639225184,
+      "most_words_for_one_form": 93,
+      "groups_with_author_alternatives": 2,
+      "author_alternatives": 9,
+      "alternatives_that_fit": 9
+    },
+    "extracts": {
+      "quoted": 11,
+      "readings": 104,
+      "found_in_any_reading": 1
+    }
+  }
+}
