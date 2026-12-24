@@ -27,7 +27,7 @@ def test_rerun_outcomes_follow_the_plan():
 def test_rerun_seeds_are_new_and_distinct():
     import phase8_rerun as R
     seeds = list(R.load_config(R.PLAN)["seeds"].values())
-    used = {r["seed"] for r in __import__("csv").DictReader(open(ROOT / "registers/trial_ledger.csv"))}
+    used = {r["seed"] for r in __import__("csv").DictReader(open(ROOT / "registers/trial_ledger.csv")) if r["trial_id"] != "P8-RERUN"}
     assert len(set(seeds)) == len(seeds) and not {str(s) for s in seeds} & used
     assert len(R.originals()["p2"]) + len(R.originals()["p4"]) + len(R.originals()["p5"]) + len(R.originals()["p6"]) == 43
 
