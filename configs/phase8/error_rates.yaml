@@ -1,0 +1,13 @@
+# PHASE 8 ERROR-RATE CHECK, 2026-12-24. Written after reviewer R2's finding and before this run. Made-up ciphers only.
+# Question: how often would a TRUE one-symbol-per-letter cipher score as low as the notes did, if more symbols were
+# misread than the 5% assumed in Phase 5? It uses only the published highest score of the notes. It describes how far
+# the verdict can be relied on; the verdict itself was fixed by the locked rule and is not judged again.
+# Every rate is reported, whatever it shows. The same files, layouts and random order are used at every rate.
+experiment: phase8_error_rates
+output: phase8/error_rates.json
+seed: 2027010101
+workers: 2
+kind: one_to_one
+rates: [0.05, 0.075, 0.10, 0.15]
+units: "every gate file once per genre and rate, 162 files, so each genre and rate has 162 ciphers from different files"
+measure: "share of ciphers whose best score is at or below the notes' highest published score, 95% Clopper-Pearson"
