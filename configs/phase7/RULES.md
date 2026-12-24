@@ -34,3 +34,7 @@ INVALID describes the method as published. It does not mean that the reading is 
 ## Search
 
 At least these: general web searches for claimed readings, the comment threads and blogs of known cipher writers, forums, books or papers, videos, and news reports. The searches are listed in the register's companion file. The list will not be complete, and the report says so.
+
+## Correction, 2026-12-24 (after the Phase 8 review)
+
+The first version of the registers broke rule 1 of the protocol in two entries: they repeated other people's speculation about a personal condition of the writer. That text is removed. Two more entries were reworded as a precaution. Source pointers and exact dates are now withheld for every proposal that reads the notes as names, places, routes or contact details, not only names, addresses and phone numbers as first written above. One entry was also cut back to protect its author's privacy. Its check against the transcriptions is no longer published. No classification changed. The earlier text remains in the public history of this repository unless the principal investigator decides to remove it.

@@ -1,12 +1,10 @@
-"""Phase 7: count the register, and two mechanical checks. No proposed method is run on the notes and no reading is produced.
+"""Phase 7: count the register, and one mechanical check. No proposed method is run on the notes and no reading is produced.
 
-1. Hidden-letter rules (P7-10): how many common English words share each written form. Uses English only, not the notes.
-   Also whether the author's own alternative words for one group all fit the stated rules (quoted input is private).
-2. Quoted extracts (P7-31): whether they occur in the frozen transcriptions. Counts only.
+Hidden-letter rules (P7-10): how many common English words share each written form. Uses English only, not the notes.
+Also whether the author's own alternative words for one group all fit the stated rules (quoted input is private).
 """
 import csv
 import json
-import re
 import statistics as st
 import sys
 from collections import Counter, defaultdict
@@ -56,16 +54,12 @@ def main() -> None:
         corpus = Counter(w for ws in F.brown_words(plan2["corpus"]["file"], plan2["corpus"]["sha256"]).values() for w in ws)
         words = sorted(w for w, k in corpus.items() if k >= cfg["min_word_count"] and len(w) >= cfg["min_word_length"])
         given = [(g, w) for g, ws in quoted["P7-10"].items() for w in ws]
-        reads = [[re.sub(r"\W", "", s) for _, s in lines] for _, lines in P2.readings(plan2)]
-        ext = [re.sub(r"\W", "", x) for x in quoted["P7-31"]]
         run.result.update({
             "entries": len(rows), "system_claims": sum(1 for _ in csv.DictReader(open(ROOT / cfg["system_register"]))),
             "classes": {c.replace(" ", "_"): cl[c] for c in CLASSES}, "reasons": dict(rs),
             "links_withheld": sum("withheld" in r["source_url"] for r in rows),
             "hidden_letters": {**words_per_form(words), "groups_with_author_alternatives": len(quoted["P7-10"]),
-                               "author_alternatives": len(given), "alternatives_that_fit": sum(g in hidden_forms(w) for g, w in given)},
-            "extracts": {"quoted": len(ext), "readings": len(reads),
-                         "found_in_any_reading": sum(any(x in ln for r in reads for ln in r) for x in ext)}})
+                               "author_alternatives": len(given), "alternatives_that_fit": sum(g in hidden_forms(w) for g, w in given)}})
 
 
 if __name__ == "__main__":

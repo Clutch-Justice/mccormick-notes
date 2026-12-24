@@ -33,10 +33,6 @@ One pseudonymous proposal gives real rules: every second letter of a word is lef
 - **Its author offers several words for the same group.** For {P7-9} groups the author lists {P7-10} words between them, and {P7-11} of those fit the rules. The rules cannot choose among them, so the method is nonunique on its author's own showing.
 - **The same happens in ordinary English.** Among {P7-12} common words, {P7-13} share their written form with another word, even when the writer picks the clearer of the two possible forms. The most crowded form fits {P7-14} words. This is a count over a word list, not an estimate from a sample, so it has no interval. It also assumes that the word breaks are known.
 
-## A check on one article
-
-One online article presents an AI-assisted reading and quotes {P7-15} short extracts, which it describes as resembling the notes. Only {P7-16} of them occurs in any of the {P7-17} readings of the frozen transcriptions. The article gives no rule or key. Its author states an age under eighteen, so the name and link are withheld.
-
 ## Why nothing was run on the notes
 
 The protocol asks for each stated method to go through the frozen pipeline. A pipeline needs fixed rules, and only one proposal had them. That one is nonunique without a run. No trial was added to the ledger.
@@ -45,6 +41,6 @@ One proposal is a substitution cipher on a website that now needs a sign-in, so 
 
 ## How it was done
 
-- **Links:** exact links are kept private. In {P7-18} entries even the location is only partly given, because the reading names a person or gives contact details, or the author is under eighteen. A claimant is named only if they published under their own name; commenters are not named.
+- **Links:** exact links are kept private. In {P7-15} entries the source is withheld as well, because the reading gives names, places, routes or contact details, or to protect the author's privacy. A claimant is named only if they published under their own name; commenters are not named.
 - **Searches:** listed in `configs/phase7/SEARCHES.md`, including what was not reached: most of the longest forum thread, Reddit, the first comment pages of the year the notes were released, videos, full books, and the tips sent to the FBI.
 - **Judgment:** an AI model wrote the rules, searched, and classified the entries. Nobody else has checked the classifications. They are open to correction.

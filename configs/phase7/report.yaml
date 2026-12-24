@@ -125,30 +125,6 @@ claims:
   fmt: int
 - id: P7-15
   label: OBSERVATION
-  statement: extracts.quoted
-  file: results/phase7/audit.json
-  path:
-  - extracts
-  - quoted
-  fmt: int
-- id: P7-16
-  label: OBSERVATION
-  statement: extracts.found_in_any_reading
-  file: results/phase7/audit.json
-  path:
-  - extracts
-  - found_in_any_reading
-  fmt: int
-- id: P7-17
-  label: OBSERVATION
-  statement: extracts.readings
-  file: results/phase7/audit.json
-  path:
-  - extracts
-  - readings
-  fmt: int
-- id: P7-18
-  label: OBSERVATION
   statement: links_withheld
   file: results/phase7/audit.json
   path:
