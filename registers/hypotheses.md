@@ -21,3 +21,5 @@ Phase 4 (2026-12-22) tested no hypothesis. By the principal investigator's decis
 Phase 5 (2026-12-23) tested simple letter ciphers of ordinary English (part of H1). One symbol per letter: NOT_SUPPORTED. Several symbols per letter, and one symbol per letter with reordered columns: INCONCLUSIVE. H1 as a whole is not eliminated, because codebooks and other designs remain untested, and H2 to H5 were not tested. All five families remain open. Source: `reports/phase5_confirmatory.md`.
 
 Phase 6 (2026-12-23), EXPLORATORY: abbreviated English under three fixed rules (part of H2) was NOT_DETECTED in any reading. This does not eliminate H2, because personal forms, unusual spelling and other rules would be missed, and H3 to H5 were not tested. All five families remain open. Source: `reports/phase6_exploratory.md`.
+
+Phase 7 (2026-12-23) audited published proposed readings and tested no hypothesis. No proposal found has a method that leads to one reading. All five families remain open. Source: `reports/phase7_prior_claims.md`.

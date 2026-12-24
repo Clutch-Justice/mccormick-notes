@@ -719,3 +719,21 @@ P6-120,CONTROL,strengths.strong.near.list.ci95.0,1.01%,results/phase6/controls/g
 P6-121,CONTROL,strengths.strong.near.list.ci95.1,7.06%,results/phase6/controls/gate.json,"[""strengths"", ""strong"", ""near"", ""list"", ""ci95"", 1]",,phase6_gate,configs/phase6/plan.yaml,6aec0a99d920,reports/phase6_exploratory.md
 P6-122,CONTROL,identical,42,results/phase6/parity.json,"[""identical""]",,phase6_parity,configs/phase6/parity.yaml,6aec0a99d920,reports/phase6_exploratory.md
 P6-123,CONTROL,compared,42,results/phase6/parity.json,"[""compared""]",,phase6_parity,configs/phase6/parity.yaml,6aec0a99d920,reports/phase6_exploratory.md
+P7-1,OBSERVATION,entries,39,results/phase7/audit.json,"[""entries""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-2,OBSERVATION,classes.INVALID,33,results/phase7/audit.json,"[""classes"", ""INVALID""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-3,OBSERVATION,classes.VALID_BUT_NONUNIQUE,1,results/phase7/audit.json,"[""classes"", ""VALID_BUT_NONUNIQUE""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-4,OBSERVATION,classes.POTENTIALLY_SUPPORTED,0,results/phase7/audit.json,"[""classes"", ""POTENTIALLY_SUPPORTED""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-5,OBSERVATION,classes.NOT_ASSESSED,5,results/phase7/audit.json,"[""classes"", ""NOT_ASSESSED""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-6,OBSERVATION,reasons.DISCRETIONARY,24,results/phase7/audit.json,"[""reasons"", ""DISCRETIONARY""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-7,OBSERVATION,reasons.NO_METHOD,9,results/phase7/audit.json,"[""reasons"", ""NO_METHOD""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-8,OBSERVATION,system_claims,5,results/phase7/audit.json,"[""system_claims""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-9,CONTROL,hidden_letters.groups_with_author_alternatives,2,results/phase7/audit.json,"[""hidden_letters"", ""groups_with_author_alternatives""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-10,CONTROL,hidden_letters.author_alternatives,9,results/phase7/audit.json,"[""hidden_letters"", ""author_alternatives""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-11,CONTROL,hidden_letters.alternatives_that_fit,9,results/phase7/audit.json,"[""hidden_letters"", ""alternatives_that_fit""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-12,CONTROL,hidden_letters.words,8260,results/phase7/audit.json,"[""hidden_letters"", ""words""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-13,CONTROL,hidden_letters.share_ambiguous,35.7%,results/phase7/audit.json,"[""hidden_letters"", ""share_ambiguous""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-14,CONTROL,hidden_letters.most_words_for_one_form,93,results/phase7/audit.json,"[""hidden_letters"", ""most_words_for_one_form""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-15,OBSERVATION,extracts.quoted,11,results/phase7/audit.json,"[""extracts"", ""quoted""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-16,OBSERVATION,extracts.found_in_any_reading,1,results/phase7/audit.json,"[""extracts"", ""found_in_any_reading""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-17,OBSERVATION,extracts.readings,104,results/phase7/audit.json,"[""extracts"", ""readings""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
+P7-18,OBSERVATION,links_withheld,5,results/phase7/audit.json,"[""links_withheld""]",,phase7_audit,configs/phase7/audit.yaml,4be1a1fb3bfa,reports/phase7_prior_claims.md
