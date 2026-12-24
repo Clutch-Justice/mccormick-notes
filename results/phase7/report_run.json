@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase7_report",
     "config_file": "configs/phase7/report.yaml",
-    "config_hash": "81fdb9060754c70532e21b0ff5d747ecdd4a83da72a8cfb00d0ec1972b4872b7",
+    "config_hash": "940d7797bf0f52058f66fc5190dddad84b0a40334a495d07e684bcba15fe4218",
     "seed": 0,
     "git": {
-      "commit": "0addea20a73b18d129b332234a70c8411d926eb8",
+      "commit": "103a568711dbf4e9ba4b269ab075e3d43333f0e8",
       "dirty": false
     },
-    "start_utc": "2026-12-24T00:54:39+00:00",
+    "start_utc": "2026-12-24T15:08:31+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-24T00:54:41+00:00",
-    "wall_clock_seconds": 1.709,
+    "end_utc": "2026-12-24T15:08:32+00:00",
+    "wall_clock_seconds": 1.57,
     "status": "complete"
   },
   "config": {
@@ -186,39 +186,6 @@
       {
         "id": "P7-15",
         "label": "OBSERVATION",
-        "statement": "extracts.quoted",
-        "file": "results/phase7/audit.json",
-        "path": [
-          "extracts",
-          "quoted"
-        ],
-        "fmt": "int"
-      },
-      {
-        "id": "P7-16",
-        "label": "OBSERVATION",
-        "statement": "extracts.found_in_any_reading",
-        "file": "results/phase7/audit.json",
-        "path": [
-          "extracts",
-          "found_in_any_reading"
-        ],
-        "fmt": "int"
-      },
-      {
-        "id": "P7-17",
-        "label": "OBSERVATION",
-        "statement": "extracts.readings",
-        "file": "results/phase7/audit.json",
-        "path": [
-          "extracts",
-          "readings"
-        ],
-        "fmt": "int"
-      },
-      {
-        "id": "P7-18",
-        "label": "OBSERVATION",
         "statement": "links_withheld",
         "file": "results/phase7/audit.json",
         "path": [
@@ -229,7 +196,7 @@
     ]
   },
   "result": {
-    "claims": 18,
+    "claims": 15,
     "unused": []
   }
 }

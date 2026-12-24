@@ -5,13 +5,13 @@
     "config_hash": "5acee68eea581b0baaf649440cce0620abdf25ef1490cd0c507fd654b0711fe8",
     "seed": 0,
     "git": {
-      "commit": "0addea20a73b18d129b332234a70c8411d926eb8",
+      "commit": "103a568711dbf4e9ba4b269ab075e3d43333f0e8",
       "dirty": false
     },
-    "start_utc": "2026-12-24T00:54:37+00:00",
+    "start_utc": "2026-12-24T15:08:28+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-24T00:54:39+00:00",
-    "wall_clock_seconds": 1.696,
+    "end_utc": "2026-12-24T15:08:31+00:00",
+    "wall_clock_seconds": 3.25,
     "status": "complete"
   },
   "config": {
@@ -40,7 +40,7 @@
       "SOURCE_NOT_VIEWED": 1,
       "SOURCE_NOT_READ": 1
     },
-    "links_withheld": 5,
+    "links_withheld": 14,
     "hidden_letters": {
       "words": 8260,
       "median_words_per_form": 1.0,
@@ -49,11 +49,6 @@
       "groups_with_author_alternatives": 2,
       "author_alternatives": 9,
       "alternatives_that_fit": 9
-    },
-    "extracts": {
-      "quoted": 11,
-      "readings": 104,
-      "found_in_any_reading": 1
     }
   }
 }

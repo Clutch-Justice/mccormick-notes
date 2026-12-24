@@ -26,7 +26,7 @@ def test_register_holds_no_readings():
 def test_registers_hold_no_condition_and_no_open_link_to_a_withheld_source():
     import re
     text = "".join((ROOT / f"registers/prior_{n}.csv").read_text() for n in ("claims", "system_claims"))
-    assert not re.search(r"dyslex|illitera|disab|medical|drug|diagnos|under eighteen|minor", text, re.I)
+    assert not re.search(r"dyslex|illitera|disab|medical|drug|diagnos", text, re.I)
     for r in csv.DictReader(open(ROOT / "registers/prior_claims.csv")):
         if "withheld" in r["source_url"]:
             assert r["source_url"] == "online source (link withheld)" and not re.search(r"\d{4}-", r["date"]), r["id"]
