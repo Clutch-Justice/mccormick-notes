@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 8 finished. Review done (four AI reviewers); re-run of the controls with new seeds done, with three of 43 control decisions not reproduced; the two tests on the notes repeated with new seeds, all six outcomes the same. Waiting for the principal investigator before Phase 9.
+**Current phase:** Phase 9 finished. All phases are done. Classification: SYSTEM NOT RECOVERABLE FROM AVAILABLE TEXT (the label that claims least; it does not say a consistent system exists).
 **Last updated:** 2026-12-24
 
 ## Done
@@ -22,6 +22,7 @@
 - Phase 6 EXPLORATORY test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. NOT_DETECTED at all three strengths. For light abbreviation the control added by Amendment 2 may have decided this, which the report discloses. Three counted trials added. No words were worked out. The outcome is final and may not be re-judged. Report: `reports/phase6_exploratory.md`.
 - Phase 7 (Dec 23): register of published proposals (`registers/prior_claims.csv`, `registers/prior_system_claims.csv`), rules committed before the search. None POTENTIALLY SUPPORTED; one VALID BUT NONUNIQUE; the rest INVALID as methods or NOT ASSESSED. Nothing was run on the notes and no trial was added. Fetched pages, which contain proposed readings, are in `private/phase7/`. The search is incomplete (`configs/phase7/SEARCHES.md`). Report: `reports/phase7_prior_claims.md`.
 - Phase 8 (Dec 24): three AI agents with no shared context reviewed the work; a fourth, on a newer AI model, reviewed it again later the same day (findings F37 to F53). No verdict changed; several explanations, one false sentence and two privacy lapses were corrected. Findings and responses: `registers/review_findings.csv`. An error-rate check on made-up ciphers (`P8-ERROR-RATES`, not a counted trial) shows that the Phase 5 result for one symbol per letter depends on transcription accuracy: the plan's criterion is met at 5% misread, the locked rule would say inconclusive at 7.5%, and the result fails somewhere between 10% and 15% (not measured where). Report: `reports/phase8_review.md`.
+- Phase 9 (Dec 24): classification chosen by the fixed steps in `configs/phase9/RULES.md` (written after all results were known, so not blind) and computed by `experiments/phase9_assess.py`: SYSTEM NOT RECOVERABLE FROM AVAILABLE TEXT. Reports generated from result files: `reports/technical_report.md`, `reports/public_summary.md` (under the word limit), `reports/claims_ledger.csv`. No sensitive finding arose, so `private/fbi_referral.md` was not written. Nothing was run on the notes. All five hypothesis families remain open.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -45,8 +46,7 @@
 
 - Phase 8 repeat on the notes (Dec 24, rows ending `-R8`, not counted trials): at the principal investigator's word, both finished tests were run once more on her Mac with new seeds, under a rule committed first (`configs/phase8/repeat.yaml`). All six outcomes were the same word as the first time (`results/phase8/repeat.json`); nothing was held back and no word was worked out. Only the random numbers used on the notes were new; the control scores were the first run's. The rule's commit had not been pushed when the run started.
 ## Next (only on the principal investigator's word)
-1. Phase 8 is finished; nothing more is to be run for it.
-2. Decide the open review findings (F27, F34, F36, F53) and whether to remove old text from the public history (F03).
-3. Phase 9: final assessment.
-4. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.
-5. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
+1. No phase remains. The four open review findings (F27, F34, F36, F53) and the old text in the public history (F03) are still the principal investigator's to decide.
+2. A qualified human review, and a transcription made by a person from the images alone, would add most.
+3. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.
+4. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.

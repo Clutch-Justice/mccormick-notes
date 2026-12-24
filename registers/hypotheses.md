@@ -29,3 +29,5 @@ Phase 8 (2026-12-24) reviewed the work and tested no hypothesis. The Phase 5 res
 Phase 8 re-run (2026-12-24) repeated the control experiments with new seeds and tested no hypothesis. Three of 43 control decisions were not reproduced: two Phase 2 power gates and the solver gate for reordered columns. Which decoy types Phase 2 could compare with the notes was therefore partly chance, and the reordered-columns search sits at the edge of its gate. The Phase 5 result against one-symbol-per-letter ciphers held. All five families remain open. Source: `reports/phase8_review.md`.
 
 **Phase 8 repeat on the notes (Dec 24).** Both finished tests were run once more with new seeds. All six outcomes were the same as the first time, so no status above changes. All five families remain open.
+
+Phase 9 (2026-12-24) tested no hypothesis. Final classification: SYSTEM NOT RECOVERABLE FROM AVAILABLE TEXT. All five families remain open; none was eliminated by a logged result. Source: `reports/technical_report.md`.

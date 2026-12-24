@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "experiment": "phase9_assess",
+    "config_file": "configs/phase9/assess.yaml",
+    "config_hash": "cebd7ba233218be73fa9159222e793b360389446c03042fb3f6d312307d6699c",
+    "seed": 0,
+    "git": {
+      "commit": "48d5aa5f537eb4bdd943b944ec242891d3224e75",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T22:45:41+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-24T22:45:41+00:00",
+    "wall_clock_seconds": 0.046,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase9_assess",
+    "output": "phase9/assessment.json",
+    "structureless": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "summary_word_limit": 1200
+  },
+  "result": {
+    "classification": "SYSTEM NOT RECOVERABLE FROM AVAILABLE TEXT",
+    "steps": {
+      "confirmed_by_the_fbi": false,
+      "reading_supported": false,
+      "system_partly_identified": false,
+      "indistinguishable_from_structureless_strings": false
+    },
+    "sensitive_finding": false,
+    "structureless_readings_different": {
+      "C1": 104,
+      "C2": 104,
+      "C3": 104
+    },
+    "counted_trials": 12,
+    "ledger_rows": 30,
+    "runs_on_the_notes": 18,
+    "open_findings": 4,
+    "summary_words": 929,
+    "summary_word_limit": 1200,
+    "summary_within_limit": true
+  }
+}

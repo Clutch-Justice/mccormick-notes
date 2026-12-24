@@ -1,0 +1,626 @@
+{
+  "meta": {
+    "experiment": "phase9_report",
+    "config_file": "configs/phase9/report.yaml",
+    "config_hash": "f8cdd5bcd84030e549134dc5a5d1a78303a56a7f082640bc846a9921e0ed9d85",
+    "seed": 0,
+    "git": {
+      "commit": "48d5aa5f537eb4bdd943b944ec242891d3224e75",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T22:45:42+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-24T22:45:42+00:00",
+    "wall_clock_seconds": 0.521,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase9_report",
+    "output": "phase9/phase9_report_run.json",
+    "template": "configs/phase9/templates/technical_report.md",
+    "report": "reports/technical_report.md",
+    "claims_ledger": "reports/claims_ledger.csv",
+    "ledger_configs": [
+      "configs/phase0/report.yaml",
+      "configs/phase1/report.yaml",
+      "configs/phase2/report.yaml",
+      "configs/phase3/report.yaml",
+      "configs/phase4/report.yaml",
+      "configs/phase5/report.yaml",
+      "configs/phase6/report.yaml",
+      "configs/phase7/report.yaml",
+      "configs/phase8/report.yaml",
+      "configs/phase9/report.yaml",
+      "configs/phase9/summary_report.yaml"
+    ],
+    "claims": [
+      {
+        "id": "T9-1",
+        "label": "OBSERVATION",
+        "statement": "final assessment: classification",
+        "file": "results/phase9/assessment.json",
+        "path": [
+          "classification"
+        ],
+        "fmt": "raw"
+      },
+      {
+        "id": "T9-2",
+        "label": "OBSERVATION",
+        "statement": "Readings tested against C1 (as P2-5)",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C1",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-3",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C1 (as P2-4)",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C1",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-4",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C2 (as P2-9)",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C2",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-5",
+        "label": "OBSERVATION",
+        "statement": "Readings in which the notes differ from C3 (as P2-14)",
+        "file": "results/phase2/comparison.json",
+        "path": [
+          "families",
+          "C3",
+          "readings_below_alpha"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-6",
+        "label": "OBSERVATION",
+        "statement": "entries (as P7-1)",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "entries"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-7",
+        "label": "OBSERVATION",
+        "statement": "classes.INVALID (as P7-2)",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "classes",
+          "INVALID"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-8",
+        "label": "OBSERVATION",
+        "statement": "classes.VALID_BUT_NONUNIQUE (as P7-3)",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "classes",
+          "VALID_BUT_NONUNIQUE"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-9",
+        "label": "OBSERVATION",
+        "statement": "classes.NOT_ASSESSED (as P7-5)",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "classes",
+          "NOT_ASSESSED"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-10",
+        "label": "OBSERVATION",
+        "statement": "classes.POTENTIALLY_SUPPORTED (as P7-4)",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "classes",
+          "POTENTIALLY_SUPPORTED"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-11",
+        "label": "TARGET",
+        "statement": "repeat on the notes: decisions (as P8-44)",
+        "file": "results/phase8/repeat.json",
+        "path": [
+          "comparison",
+          "decisions"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-12",
+        "label": "OBSERVATION",
+        "statement": "Characters transcribed, both pages (as P1-1)",
+        "file": "results/phase1/transcriptions.json",
+        "path": [
+          "cells"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-13",
+        "label": "OBSERVATION",
+        "statement": "Share of characters with more than one defensible reading (as P1-5)",
+        "file": "results/phase1/transcriptions.json",
+        "path": [
+          "disputed_share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-14",
+        "label": "NOTES",
+        "statement": "Readings tested (as P5-1)",
+        "file": "results/phase5/confirmatory.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "readings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-15",
+        "label": "OBSERVATION",
+        "statement": "Phase 2: decoy kinds",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "families"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-16",
+        "label": "OBSERVATION",
+        "statement": "Phase 2: decoy kinds that failed the power gate",
+        "file": "results/phase2/summary.json",
+        "path": [
+          "verdicts",
+          "untestable_at_this_length"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-17",
+        "label": "ESTIMATE",
+        "statement": "one_to_one: letters needed, worst case (as P3-4)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "one_to_one",
+          "worst_needed"
+        ],
+        "fmt": "ceil"
+      },
+      {
+        "id": "T9-18",
+        "label": "ESTIMATE",
+        "statement": "homophonic: letters needed, worst case (as P3-6)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "letter_ciphers",
+          "ciphers",
+          "homophonic",
+          "worst_needed"
+        ],
+        "fmt": "ceil"
+      },
+      {
+        "id": "T9-19",
+        "label": "ESTIMATE",
+        "statement": "Usable letters, smallest over the frozen readings (as P3-1)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "notes",
+          "usable_letters"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-20",
+        "label": "ESTIMATE",
+        "statement": "Codebook, 1000 words, running text: groups needed (as P3-11)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "codebook",
+          "running_1000",
+          "needed_groups"
+        ],
+        "fmt": "ceil"
+      },
+      {
+        "id": "T9-21",
+        "label": "ESTIMATE",
+        "statement": "Groups in the notes, fewest over the frozen readings (as P3-2)",
+        "file": "results/phase3/limits.json",
+        "path": [
+          "notes",
+          "fewest_groups"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-22",
+        "label": "NOTES",
+        "statement": "Corrected level each family must be beaten at (as P5-290)",
+        "file": "results/phase5/confirmatory.json",
+        "path": [
+          "level"
+        ],
+        "fmt": "g3"
+      },
+      {
+        "id": "T9-23",
+        "label": "NOTES",
+        "statement": "one_to_one: readings beating all decoys (as P5-3)",
+        "file": "results/phase5/confirmatory.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "readings_beating_all_decoys"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-24",
+        "label": "NOTES",
+        "statement": "homophonic: readings beating all decoys (as P5-13)",
+        "file": "results/phase5/confirmatory.json",
+        "path": [
+          "kinds",
+          "homophonic",
+          "readings_beating_all_decoys"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-25",
+        "label": "NOTES",
+        "statement": "columns: readings beating all decoys (as P5-23)",
+        "file": "results/phase5/confirmatory.json",
+        "path": [
+          "kinds",
+          "columns",
+          "readings_beating_all_decoys"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-26",
+        "label": "CONTROL",
+        "statement": "CPU-hours, all control runs (as P5-291)",
+        "file": "results/phase5/describe.json",
+        "path": [
+          "cpu_hours"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-27",
+        "label": "CONTROL",
+        "statement": "strengths.light.power.by_file.successes (as P6-44)",
+        "file": "results/phase6/controls/gate.json",
+        "path": [
+          "strengths",
+          "light",
+          "power",
+          "by_file",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-28",
+        "label": "CONTROL",
+        "statement": "strengths.light.power.by_file.n (as P6-45)",
+        "file": "results/phase6/controls/gate.json",
+        "path": [
+          "strengths",
+          "light",
+          "power",
+          "by_file",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-29",
+        "label": "CONTROL",
+        "statement": "strengths.light.power.by_file.ci95.0 (as P6-46)",
+        "file": "results/phase6/controls/gate.json",
+        "path": [
+          "strengths",
+          "light",
+          "power",
+          "by_file",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-30",
+        "label": "CONTROL",
+        "statement": "strengths.light.power.by_file.ci95.1 (as P6-47)",
+        "file": "results/phase6/controls/gate.json",
+        "path": [
+          "strengths",
+          "light",
+          "power",
+          "by_file",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-31",
+        "label": "NOTES",
+        "statement": "EXPLORATORY kinds.light.readings_passing (as P6-2)",
+        "file": "results/phase6/exploratory.json",
+        "path": [
+          "kinds",
+          "light",
+          "readings_passing"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-32",
+        "label": "NOTES",
+        "statement": "EXPLORATORY kinds.skeleton.readings_passing (as P6-7)",
+        "file": "results/phase6/exploratory.json",
+        "path": [
+          "kinds",
+          "skeleton",
+          "readings_passing"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-33",
+        "label": "NOTES",
+        "statement": "EXPLORATORY kinds.strong.readings_passing (as P6-12)",
+        "file": "results/phase6/exploratory.json",
+        "path": [
+          "kinds",
+          "strong",
+          "readings_passing"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-34",
+        "label": "OBSERVATION",
+        "statement": "findings (as P8-1)",
+        "file": "results/phase8/summary.json",
+        "path": [
+          "findings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-35",
+        "label": "OBSERVATION",
+        "statement": "response.ACCEPTED_FIXED (as P8-6)",
+        "file": "results/phase8/summary.json",
+        "path": [
+          "response",
+          "ACCEPTED_FIXED"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-36",
+        "label": "OBSERVATION",
+        "statement": "response.ACCEPTED_DISCLOSED (as P8-7)",
+        "file": "results/phase8/summary.json",
+        "path": [
+          "response",
+          "ACCEPTED_DISCLOSED"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-37",
+        "label": "OBSERVATION",
+        "statement": "final assessment: open_findings",
+        "file": "results/phase9/assessment.json",
+        "path": [
+          "open_findings"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-38",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.same (as P8-18)",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "same"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-39",
+        "label": "CONTROL",
+        "statement": "re-run: decisions (as P8-16)",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "decisions"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-40",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.close_call (as P8-17)",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "close_call"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-41",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.not_reproduced (as P8-15)",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "not_reproduced"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-42",
+        "label": "CONTROL",
+        "statement": "rates.r100.running.share (as P8-12)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r100",
+          "running",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-43",
+        "label": "CONTROL",
+        "statement": "rates.r100.running.ci95.0 (as P8-13)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r100",
+          "running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-44",
+        "label": "CONTROL",
+        "statement": "rates.r100.running.ci95.1 (as P8-14)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r100",
+          "running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-45",
+        "label": "CONTROL",
+        "statement": "rates.r150.running.share (as P8-9)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r150",
+          "running",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-46",
+        "label": "CONTROL",
+        "statement": "rates.r150.running.ci95.0 (as P8-10)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r150",
+          "running",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-47",
+        "label": "CONTROL",
+        "statement": "rates.r150.running.ci95.1 (as P8-11)",
+        "file": "results/phase8/error_rates.json",
+        "path": [
+          "rates",
+          "r150",
+          "running",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "T9-48",
+        "label": "OBSERVATION",
+        "statement": "final assessment: ledger_rows",
+        "file": "results/phase9/assessment.json",
+        "path": [
+          "ledger_rows"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-49",
+        "label": "OBSERVATION",
+        "statement": "final assessment: runs_on_the_notes",
+        "file": "results/phase9/assessment.json",
+        "path": [
+          "runs_on_the_notes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "T9-50",
+        "label": "OBSERVATION",
+        "statement": "final assessment: counted_trials",
+        "file": "results/phase9/assessment.json",
+        "path": [
+          "counted_trials"
+        ],
+        "fmt": "int"
+      }
+    ]
+  },
+  "result": {
+    "claims": 50,
+    "unused": []
+  }
+}

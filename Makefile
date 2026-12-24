@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report phase7 phase8
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report phase7 phase8 phase9
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -84,3 +84,9 @@ phase8:
 	$(PY) experiments/phase8_checks.py --seed 0 --config configs/phase8/checks.yaml
 	$(PY) experiments/phase8_summary.py --seed 0 --config configs/phase8/summary.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase8/report.yaml
+
+# Phase 9: the classification and the two final reports. The summary is built first so that its length can be checked.
+phase9:
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase9/summary_report.yaml
+	$(PY) experiments/phase9_assess.py --seed 0 --config configs/phase9/assess.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase9/report.yaml

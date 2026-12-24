@@ -24,7 +24,7 @@ In March 2011 the FBI's Cryptanalysis and Racketeering Records Unit asked the pu
 
 ## Status
 
-See [STATE.md](STATE.md). Classification: not yet assessed.
+All nine phases are finished. Classification: **SYSTEM NOT RECOVERABLE FROM AVAILABLE TEXT**. This label does not claim that a consistent system exists; see the [public summary](reports/public_summary.md) and the [technical report](reports/technical_report.md). Details are in [STATE.md](STATE.md).
 
 ## How the work runs
 
@@ -32,7 +32,7 @@ The protocol is in [CLAUDE.md](CLAUDE.md). Work runs in gated phases, scoring ru
 
 ## Use of AI
 
-An AI model (Claude) wrote the plans, code, transcription judgments and reports, under the direction of the principal investigator, who made the decisions at each gate. The Phase 8 review was done by three AI agents, not by people. No qualified human expert has reviewed this work yet. If you are one, please do.
+An AI model (Claude) wrote the plans, code, transcription judgments and reports, under the direction of the principal investigator, who made the decisions at each gate. The Phase 8 review was done by four AI agents, not by people. No qualified human expert has reviewed this work yet. If you are one, please do.
 
 ## Get involved
 
