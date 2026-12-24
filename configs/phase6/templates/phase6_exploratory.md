@@ -29,7 +29,7 @@ A reading had to be below {P6-16} against all three controls. In the gate, every
 
 **Added after the Phase 8 review:** in development, the false-alarm rate for light abbreviation with the first two controls alone was close to the limit the amendment then set, not far above it. The case for adding the third control was therefore weakest for the strength where it mattered most. With shuffles that keep neighboring pairs, the strictest of the first two, text that was not English fired in {P6-124} ({P6-125} to {P6-126}) and {P6-127} ({P6-128} to {P6-129}) of cases, for the two ways of exchanging letters. The added control could only make a detection harder.
 
-The original plan named two controls: shuffles that keep the letters, and shuffles that also keep neighboring pairs. The amendment added a third, stricter one, in which groups that repeat in the notes still repeat in the shuffles. It was added before the notes were run, because the first two gave too many false alarms on repetitive text that was not English.
+The original plan named two controls: shuffles that keep the letters, and shuffles that also keep neighboring pairs. The amendment added a third, stricter one, in which groups that repeat in the notes still repeat in the shuffles. It was added before this test was run on the notes, but after the Phase 5 results on the notes were public. The change can only make passing harder. It was added because the first two gave too many false alarms on repetitive text that was not English.
 
 | Strength | Letters kept | Pairs kept too | Repeats kept too (added) |
 |---|---|---|---|

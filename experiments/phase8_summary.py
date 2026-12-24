@@ -18,7 +18,7 @@ def main():
         key = lambda s: s.replace(", ", "_").replace(" ", "_")      # noqa: E731
         run.result.update({"findings": len(rows), "severity": dict(Counter(r["severity"] for r in rows)),
                            "response": {"REJECTED": 0, **Counter(key(r["response"]) for r in rows)},
-                           "by_several_reviewers": sum("," in r["reviewers"] for r in rows), "reviewers": 3})
+                           "by_several_reviewers": sum("," in r["reviewers"] for r in rows), "reviewers": len({x for r in rows for x in r["reviewers"].split(",")})})
     if not any(r["trial_id"] == "P8-ERROR-RATES" for r in ledger.read_rows()):
         e = json.loads((ROOT / "results/phase8/error_rates.json").read_text())
         ledger.append([{"trial_id": "P8-ERROR-RATES", "timestamp": now_iso(), "phase": "8", "cipher": "control:phase8",

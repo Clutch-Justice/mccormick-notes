@@ -32,7 +32,7 @@ A further {P7-11} entries, in `registers/prior_system_claims.csv`, say what kind
 
 One pseudonymous proposal gives real rules: every second letter of a word is left out, and an ending marks where the word stops. It was assessed without running it on the notes.
 
-- **Its author offers several words for the same group.** For {P7-12} groups the author lists {P7-13} words between them, and {P7-14} of those fit the rules. The rules cannot choose among them, so the method is nonunique on its author's own showing.
+- **Its author offers several words for the same group.** For {P7-12} groups the author lists {P7-13} words between them, and {P7-14} of those fit the rules. The rules cannot choose among them, so the method is nonunique on its author's own showing. The words themselves are kept in a private file, so this count cannot be repeated from the public repository.
 - **The same happens in ordinary English.** Among {P7-15} common words, {P7-16} share their written form with another word, even when the writer picks the clearer of the two possible forms. The most crowded form fits {P7-17} words. This is a count over a word list, not an estimate from a sample, so it has no interval. It also assumes that the word breaks are known.
 
 **This label was a judgment.** The committed rules overlap here. They call a method invalid if the reader must pick which word a group stands for, and nonunique if its rules are fixed but other readings fit as well. This proposal does both: its writing rules are fixed, and the picking comes afterwards. It was labeled by its fixed rules. Under the other reading of the rules it would be INVALID. Either way it does not lead to one reading.
