@@ -1,0 +1,1415 @@
+{
+  "meta": {
+    "experiment": "phase8_rerun_merge",
+    "config_file": "configs/phase8/rerun.yaml",
+    "config_hash": "01d34b4cd3fe7ccaaa28a88c36a2a26d47b01e6c38c0dd4f0e620510805fd3ca",
+    "seed": 2027010201,
+    "git": {
+      "commit": "0e7e12fcb7c06b937ae2fb7e2f0e435858e28734",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T18:50:00+00:00",
+    "budget_seconds": 10800.0,
+    "end_utc": "2026-12-24T18:50:05+00:00",
+    "wall_clock_seconds": 4.06,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase8_rerun",
+    "budget_seconds": 10800,
+    "seeds": {
+      "p2": 2027010201,
+      "p2_power": 2027010202,
+      "p2_shuffles": 2027010203,
+      "p4": 2027010204,
+      "p5": 2027010205,
+      "p6": 2027010206
+    },
+    "parts_of_the_rerun": {
+      "p2": "Phase 2 decoys and power gate, full size",
+      "p4": "solver gate, full size",
+      "p5": "Phase 5 decoys at first-stage size, 2000 per cipher kind and decoy type (the 8 final types), and the true ciphers with reading errors. The full 13000 are not repeated, to save about 300 CPU-hours.",
+      "p6": "Phase 6 gate, full size"
+    },
+    "decoys_p5": 2000,
+    "compare": {
+      "with": "the original result at the same size: Phase 2 gate, solver gate, Phase 5 first stage with the amended lists, Phase 6 gate",
+      "decision": "each pass or fail, 43 in all: 13 + 3 + 24 + 3",
+      "same": "the decision is the same both times",
+      "close_call": "the decision differs, and the share it rests on is within `near` of its threshold in both runs",
+      "not_reproduced": "the decision differs otherwise",
+      "near": {
+        "p2": 0.1,
+        "p4": 0.03,
+        "p5": 0.1,
+        "p6": 0.03
+      },
+      "conclusion": "the controls are called stable only if nothing is not_reproduced. Every changed decision is named in the report.",
+      "rejection": "for each cipher kind, whether the published highest score of the notes is still below every new true cipher in both genres. Descriptive."
+    },
+    "limits": "The same source files are used, with new passages, keys, layouts and errors. This tests chance variation, not the choice of texts.",
+    "mac_sample": 3,
+    "run": {
+      "matrix": {
+        "workers": 4,
+        "max_job_hours": 0.75,
+        "safety": 1.25
+      },
+      "max_cpu_hours": 130
+    }
+  },
+  "result": {
+    "decisions": 43,
+    "outcomes": {
+      "same": 39,
+      "close_call": 1,
+      "not_reproduced": 3
+    },
+    "stable": false,
+    "comparison": {
+      "p2": {
+        "C1": {
+          "first": {
+            "passes": true,
+            "share": 0.9975369458128078
+          },
+          "again": {
+            "share": 1.0,
+            "ci95": [
+              0.9819922919751134,
+              1.0
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "C2": {
+          "first": {
+            "passes": true,
+            "share": 0.9950738916256158
+          },
+          "again": {
+            "share": 0.9827586206896551,
+            "ci95": [
+              0.9503199213410216,
+              0.9969419232995207
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "C3": {
+          "first": {
+            "passes": true,
+            "share": 0.8916256157635468
+          },
+          "again": {
+            "share": 0.916256157635468,
+            "ci95": [
+              0.8693035453214262,
+              0.9504591154539301
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "C4_light_running": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C4_light_list": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C4_skeleton_running": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C4_skeleton_list": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.2,
+            "ci95": [
+              0.09052240939997691,
+              0.35647801867923445
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C4_strong_running": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.08809730287880235
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C4_strong_list": {
+          "first": {
+            "passes": true,
+            "share": 0.6
+          },
+          "again": {
+            "share": 0.2,
+            "ci95": [
+              0.09052240939997691,
+              0.35647801867923445
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "not_reproduced"
+        },
+        "C5_mono_running": {
+          "first": {
+            "passes": false,
+            "share": 0.125
+          },
+          "again": {
+            "share": 0.025,
+            "ci95": [
+              0.0006327449320494181,
+              0.13158585848276527
+            ],
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "C5_mono_list": {
+          "first": {
+            "passes": false,
+            "share": 0.0
+          },
+          "again": {
+            "share": 0.85,
+            "ci95": [
+              0.7016473331604014,
+              0.9428977418454738
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "not_reproduced"
+        },
+        "C5_homophonic_running": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "C5_homophonic_list": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "ci95": [
+              0.9119026971211812,
+              1.0
+            ],
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        }
+      },
+      "p4": {
+        "one_to_one": {
+          "first": {
+            "passes": true,
+            "share": 0.9753086419753086
+          },
+          "again": {
+            "share": 0.9629629629629629,
+            "ci95": [
+              0.9211317819235889,
+              0.9862888459389636
+            ],
+            "threshold": 0.9,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic": {
+          "first": {
+            "passes": true,
+            "share": 0.9691358024691358
+          },
+          "again": {
+            "share": 0.9753086419753086,
+            "ci95": [
+              0.9379893362368668,
+              0.9932323651505532
+            ],
+            "threshold": 0.9,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns": {
+          "first": {
+            "passes": true,
+            "share": 0.9382716049382716
+          },
+          "again": {
+            "share": 0.8888888888888888,
+            "ci95": [
+              0.8300889301065448,
+              0.9328040930989006
+            ],
+            "threshold": 0.9,
+            "passes": false
+          },
+          "outcome": "not_reproduced"
+        }
+      },
+      "p5": {
+        "one_to_one.C2": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C3": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4_light_running": {
+          "first": {
+            "passes": true,
+            "share": 0.9969135802469136
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4m_light_list": {
+          "first": {
+            "passes": true,
+            "share": 0.8209876543209877
+          },
+          "again": {
+            "share": 0.7191358024691358,
+            "by_genre": {
+              "running": {
+                "share": 0.7654320987654321,
+                "ci95": [
+                  0.6925490528796414,
+                  0.8283436121906211
+                ]
+              },
+              "list": {
+                "share": 0.6728395061728395,
+                "ci95": [
+                  0.5948288705508684,
+                  0.7443917960207003
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4_skeleton_running": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4m_skeleton_list": {
+          "first": {
+            "passes": true,
+            "share": 0.9969135802469136
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4_strong_running": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "one_to_one.C4m_strong_list": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C2": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C3": {
+          "first": {
+            "passes": true,
+            "share": 0.8703703703703703
+          },
+          "again": {
+            "share": 0.9012345679012346,
+            "by_genre": {
+              "running": {
+                "share": 0.8271604938271605,
+                "ci95": [
+                  0.7599793891834261,
+                  0.8819699908292054
+                ]
+              },
+              "list": {
+                "share": 0.9753086419753086,
+                "ci95": [
+                  0.9379893362368668,
+                  0.9932323651505532
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4_light_running": {
+          "first": {
+            "passes": true,
+            "share": 0.9660493827160495
+          },
+          "again": {
+            "share": 0.9506172839506173,
+            "by_genre": {
+              "running": {
+                "share": 0.9074074074074074,
+                "ci95": [
+                  0.8518829085219934,
+                  0.9472465221003648
+                ]
+              },
+              "list": {
+                "share": 0.9938271604938271,
+                "ci95": [
+                  0.9660885210251704,
+                  0.9998437294461802
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4m_light_list": {
+          "first": {
+            "passes": false,
+            "share": 0.37962962962962965
+          },
+          "again": {
+            "share": 0.44135802469135804,
+            "by_genre": {
+              "running": {
+                "share": 0.35185185185185186,
+                "ci95": [
+                  0.2785670112316484,
+                  0.4306675258355134
+                ]
+              },
+              "list": {
+                "share": 0.5308641975308642,
+                "ci95": [
+                  0.4509798987743314,
+                  0.6095987053926795
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4_skeleton_running": {
+          "first": {
+            "passes": true,
+            "share": 0.9444444444444444
+          },
+          "again": {
+            "share": 0.9506172839506173,
+            "by_genre": {
+              "running": {
+                "share": 0.9074074074074074,
+                "ci95": [
+                  0.8518829085219934,
+                  0.9472465221003648
+                ]
+              },
+              "list": {
+                "share": 0.9938271604938271,
+                "ci95": [
+                  0.9660885210251704,
+                  0.9998437294461802
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4m_skeleton_list": {
+          "first": {
+            "passes": false,
+            "share": 0.48456790123456794
+          },
+          "again": {
+            "share": 0.44135802469135804,
+            "by_genre": {
+              "running": {
+                "share": 0.35185185185185186,
+                "ci95": [
+                  0.2785670112316484,
+                  0.4306675258355134
+                ]
+              },
+              "list": {
+                "share": 0.5308641975308642,
+                "ci95": [
+                  0.4509798987743314,
+                  0.6095987053926795
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4_strong_running": {
+          "first": {
+            "passes": true,
+            "share": 0.8981481481481481
+          },
+          "again": {
+            "share": 0.9012345679012346,
+            "by_genre": {
+              "running": {
+                "share": 0.8271604938271605,
+                "ci95": [
+                  0.7599793891834261,
+                  0.8819699908292054
+                ]
+              },
+              "list": {
+                "share": 0.9753086419753086,
+                "ci95": [
+                  0.9379893362368668,
+                  0.9932323651505532
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "homophonic.C4m_strong_list": {
+          "first": {
+            "passes": true,
+            "share": 0.5524691358024691
+          },
+          "again": {
+            "share": 0.4444444444444444,
+            "by_genre": {
+              "running": {
+                "share": 0.35802469135802467,
+                "ci95": [
+                  0.284340455016422,
+                  0.4370082832953317
+                ]
+              },
+              "list": {
+                "share": 0.5308641975308642,
+                "ci95": [
+                  0.4509798987743314,
+                  0.6095987053926795
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": false
+          },
+          "outcome": "close_call"
+        },
+        "columns.C2": {
+          "first": {
+            "passes": true,
+            "share": 1.0
+          },
+          "again": {
+            "share": 1.0,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C3": {
+          "first": {
+            "passes": true,
+            "share": 0.9845679012345678
+          },
+          "again": {
+            "share": 0.9938271604938271,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9876543209876543,
+                "ci95": [
+                  0.9561165531476477,
+                  0.9985013684487405
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4_light_running": {
+          "first": {
+            "passes": true,
+            "share": 0.978395061728395
+          },
+          "again": {
+            "share": 0.9876543209876543,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9753086419753086,
+                "ci95": [
+                  0.9379893362368668,
+                  0.9932323651505532
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4m_light_list": {
+          "first": {
+            "passes": true,
+            "share": 0.9537037037037037
+          },
+          "again": {
+            "share": 0.9567901234567902,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9135802469135802,
+                "ci95": [
+                  0.8592533363789836,
+                  0.9519465224829813
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4_skeleton_running": {
+          "first": {
+            "passes": true,
+            "share": 0.9938271604938271
+          },
+          "again": {
+            "share": 0.9938271604938271,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9876543209876543,
+                "ci95": [
+                  0.9561165531476477,
+                  0.9985013684487405
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4m_skeleton_list": {
+          "first": {
+            "passes": true,
+            "share": 0.9845679012345678
+          },
+          "again": {
+            "share": 0.9907407407407407,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9814814814814815,
+                "ci95": [
+                  0.9468369235307561,
+                  0.9961646328280476
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4_strong_running": {
+          "first": {
+            "passes": true,
+            "share": 0.9907407407407407
+          },
+          "again": {
+            "share": 0.9938271604938271,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9876543209876543,
+                "ci95": [
+                  0.9561165531476477,
+                  0.9985013684487405
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "columns.C4m_strong_list": {
+          "first": {
+            "passes": true,
+            "share": 0.9845679012345678
+          },
+          "again": {
+            "share": 0.9907407407407407,
+            "by_genre": {
+              "running": {
+                "share": 1.0,
+                "ci95": [
+                  0.977486438547204,
+                  1.0
+                ]
+              },
+              "list": {
+                "share": 0.9814814814814815,
+                "ci95": [
+                  0.9468369235307561,
+                  0.9961646328280476
+                ]
+              }
+            },
+            "threshold": 0.5,
+            "passes": true
+          },
+          "outcome": "same"
+        }
+      },
+      "p6": {
+        "light": {
+          "first": {
+            "passes": true,
+            "share": 1.0,
+            "false_alarm": 0.040123456790123455
+          },
+          "again": {
+            "share": 1.0,
+            "threshold": 0.5,
+            "false_alarm": 0.027777777777777776,
+            "false_alarm_limit": 0.1,
+            "by_genre": {
+              "power": {
+                "running": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                }
+              },
+              "gaps_ignored": {
+                "running": {
+                  "n": 162,
+                  "successes": 141,
+                  "share": 0.8703703703703703,
+                  "ci95": [
+                    0.8086956098513023,
+                    0.9179336794088484
+                  ]
+                }
+              },
+              "relabel": {
+                "running": {
+                  "n": 162,
+                  "successes": 1,
+                  "share": 0.006172839506172839,
+                  "ci95": [
+                    0.00015627055381991014,
+                    0.03391147897483521
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 1,
+                  "share": 0.006172839506172839,
+                  "ci95": [
+                    0.00015627055381991014,
+                    0.03391147897483521
+                  ]
+                }
+              },
+              "near": {
+                "running": {
+                  "n": 162,
+                  "successes": 8,
+                  "share": 0.04938271604938271,
+                  "ci95": [
+                    0.02155811990540126,
+                    0.0949828269176633
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 1,
+                  "share": 0.006172839506172839,
+                  "ci95": [
+                    0.00015627055381991014,
+                    0.03391147897483521
+                  ]
+                }
+              }
+            },
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "skeleton": {
+          "first": {
+            "passes": true,
+            "share": 1.0,
+            "false_alarm": 0.030864197530864196
+          },
+          "again": {
+            "share": 1.0,
+            "threshold": 0.5,
+            "false_alarm": 0.033950617283950615,
+            "false_alarm_limit": 0.1,
+            "by_genre": {
+              "power": {
+                "running": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                }
+              },
+              "gaps_ignored": {
+                "running": {
+                  "n": 162,
+                  "successes": 143,
+                  "share": 0.8827160493827161,
+                  "ci95": [
+                    0.8229173121556737,
+                    0.9278903247956698
+                  ]
+                }
+              },
+              "relabel": {
+                "running": {
+                  "n": 162,
+                  "successes": 2,
+                  "share": 0.012345679012345678,
+                  "ci95": [
+                    0.001498631551259772,
+                    0.04388344685235386
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 4,
+                  "share": 0.024691358024691357,
+                  "ci95": [
+                    0.006767634849450366,
+                    0.062010663763131274
+                  ]
+                }
+              },
+              "near": {
+                "running": {
+                  "n": 162,
+                  "successes": 5,
+                  "share": 0.030864197530864196,
+                  "ci95": [
+                    0.010095983509508466,
+                    0.0705542827523239
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 6,
+                  "share": 0.037037037037037035,
+                  "ci95": [
+                    0.013711154061043465,
+                    0.07886821807640917
+                  ]
+                }
+              }
+            },
+            "passes": true
+          },
+          "outcome": "same"
+        },
+        "strong": {
+          "first": {
+            "passes": true,
+            "share": 1.0,
+            "false_alarm": 0.033950617283950615
+          },
+          "again": {
+            "share": 1.0,
+            "threshold": 0.5,
+            "false_alarm": 0.024691358024691357,
+            "false_alarm_limit": 0.1,
+            "by_genre": {
+              "power": {
+                "running": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 162,
+                  "share": 1.0,
+                  "ci95": [
+                    0.977486438547204,
+                    1.0
+                  ]
+                }
+              },
+              "gaps_ignored": {
+                "running": {
+                  "n": 162,
+                  "successes": 126,
+                  "share": 0.7777777777777778,
+                  "ci95": [
+                    0.7058666393257216,
+                    0.8392425716372636
+                  ]
+                }
+              },
+              "relabel": {
+                "running": {
+                  "n": 162,
+                  "successes": 0,
+                  "share": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.022513561452805496
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 1,
+                  "share": 0.006172839506172839,
+                  "ci95": [
+                    0.00015627055381991014,
+                    0.03391147897483521
+                  ]
+                }
+              },
+              "near": {
+                "running": {
+                  "n": 162,
+                  "successes": 5,
+                  "share": 0.030864197530864196,
+                  "ci95": [
+                    0.010095983509508466,
+                    0.0705542827523239
+                  ]
+                },
+                "list": {
+                  "n": 162,
+                  "successes": 3,
+                  "share": 0.018518518518518517,
+                  "ci95": [
+                    0.0038353671719539894,
+                    0.05316307646924279
+                  ]
+                }
+              }
+            },
+            "passes": true
+          },
+          "outcome": "same"
+        }
+      }
+    },
+    "below_every_true_cipher": {
+      "one_to_one": {
+        "first": true,
+        "again": true,
+        "as_low": {
+          "running": {
+            "successes": 0,
+            "n": 162,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          },
+          "list": {
+            "successes": 0,
+            "n": 162,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          }
+        }
+      },
+      "homophonic": {
+        "first": false,
+        "again": false,
+        "as_low": {
+          "running": {
+            "successes": 28,
+            "n": 162,
+            "rate": 0.1728395061728395,
+            "ci95": [
+              0.11803000917080197,
+              0.24002061081658776
+            ]
+          },
+          "list": {
+            "successes": 4,
+            "n": 162,
+            "rate": 0.024691358024691357,
+            "ci95": [
+              0.006767634849450366,
+              0.062010663763131274
+            ]
+          }
+        }
+      },
+      "columns": {
+        "first": false,
+        "again": false,
+        "as_low": {
+          "running": {
+            "successes": 0,
+            "n": 162,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.022513561452805496
+            ]
+          },
+          "list": {
+            "successes": 2,
+            "n": 162,
+            "rate": 0.012345679012345678,
+            "ci95": [
+              0.001498631551259772,
+              0.04388344685235386
+            ]
+          }
+        }
+      }
+    },
+    "chunk_commit": "0e7e12fcb7c06b937ae2fb7e2f0e435858e28734",
+    "model_sha256": "4816b2d81c3c59548415d93059ac21a945f3b0496d335ed075d2da37557f0a23",
+    "model_same_as_first": true,
+    "piece_sha256": {
+      "p2.C1_0.json": "e542bf0f93b3baa892048946cb3e9eff0d827ef7d26f433a994495d26d4d415c",
+      "p2.C2_0.json": "b090bec7722118580e88bb0dcd6592a1c95d3705478cf849d14566d8705dfd09",
+      "p2.C3_0.json": "9166cb046e26fffaa2e78eacdd3fb4a86aaff50e41ce5644ab32781950a96466",
+      "p2.C4_light_list_0.json": "17f0a9179b26b7b87b812bcd6b85bd48d40fcdbbc42e2bdf6ac5531dc551d95e",
+      "p2.C4_light_running_0.json": "7ef8fdeb212d4b463b1ff48439336e31681bd8dcb2c571e4d47f3b3307e92873",
+      "p2.C4_skeleton_list_0.json": "e3f33a4bfc3c10ab8bf89c2381264cb8056436c5a53e7639c4d71dcdb26cf1eb",
+      "p2.C4_skeleton_running_0.json": "666d126b80447b976f40576c42bcfd282263fae55b030a745a7cec0311c1c178",
+      "p2.C4_strong_list_0.json": "d38b451146e27ee287879efed04dd399ec7fbe1b6e81195015dbdb700cbe9954",
+      "p2.C4_strong_running_0.json": "05be425150d453343dab3c149acbbe4b856292c5aaa185be2792348e84cb10dc",
+      "p2.C5_homophonic_list_0.json": "d539e329b75dab7ceef7964cf04101c2e658efaba746451b4bcbbae8ac94cdea",
+      "p2.C5_homophonic_running_0.json": "2b1f1069852eae70e8ab429f31300eebe6539296e81c6cb5f105b5fd3be8a50f",
+      "p2.C5_mono_list_0.json": "b336fc212cfade6a3ac20171fac9d1b3c94c2dd376095fb74ed2c7326b584bb2",
+      "p2.C5_mono_running_0.json": "22e0418fdf35bf9622dc558f60ce439a2e4d0c96c81f468631a7194461ba564c",
+      "p2.power_0.json": "cf10ffcb788dc2242cd68328e77c89d3e43be0d476b6a2dea389c030d5d5a21c",
+      "p4.columns_0.json": "bb23ed708070624f0455764e5c899460ec7f74760d678469f7d7e707ec2aa6cf",
+      "p4.homophonic_0.json": "2c28c4c891c87e6f8314d9bd4d37ebab57c16aeda0f0d480ab460fe9a21d5365",
+      "p4.one_to_one_0.json": "e4933fe59f1a21500d5a3a93465b55a705e7034445bd3e566584bae687193c7c",
+      "p5.columns.C2_0.json": "d48e9ff16586cffd453f2184d839eaa4d22af235c5d386dd4ba09951009a1669",
+      "p5.columns.C2_1.json": "047694f41514d9d58f8f0c9fdc0a23f6f5d860bb78dadaa2e08032125cbb4db2",
+      "p5.columns.C3_0.json": "d33d3ba8afd89123d8ccec4372686bcd6ceb58271798265b2b1462ce518346ea",
+      "p5.columns.C3_1.json": "0e8992f36e808af08594caaed1e3d9e3d0a6697b47b1ec5caa8af9094bf47f6d",
+      "p5.columns.C4_light_running_0.json": "fe235313757165fc593fe1aaf6b3d3ba204cdac36a5ee3c11ae2e0f1de506cce",
+      "p5.columns.C4_light_running_1.json": "543e5f94491f21df40353f8ffa54c54d8995c3c45d3d0e52e10eb91a8ff1426b",
+      "p5.columns.C4_skeleton_running_0.json": "17dabd752bc0481d46173ef257b3547113eb8b650201256f9de9e0b3bfa940fa",
+      "p5.columns.C4_skeleton_running_1.json": "bb3cf1d983c05396ba983878e7493a60840c11561009c7e850b9dd54dd1750a0",
+      "p5.columns.C4_strong_running_0.json": "cc3148c7c6deab8efa3c2a75ae00e17c82e7a1655be14f7237f9ce74f0f6d039",
+      "p5.columns.C4_strong_running_1.json": "3346aaa05ed018b59c88951b3b8f6359451d6b82c67cffea8d8f07530e2ac3a9",
+      "p5.columns.C4m_light_list_0.json": "0c951cf41628e26eacf36cc524f257193a813c416ae38f35e7487e55be538557",
+      "p5.columns.C4m_light_list_1.json": "c4a924449c7e6b873efc26d795b53aabd9a83e4e59f141bd026d58ba189e3249",
+      "p5.columns.C4m_skeleton_list_0.json": "2871848bc579d4c6fc9379e45e2bd709387ae95621782c5754690a287aaf4a5c",
+      "p5.columns.C4m_skeleton_list_1.json": "5108e0e0fb0af8f3f4b72e0220c0011a67afe56f54bba85121b92569a319e4e4",
+      "p5.columns.C4m_strong_list_0.json": "d708f9186fdab28a5179a169825585b13c6dab7f8a57a80596cdb5348b262bf9",
+      "p5.columns.C4m_strong_list_1.json": "008e6666b5da5f990180cc59d91120080d865468d60248f7092fd40bf5b54f13",
+      "p5.columns.answers_0.json": "d51b53f45f465df992c3f8ba8150fe99deb527a1a0d43425324d4520bd1e5a1f",
+      "p5.homophonic.C2_0.json": "e7ebe4147e07ed4c575e4730e1f3cf53a3eadc7cd5ae89e09efe385bb3873a48",
+      "p5.homophonic.C2_1.json": "23be61c0a579642ee08092e5427b544c715b7bfe42675a1cb0f3a365fb99c951",
+      "p5.homophonic.C3_0.json": "3174d6eaa5fc9456caf83f129f04d6f4e6498d5c4745880b2f5341042f337cd6",
+      "p5.homophonic.C3_1.json": "96ddb6e9d444fd8679f93f34b7a5804f163e68757b9268514ddcc2fafa4280d6",
+      "p5.homophonic.C4_light_running_0.json": "09e9852db2d2a437f18ec717a6dc528962412b574f2cd5c465ec93b98e1697c5",
+      "p5.homophonic.C4_light_running_1.json": "8293d87f5de4223a314a0c5fe679cc24dbe1883a5ea15a503c35f8635b848429",
+      "p5.homophonic.C4_skeleton_running_0.json": "6ff2e9b6adfc7d00fe0355cfe9fd6737d6db7b7cf69a7a5b1fc1d85c94da1dde",
+      "p5.homophonic.C4_skeleton_running_1.json": "324d1ab7f2b653343c9dd6429ff404a577ff119830ee5241b8575d06352c90c8",
+      "p5.homophonic.C4_strong_running_0.json": "a3d5542533d041f6e5dfe9fa27c67547b0fa158553862623fe4f5e8407c0cc8f",
+      "p5.homophonic.C4_strong_running_1.json": "93aa26e28656d97388d706ee914207490eb85fb69e5b4e63b303f7a5db110c5a",
+      "p5.homophonic.C4m_light_list_0.json": "34e1ffafb03ca565e5f2a49a86e481c9057a03edf652ddbcc9d76c5effc2542d",
+      "p5.homophonic.C4m_light_list_1.json": "2855355a5e0df0b10e6dad3c8edb4314c950effddc39abc96742d6aaaf2b3025",
+      "p5.homophonic.C4m_skeleton_list_0.json": "0526826b605a74a1265dbd025091439aa93e2588acc275d23ed93e9f2fe4e207",
+      "p5.homophonic.C4m_skeleton_list_1.json": "49b419833274ca7fed6754042352f74b7701a6753393f1a69720a1495a90a081",
+      "p5.homophonic.C4m_strong_list_0.json": "5a13fc4192e253c43e1baa883ee53103e5c0504631dc93c65ed070f6ae46bf13",
+      "p5.homophonic.C4m_strong_list_1.json": "1f527472ed7e7fe1ea1b2dd8c19320bd22c7b7fee88e6b49d384694ee3067779",
+      "p5.homophonic.answers_0.json": "99e850a0465dea7f5383f3509a09f40a21f4afe0b3998a1732bfe543f00226bb",
+      "p5.one_to_one.C2_0.json": "d13891eb5fe80024ef6d73ab30a929756a04ab1a2421bdb115737a059463b8de",
+      "p5.one_to_one.C3_0.json": "31184dfbb909f8fe1b4b95ac0dd325caebcf11fd89acc4b87ab5123a1c148dad",
+      "p5.one_to_one.C4_light_running_0.json": "da0fc0a8c21f59b2f834df970aa7ec1a428e8fc2569133fe7230947678133d88",
+      "p5.one_to_one.C4_skeleton_running_0.json": "40dbe835e5f905ff704491d40948825d5ac2bdd404256b53d350119a615a8488",
+      "p5.one_to_one.C4_strong_running_0.json": "014a5d101f88b006ac0cd421b9fbbe7c6637e0ed22b7bb9fae697a3a237dfe2c",
+      "p5.one_to_one.C4m_light_list_0.json": "f23f9989899274f7771bf569d95999cf68c52e016b50f54fc19cfd7f03204cf2",
+      "p5.one_to_one.C4m_skeleton_list_0.json": "8bcaf762d4518ca7889583425d3824d2b9606733bddc59cb98023fbc961e050e",
+      "p5.one_to_one.C4m_strong_list_0.json": "78689718cf38bcb4a6a2289467103632dff0461b72c0ace7efe21af66725bbef",
+      "p5.one_to_one.answers_0.json": "a6f647101c74f0e00fa24b9ab0b9da4dae07edc268836c53a7653ed9f8eeec68",
+      "p6.light_0.json": "682284398bf205bc8545d49b1ea1a7e2d5c768cc2b741cf3c2a737157df4340e",
+      "p6.skeleton_0.json": "0f2f869a65201ef2ba49ea3f97185d1b7f4484cfced3a2826e71649e1f48ca87",
+      "p6.strong_0.json": "b72fe2df12f5bd56f55115c6b5f89198b4689565e53b1d41c1082ff4f21dfee3"
+    },
+    "cpu_hours": 68.62873666666667
+  }
+}
