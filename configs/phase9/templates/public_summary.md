@@ -7,7 +7,7 @@
 
 ## The question
 
-Ricky McCormick was found dead in a field in St. Charles County, Missouri, in June of nineteen ninety-nine. Two handwritten pages were found with him. The FBI's code experts could not read them, and in twenty eleven the FBI asked the public for help.
+Ricky McCormick's body was found in St. Charles County, Missouri, in June of nineteen ninety-nine. Two handwritten pages were found with him. The FBI's code experts could not read them, and in twenty eleven the FBI asked the public for help.
 
 This project did not set out to produce a reading. It asked three narrower questions. Do the notes behave like a consistent writing system at all? What kinds of system fit them? Can any reading be told apart from chance?
 
@@ -46,7 +46,7 @@ His family and the FBI have given different accounts of whether he wrote in code
 ## How far to trust it
 
 - **The reviewers were AI, like the author.** They may share its blind spots. A cryptanalyst or statistician has not checked this.
-- **The transcription was made by an AI model.** The main result weakens if more than about one character in ten is misread, and the true error rate is not known.
+- **The transcription was made by an AI model.** The main result holds if about one character in twenty is misread and weakens beyond that. By one in seven it would fail. The true error rate is not known.
 - **Some checks did not repeat.** When the control experiments were run again, {S9-11} of {S9-12} pass-or-fail decisions came out differently. The main result held, but two early comparisons turned out to depend partly on chance.
 - **Mistakes were made and are on record.** They include badly matched comparison texts, replaced before the notes were run, and wrong explanations in early reports, corrected after review.
 

@@ -19,7 +19,7 @@ The label was chosen by the fixed steps in `configs/phase9/RULES.md`, applied to
 ## What was found
 
 - **The notes are not structureless.** In all {T9-2} readings of the uncertain characters, they differ from random characters, from their own characters shuffled, and from shuffles that keep neighboring pairs ({T9-3}, {T9-4} and {T9-5} of {T9-2} readings). Longer strings repeat, some on both pages, and some characters favor line ends.
-- **A cipher with one symbol for each letter of ordinary English is not supported.** In every reading the notes scored below what true ciphers of this kind reach, even with reading errors added.
+- **A cipher with one symbol for each letter of ordinary English is not supported.** In every reading the notes scored below what true ciphers of this kind reach, with reading errors added at the rate the plan assumed.
 - **Two other simple ciphers are inconclusive.** For several symbols per letter, and for one symbol per letter with reordered columns, the locked rule allowed neither support nor rejection.
 - **Abbreviated English under three fixed rules was not detected (EXPLORATORY).** No reading passed at any of the three strengths.
 - **No published reading found has a method that leads to one reading.** Of {T9-6} proposals examined, {T9-7} have no reproducible method, {T9-8} has real rules that many words fit equally well, {T9-9} could not be assessed, and {T9-10} is potentially supported.
@@ -68,7 +68,7 @@ The FBI has described the notes as coded. Press reports of his family's account 
 
 - **The controls are not all stable.** When the control experiments were run again with new random numbers, {T9-38} of {T9-39} pass-or-fail decisions were the same, {T9-40} was a close call and {T9-41} were not reproduced: two Phase 2 power gates and the search gate for reordered columns. Which decoy kinds Phase 2 compared with the notes was therefore partly chance, and the reordered-columns search sits at the edge of its gate.
 - **The main Phase 5 result held in that re-run.** The notes' highest score stayed below every new true cipher with one symbol per letter.
-- **That result depends on the transcription.** On made-up ciphers with one in ten characters misread, {T9-42} of true ciphers scored as low as the notes ({T9-43} to {T9-44}). With fifteen in a hundred misread, {T9-45} did ({T9-46} to {T9-47}). {T9-13} of the characters are disputed, and the true error rate is unknown.
+- **That result depends on the transcription.** The plan assumed one character in twenty misread, and at that rate its criterion is met. At seven and a half in a hundred the locked rule would already say inconclusive. On made-up ciphers of running text with one in ten misread, {T9-42} scored as low as the notes ({T9-43} to {T9-44}); with fifteen in a hundred, {T9-45} did ({T9-46} to {T9-47}). {T9-13} of the characters are disputed, and the true error rate is unknown.
 - **The transcription was made by an AI model.** The principal investigator reviewed its judgments on disputed characters before the first run on the notes. The record does not say whether they were compared with the images.
 - **The comparison texts are printed American English** from one corpus, abbreviated or enciphered by rules chosen for this project. Real personal writing could differ.
 - **The repeat on the notes** renewed only the random numbers used on the notes. The decoy scores were the first run's.
