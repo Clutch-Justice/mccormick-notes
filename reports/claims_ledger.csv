@@ -728,3 +728,21 @@ P6-126,OBSERVATION,Phase 8 correction: strengths.light.relabel.C3.ci95.1,18.3%,r
 P6-127,OBSERVATION,Phase 8 correction: strengths.light.near.C3.share,11%,results/phase6/development.json,"[""strengths"", ""light"", ""near"", ""C3"", ""share""]",,phase6_development,configs/phase6/development.yaml,eacb71d021d9,reports/phase6_exploratory.md
 P6-128,OBSERVATION,Phase 8 correction: strengths.light.near.C3.ci95.0,5.14%,results/phase6/development.json,"[""strengths"", ""light"", ""near"", ""C3"", ""ci95"", 0]",,phase6_development,configs/phase6/development.yaml,eacb71d021d9,reports/phase6_exploratory.md
 P6-129,OBSERVATION,Phase 8 correction: strengths.light.near.C3.ci95.1,19.8%,results/phase6/development.json,"[""strengths"", ""light"", ""near"", ""C3"", ""ci95"", 1]",,phase6_development,configs/phase6/development.yaml,eacb71d021d9,reports/phase6_exploratory.md
+P7-1,OBSERVATION,entries,39,results/phase7/audit.json,"[""entries""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-2,OBSERVATION,classes.INVALID,33,results/phase7/audit.json,"[""classes"", ""INVALID""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-3,OBSERVATION,classes.VALID_BUT_NONUNIQUE,1,results/phase7/audit.json,"[""classes"", ""VALID_BUT_NONUNIQUE""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-4,OBSERVATION,classes.POTENTIALLY_SUPPORTED,0,results/phase7/audit.json,"[""classes"", ""POTENTIALLY_SUPPORTED""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-5,OBSERVATION,classes.NOT_ASSESSED,5,results/phase7/audit.json,"[""classes"", ""NOT_ASSESSED""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-6,OBSERVATION,reasons.SOURCE_UNAVAILABLE,3,results/phase7/audit.json,"[""reasons"", ""SOURCE_UNAVAILABLE""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-7,OBSERVATION,reasons.SOURCE_NOT_VIEWED,1,results/phase7/audit.json,"[""reasons"", ""SOURCE_NOT_VIEWED""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-8,OBSERVATION,reasons.SOURCE_NOT_READ,1,results/phase7/audit.json,"[""reasons"", ""SOURCE_NOT_READ""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-9,OBSERVATION,reasons.DISCRETIONARY,24,results/phase7/audit.json,"[""reasons"", ""DISCRETIONARY""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-10,OBSERVATION,reasons.NO_METHOD,9,results/phase7/audit.json,"[""reasons"", ""NO_METHOD""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-11,OBSERVATION,system_claims,5,results/phase7/audit.json,"[""system_claims""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-12,CONTROL,hidden_letters.groups_with_author_alternatives,2,results/phase7/audit.json,"[""hidden_letters"", ""groups_with_author_alternatives""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-13,CONTROL,hidden_letters.author_alternatives,9,results/phase7/audit.json,"[""hidden_letters"", ""author_alternatives""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-14,CONTROL,hidden_letters.alternatives_that_fit,9,results/phase7/audit.json,"[""hidden_letters"", ""alternatives_that_fit""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-15,CONTROL,hidden_letters.words,8260,results/phase7/audit.json,"[""hidden_letters"", ""words""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-16,CONTROL,hidden_letters.share_ambiguous,35.7%,results/phase7/audit.json,"[""hidden_letters"", ""share_ambiguous""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-17,CONTROL,hidden_letters.most_words_for_one_form,93,results/phase7/audit.json,"[""hidden_letters"", ""most_words_for_one_form""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
+P7-18,OBSERVATION,links_withheld,14,results/phase7/audit.json,"[""links_withheld""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md

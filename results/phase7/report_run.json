@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase7_report",
     "config_file": "configs/phase7/report.yaml",
-    "config_hash": "940d7797bf0f52058f66fc5190dddad84b0a40334a495d07e684bcba15fe4218",
+    "config_hash": "2ef31124596f1f2a9e7810857ecd3eb88adec60d01d6287795727ffeb51fb450",
     "seed": 0,
     "git": {
-      "commit": "103a568711dbf4e9ba4b269ab075e3d43333f0e8",
+      "commit": "5b8b2641efedb72d661731176646a36c2fac23d5",
       "dirty": false
     },
-    "start_utc": "2026-12-24T15:08:31+00:00",
+    "start_utc": "2026-12-24T15:28:58+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-24T15:08:32+00:00",
-    "wall_clock_seconds": 1.57,
+    "end_utc": "2026-12-24T15:29:00+00:00",
+    "wall_clock_seconds": 1.605,
     "status": "complete"
   },
   "config": {
@@ -88,6 +88,39 @@
       {
         "id": "P7-6",
         "label": "OBSERVATION",
+        "statement": "reasons.SOURCE_UNAVAILABLE",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "reasons",
+          "SOURCE_UNAVAILABLE"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P7-7",
+        "label": "OBSERVATION",
+        "statement": "reasons.SOURCE_NOT_VIEWED",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "reasons",
+          "SOURCE_NOT_VIEWED"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P7-8",
+        "label": "OBSERVATION",
+        "statement": "reasons.SOURCE_NOT_READ",
+        "file": "results/phase7/audit.json",
+        "path": [
+          "reasons",
+          "SOURCE_NOT_READ"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P7-9",
+        "label": "OBSERVATION",
         "statement": "reasons.DISCRETIONARY",
         "file": "results/phase7/audit.json",
         "path": [
@@ -97,7 +130,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-7",
+        "id": "P7-10",
         "label": "OBSERVATION",
         "statement": "reasons.NO_METHOD",
         "file": "results/phase7/audit.json",
@@ -108,7 +141,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-8",
+        "id": "P7-11",
         "label": "OBSERVATION",
         "statement": "system_claims",
         "file": "results/phase7/audit.json",
@@ -118,7 +151,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-9",
+        "id": "P7-12",
         "label": "CONTROL",
         "statement": "hidden_letters.groups_with_author_alternatives",
         "file": "results/phase7/audit.json",
@@ -129,7 +162,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-10",
+        "id": "P7-13",
         "label": "CONTROL",
         "statement": "hidden_letters.author_alternatives",
         "file": "results/phase7/audit.json",
@@ -140,7 +173,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-11",
+        "id": "P7-14",
         "label": "CONTROL",
         "statement": "hidden_letters.alternatives_that_fit",
         "file": "results/phase7/audit.json",
@@ -151,7 +184,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-12",
+        "id": "P7-15",
         "label": "CONTROL",
         "statement": "hidden_letters.words",
         "file": "results/phase7/audit.json",
@@ -162,7 +195,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-13",
+        "id": "P7-16",
         "label": "CONTROL",
         "statement": "hidden_letters.share_ambiguous",
         "file": "results/phase7/audit.json",
@@ -173,7 +206,7 @@
         "fmt": "pct"
       },
       {
-        "id": "P7-14",
+        "id": "P7-17",
         "label": "CONTROL",
         "statement": "hidden_letters.most_words_for_one_form",
         "file": "results/phase7/audit.json",
@@ -184,7 +217,7 @@
         "fmt": "int"
       },
       {
-        "id": "P7-15",
+        "id": "P7-18",
         "label": "OBSERVATION",
         "statement": "links_withheld",
         "file": "results/phase7/audit.json",
@@ -196,7 +229,7 @@
     ]
   },
   "result": {
-    "claims": 15,
+    "claims": 18,
     "unused": []
   }
 }

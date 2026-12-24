@@ -45,7 +45,7 @@ Power is how often the test noticed a real difference on known answers, with a n
 - "Untestable" is not "ruled out" and not "matches". It means the test could not tell that type from a structureless shuffle of the notes often enough.
 - The imitation notes come from printed American English of the nineteen-sixties, abbreviated by rules chosen for this project. A real personal shorthand could look different.
 - The `C3` shuffle counts neighbors straight across line breaks and punctuation, so part of the difference from it comes from how lines and groups end, not from repetition alone. Any text built from recurring words or strings would also differ from it.
-- The transcription was made by an AI model. When this phase ran, no person had checked it. The principal investigator later reviewed the judgments on disputed characters, before Phase 5. No second transcription has been made without sight of the first. A reader who settles unclear characters by what appears elsewhere could add repetition that is not there.
+- The transcription was made by an AI model. When this phase ran, no person had checked it. The principal investigator later reviewed the judgments on disputed characters, before Phase 5. A reader who settles unclear characters by what appears elsewhere in the notes could add repetition that is not there, and the published transcriptions could share that habit. This was not tested.
 
 ## How sensitive each measure is to the uncertain characters
 
