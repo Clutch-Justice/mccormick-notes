@@ -36,7 +36,7 @@ The true ciphers in this test had about five percent of their symbols misread. I
 | Ten percent | 3 of 162 (0.38% to 5.32%) | 2 of 162 (0.15% to 4.39%) |
 | Fifteen percent | 109 of 162 (59.5% to 74.4%) | 89 of 162 (46.9% to 62.8%) |
 
-**The result holds well if up to about a tenth of the characters are misread, and not at all if it is nearer fifteen percent.** At ten percent a few true ciphers already score this low, and the strict rule used here would have said inconclusive. The verdict itself stays as the locked rule gave it.
+**The result holds well if up to about a tenth of the characters are misread, and not at all if it is nearer fifteen percent.** The strict rule used here is more sensitive than that: a single true cipher scoring as low is enough for it to say inconclusive, and that already happens at seven and a half percent. The verdict itself stays as the locked rule gave it.
 
 ## What this does not show
 
