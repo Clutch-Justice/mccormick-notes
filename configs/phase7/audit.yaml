@@ -1,0 +1,7 @@
+experiment: phase7_audit
+output: phase7/audit.json
+register: registers/prior_claims.csv
+system_register: registers/prior_system_claims.csv
+private_inputs: phase7/check_inputs.json
+min_word_count: 10     # Brown words counted at least this often
+min_word_length: 3
