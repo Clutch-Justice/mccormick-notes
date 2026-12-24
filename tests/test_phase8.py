@@ -84,3 +84,28 @@ def test_rerun_gates_give_back_the_original_decisions():
         assert new[part].keys() == old[part].keys()
         for k, v in new[part].items():
             assert v["passes"] == old[part][k]["passes"] and abs(v["share"] - old[part][k]["share"]) < 1e-12, (part, k)
+
+
+def test_repeat_compares_six_decisions_and_uses_new_seeds():
+    import csv
+    import json
+    import target_phase8_repeat as X
+    f5 = json.loads(X.FIRST5.read_text())["result"]["kinds"]
+    f6 = json.loads(X.FIRST6.read_text())["result"]["kinds"]
+    c = X.compare(f5, f5, f6, f6)
+    assert (c["decisions"], c["same"], c["agrees"]) == (6, 6, True)
+    other = {**f5, "columns": {**f5["columns"], "verdict": "NOT_SUPPORTED"}}
+    c = X.compare(f5, other, f6, f6)
+    assert (c["same"], c["agrees"], c["phase5"]["columns"]["same"]) == (5, False, False)
+    seeds = [str(s) for s in X.load_config(X.PLAN8)["seeds"].values()]
+    used = {r["seed"] for r in csv.DictReader(open(ROOT / "registers/trial_ledger.csv")) if not r["trial_id"].endswith("-R8")}
+    assert len(set(seeds)) == len(seeds) and not set(seeds) & used
+
+
+def test_repeat_rows_are_not_counted_trials():
+    import csv
+    from mccormick import ledger
+    rows = list(csv.DictReader(open(ROOT / "registers/trial_ledger.csv")))
+    ledger.validate(rows)
+    assert ledger.denominator(rows) == 12
+    assert all(r["counts_toward_denominator"] == "0" for r in rows if r["trial_id"].endswith("-R8"))

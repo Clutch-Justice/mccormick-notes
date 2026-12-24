@@ -1,0 +1,19 @@
+# PHASE 8 RE-RUN, STEP 2: THE TWO FINISHED TESTS OF THE NOTES, REPEATED ONCE WITH NEW SEEDS. 2026-12-24.
+# Committed before the repeat is run. Run at the principal investigator's word ("Run them now"), on her Mac only.
+# This checks stability only. The first verdicts stand whatever happens here (configs/phase8/RULES.md). It is not a new
+# test of the notes: same locked code, plans, control scores and level as the first runs, so it is not a counted trial.
+experiment: phase8_repeat
+budget_seconds: 5400
+workers: 3
+seeds: {notes: 2027010301, p6: 2027010302}   # notes: the solver's random starts in Phase 5. p6: the shuffles in Phase 6.
+
+what_is_new: "Only the random numbers used on the notes: the solver's starting points (Phase 5) and the shuffles of the notes' letters (Phase 6)."
+what_is_not: "The decoy and true-cipher scores the notes are compared with are the first run's full sets. They were repeated only at first-stage size in step 1 (rerun.yaml). The level is the one the first runs used."
+
+compare:               # fixed in advance
+  decisions: "6 in all: one verdict for each of the 3 cipher kinds, one outcome for each of the 3 abbreviation strengths"
+  agrees: "the repeat agrees only if all 6 are the same word as the first time"
+  descriptive: "readings beating every decoy type, readings passing, score range and largest or smallest p are shown side by side and are not judged"
+  if_different: "named in the report. The first verdict stands. The principal investigator decides what follows."
+
+hold_back: "The locked rules apply unchanged (PREREGISTRATION.md section 1, Amendment 2). If any cipher kind is supported or cipher-like in even one reading, or any reading passes at any abbreviation strength, nothing public is written, not even the comparison, and the principal investigator is told only that. No word is worked out."
