@@ -76,5 +76,5 @@ phase6-report:
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase6/report.yaml
 
 phase7:
-	$(PY) experiments/phase7_audit.py --seed 0 --config configs/phase7/audit.yaml
+	$(PY) experiments/target_phase7_audit.py --seed 0 --config configs/phase7/audit.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase7/report.yaml

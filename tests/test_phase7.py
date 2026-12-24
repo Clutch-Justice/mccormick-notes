@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "experiments"), str(ROOT / "src")]
-import phase7_audit as A  # noqa: E402
+import target_phase7_audit as A  # noqa: E402
 
 
 def test_hidden_forms_follow_the_stated_rules():
