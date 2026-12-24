@@ -1,0 +1,142 @@
+experiment: phase8_report
+output: phase8/report_run.json
+template: configs/phase8/templates/phase8_review.md
+report: reports/phase8_review.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs:
+- configs/phase0/report.yaml
+- configs/phase1/report.yaml
+- configs/phase2/report.yaml
+- configs/phase3/report.yaml
+- configs/phase4/report.yaml
+- configs/phase5/report.yaml
+- configs/phase6/report.yaml
+- configs/phase7/report.yaml
+- configs/phase8/report.yaml
+claims:
+- id: P8-1
+  label: OBSERVATION
+  statement: findings
+  file: results/phase8/summary.json
+  path:
+  - findings
+  fmt: int
+- id: P8-2
+  label: OBSERVATION
+  statement: severity.CRITICAL
+  file: results/phase8/summary.json
+  path:
+  - severity
+  - CRITICAL
+  fmt: int
+- id: P8-3
+  label: OBSERVATION
+  statement: severity.MAJOR
+  file: results/phase8/summary.json
+  path:
+  - severity
+  - MAJOR
+  fmt: int
+- id: P8-4
+  label: OBSERVATION
+  statement: severity.MINOR
+  file: results/phase8/summary.json
+  path:
+  - severity
+  - MINOR
+  fmt: int
+- id: P8-5
+  label: OBSERVATION
+  statement: by_several_reviewers
+  file: results/phase8/summary.json
+  path:
+  - by_several_reviewers
+  fmt: int
+- id: P8-6
+  label: OBSERVATION
+  statement: response.ACCEPTED_FIXED
+  file: results/phase8/summary.json
+  path:
+  - response
+  - ACCEPTED_FIXED
+  fmt: int
+- id: P8-7
+  label: OBSERVATION
+  statement: response.ACCEPTED_DISCLOSED
+  file: results/phase8/summary.json
+  path:
+  - response
+  - ACCEPTED_DISCLOSED
+  fmt: int
+- id: P8-8
+  label: OBSERVATION
+  statement: response.OPEN
+  file: results/phase8/summary.json
+  path:
+  - response
+  - OPEN
+  fmt: int
+- id: P8-9
+  label: CONTROL
+  statement: rates.r150.running.share
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - share
+  fmt: pct
+- id: P8-10
+  label: CONTROL
+  statement: rates.r150.running.ci95.0
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P8-11
+  label: CONTROL
+  statement: rates.r150.running.ci95.1
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P8-12
+  label: CONTROL
+  statement: rates.r100.running.share
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - share
+  fmt: pct
+- id: P8-13
+  label: CONTROL
+  statement: rates.r100.running.ci95.0
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P8-14
+  label: CONTROL
+  statement: rates.r100.running.ci95.1
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - ci95
+  - 1
+  fmt: pct

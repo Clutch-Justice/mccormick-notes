@@ -3,7 +3,7 @@ PY := .venv/bin/python
 BASE_PY ?= $(firstword $(wildcard /opt/homebrew/bin/python3.13 /usr/local/bin/python3.13) python3.13)
 SELFTEST := experiments/phase0_selftest.py --seed 2026122301 --config configs/phase0/selftest.yaml
 
-.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report phase7
+.PHONY: setup check-python test vendor-check env plan phase0 phase0-parity report phase1 phase2-report phase3 phase4 phase5-report phase6-report phase7 phase8
 
 setup:
 	$(BASE_PY) -m venv .venv
@@ -78,3 +78,9 @@ phase6-report:
 phase7:
 	$(PY) experiments/target_phase7_audit.py --seed 0 --config configs/phase7/audit.yaml
 	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase7/report.yaml
+
+# Phase 8: the error-rate check (about an hour of computing) is run once, by hand; this rebuilds the checks and report.
+phase8:
+	$(PY) experiments/phase8_checks.py --seed 0 --config configs/phase8/checks.yaml
+	$(PY) experiments/phase8_summary.py --seed 0 --config configs/phase8/summary.yaml
+	$(PY) experiments/phase1_report.py --seed 0 --config configs/phase8/report.yaml

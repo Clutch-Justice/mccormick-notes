@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 7 done: published proposals audited, methods only. Waiting for the principal investigator's word on Phase 8.
+**Current phase:** Phase 8, review finished; the clean-checkout re-run with new seeds is not done. Waiting for the principal investigator.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -21,6 +21,7 @@
 - Confirmatory test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. One symbol per letter NOT_SUPPORTED; several symbols per letter and reordered columns INCONCLUSIVE; no reading beat every decoy family; nothing met the hold-back rule. Three counted trials added to the ledger. Text output is in `private/` and has not been opened. The verdicts are final and may not be re-judged. Report: `reports/phase5_confirmatory.md`.
 - Phase 6 EXPLORATORY test (Dec 23): run once on the Mac, all readings, on the principal investigator's word. NOT_DETECTED at all three strengths. For light abbreviation the control added by Amendment 2 may have decided this, which the report discloses. Three counted trials added. No words were worked out. The outcome is final and may not be re-judged. Report: `reports/phase6_exploratory.md`.
 - Phase 7 (Dec 23): register of published proposals (`registers/prior_claims.csv`, `registers/prior_system_claims.csv`), rules committed before the search. None POTENTIALLY SUPPORTED; one VALID BUT NONUNIQUE; the rest INVALID as methods or NOT ASSESSED. Nothing was run on the notes and no trial was added. Fetched pages, which contain proposed readings, are in `private/phase7/`. The search is incomplete (`configs/phase7/SEARCHES.md`). Report: `reports/phase7_prior_claims.md`.
+- Phase 8 (Dec 24): three AI agents with no shared context reviewed the work. No verdict changed; several explanations, one false sentence and two privacy lapses were corrected. Findings and responses: `registers/review_findings.csv`. An error-rate check on made-up ciphers (`P8-ERROR-RATES`, not a counted trial) shows that the Phase 5 result for one symbol per letter depends on transcription accuracy. Report: `reports/phase8_review.md`.
 
 ## Sources
 - Origins and hashes are in `sources/SOURCES.md`. By the principal investigator's decision, no URL is recorded for the page 2 files; do not ask again.
@@ -42,6 +43,8 @@
 - Never open or print anything in `private/` without the principal investigator's direction.
 
 ## Next (only on the principal investigator's word)
-1. Phase 8: adversarial review by a separate session or agent with no shared context, plus a clean-checkout re-run with new seeds. A qualified human reviewer is preferred; if the reviewers are AI agents, every report must say so.
-2. Any further test on the notes needs a new dated amendment tested on fresh controls, and may not re-judge a finished test.
-3. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.
+1. Finish Phase 8: re-run from a clean checkout with new seeds. Made-up texts first; repeating the tests on the notes needs separate approval and cannot change a verdict.
+2. Decide the open review findings (F27, F34, F36) and whether to remove old text from the public history (F03).
+3. Phase 9: final assessment.
+4. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.
+5. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.

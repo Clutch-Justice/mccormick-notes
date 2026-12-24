@@ -23,3 +23,5 @@ Phase 5 (2026-12-23) tested simple letter ciphers of ordinary English (part of H
 Phase 6 (2026-12-23), EXPLORATORY: abbreviated English under three fixed rules (part of H2) was NOT_DETECTED in any reading. This does not eliminate H2, because personal forms, unusual spelling and other rules would be missed, and H3 to H5 were not tested. All five families remain open. Source: `reports/phase6_exploratory.md`.
 
 Phase 7 (2026-12-23) audited published proposed readings and tested no hypothesis. No proposal found has a method that leads to one reading. All five families remain open. Source: `reports/phase7_prior_claims.md`.
+
+Phase 8 (2026-12-24) reviewed the work and tested no hypothesis. The Phase 5 result against one-symbol-per-letter ciphers of ordinary English holds well if up to about a tenth of the characters are misread, and fails if it is nearer fifteen percent. The true error rate is unknown. All five families remain open. Source: `reports/phase8_review.md`.

@@ -21,3 +21,4 @@ P6-GATE,2026-12-23T17:04:03+00:00,6,control:phase6,gate_exploratory_abbreviated_
 P6-light,2026-12-23T21:09:20+00:00,6,both,exploratory_abbreviated_light,f87581fdfe79e493:light,all_readings,Brown,2026123102,2e8fc516994704774ee5dc7950aa1768bb62c393,results/phase6/exploratory.json,complete,1
 P6-skeleton,2026-12-23T21:09:20+00:00,6,both,exploratory_abbreviated_skeleton,f87581fdfe79e493:skeleton,all_readings,Brown,2026123102,2e8fc516994704774ee5dc7950aa1768bb62c393,results/phase6/exploratory.json,complete,1
 P6-strong,2026-12-23T21:09:20+00:00,6,both,exploratory_abbreviated_strong,f87581fdfe79e493:strong,all_readings,Brown,2026123102,2e8fc516994704774ee5dc7950aa1768bb62c393,results/phase6/exploratory.json,complete,1
+P8-ERROR-RATES,2026-12-24T15:45:56+00:00,8,control:phase8,error_rate_check_one_to_one,08784136d6e7e995,all_readings_layout_only,Brown,2027010101,7146b362be8826858d5d2f045622f1f5e83fc4a4,results/phase8/error_rates.json,complete,0

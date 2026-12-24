@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "experiment": "phase8_summary",
+    "config_file": "configs/phase8/summary.yaml",
+    "config_hash": "322506a2786ba5743f2ec00cf4230b0d064e32459c65760eae46a5a204762049",
+    "seed": 0,
+    "git": {
+      "commit": "f882bed11339bbe155853652859739a7a745a94e",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T15:45:56+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-24T15:45:56+00:00",
+    "wall_clock_seconds": 0.035,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase8_summary",
+    "output": "phase8/summary.json"
+  },
+  "result": {
+    "findings": 36,
+    "severity": {
+      "CRITICAL": 1,
+      "MAJOR": 12,
+      "MINOR": 23
+    },
+    "response": {
+      "REJECTED": 0,
+      "ACCEPTED_FIXED": 16,
+      "ACCEPTED_DISCLOSED": 14,
+      "OPEN": 6
+    },
+    "by_several_reviewers": 5,
+    "reviewers": 3
+  }
+}

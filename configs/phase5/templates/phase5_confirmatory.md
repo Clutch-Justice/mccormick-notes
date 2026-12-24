@@ -36,7 +36,7 @@ The true ciphers in this test had about five percent of their symbols misread. I
 | Ten percent | {P5-322} of {P5-323} ({P5-324} to {P5-325}) | {P5-326} of {P5-327} ({P5-328} to {P5-329}) |
 | Fifteen percent | {P5-330} of {P5-331} ({P5-332} to {P5-333}) | {P5-334} of {P5-335} ({P5-336} to {P5-337}) |
 
-**The result holds well if up to about a tenth of the characters are misread, and not at all if it is nearer fifteen percent.** At ten percent a few true ciphers already score this low, and the strict rule used here would have said inconclusive. The verdict itself stays as the locked rule gave it.
+**The result holds well if up to about a tenth of the characters are misread, and not at all if it is nearer fifteen percent.** The strict rule used here is more sensitive than that: a single true cipher scoring as low is enough for it to say inconclusive, and that already happens at seven and a half percent. The verdict itself stays as the locked rule gave it.
 
 ## What this does not show
 
