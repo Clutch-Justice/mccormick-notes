@@ -193,6 +193,34 @@ def merge(run, cfg):
     (DIR / "rows.json").write_text(json.dumps(rows, separators=(",", ":")) + "\n")
 
 
+UNLOCKED = ["experiments/phase2_controls.py", "experiments/phase8_rerun.py", "src/mccormick/intervals.py", "src/mccormick/runmeta.py",
+            "configs/phase8/rerun.yaml"]
+
+
+def integrity(comp, mac):
+    """Checks added after the fourth review (F43, F23, F45), made when the GitHub results are read. Stops on any failure."""
+    import hashlib
+    import subprocess
+    r, c = comp["result"], comp["meta"]["git"]["commit"]
+    if comp["meta"]["status"] != "complete" or r["chunk_commit"] != c or not r["model_same_as_first"] or mac["model_sha256"] != r["model_sha256"]:
+        raise RuntimeError("the pieces, the merge and the Mac do not share one commit and one language model")
+    show = lambda rev, f: hashlib.sha256(subprocess.run(["git", "show", f"{rev}:{f}"], cwd=ROOT, capture_output=True, check=True).stdout).hexdigest()  # noqa: E731
+    files = {f: show(c, f) for f in UNLOCKED}
+    changed = [f for f in UNLOCKED if f != "experiments/phase8_rerun.py" and files[f] != sha256_file(ROOT / f)]
+    first = {f: show(load("results/phase2/controls/gate.json")["result"]["chunk_commit"], f) == files[f] for f in UNLOCKED[:1]}
+    if changed or not all(first.values()):
+        raise RuntimeError(f"files outside the locks differ from the ones the run used: {changed} {first}")
+    from mccormick import ledger
+    from mccormick.runmeta import config_hash, now_iso
+    if not any(x["trial_id"] == "P8-RERUN" for x in ledger.read_rows()):
+        ledger.append([{"trial_id": "P8-RERUN", "timestamp": now_iso(), "phase": "8", "cipher": "control:phase8",
+                        "method": "new_seed_rerun_of_controls", "parameters_hash": config_hash(comp["config"])[:16],
+                        "transcription_variant": "all_readings_layout_and_shuffles_only", "corpus": "Brown", "seed": str(comp["meta"]["seed"]),
+                        "git_commit": c, "result_file": "results/phase8/rerun/comparison.json", "status": "complete"}])
+    return {"run_commit": c, "unlocked_file_sha256_at_run_commit": files, "phase2_controls_same_as_first_run": first,
+            "sampled_units": {"tasks": len({t for t, _ in mac["units"]}), "per_task": "the first units only"}}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--mode", choices=["plan", "chunk", "merge", "sample", "parity"], required=True)
@@ -228,6 +256,7 @@ def main():
             mac, git = load("results/phase8/rerun/mac_sample.json")["result"], load("results/phase8/rerun/rows.json")
             same = [json.loads(json.dumps(r)) == git[t][u] for (t, u), r in zip(mac["units"], mac["rows"], strict=True)]
             run.result.update({"compared": len(same), "identical": sum(same), "different": [x for x, s in zip(mac["units"], same) if not s]})
+            run.result.update(integrity(load("results/phase8/rerun/comparison.json"), mac))
     if args.mode == "chunk":                                  # wall time is known only after the run
         f = DIR / name["chunk"]
         d = json.loads(f.read_text())

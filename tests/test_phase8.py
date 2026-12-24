@@ -30,3 +30,57 @@ def test_rerun_seeds_are_new_and_distinct():
     used = {r["seed"] for r in __import__("csv").DictReader(open(ROOT / "registers/trial_ledger.csv"))}
     assert len(set(seeds)) == len(seeds) and not {str(s) for s in seeds} & used
     assert len(R.originals()["p2"]) + len(R.originals()["p4"]) + len(R.originals()["p5"]) + len(R.originals()["p6"]) == 43
+
+
+def _piece(d, name, task, ids, **over):
+    import json
+    meta = {"status": "complete", "git": {"dirty": False, "commit": "c"}, "config_hash": "h", "seed": 2027010201}
+    meta.update({k: v for k, v in over.items() if k in meta})
+    if "commit" in over:
+        meta["git"] = {"dirty": over.get("dirty", False), "commit": over["commit"]}
+    (d / name).write_text(json.dumps({"meta": meta, "result": {"task": task, "ids": ids, "rows": [0] * len(ids), "model_sha256": "m", "cpu_hours": 0}}))
+
+
+def test_rerun_merge_refuses_bad_pieces(tmp_path, monkeypatch):
+    import pytest
+    import phase8_rerun as R
+    cfg = R.load_config(R.PLAN)
+    monkeypatch.setattr(R, "DIR", tmp_path)
+    monkeypatch.setattr(R, "tasks", lambda cfg: {"a": 2, "b": 1})
+    d = tmp_path / "chunks"
+    d.mkdir()
+    _piece(d, "a.json", "a", [0, 1]); _piece(d, "b.json", "b", [0])
+    assert set(R.collect(cfg, "h")[0]) == {"a", "b"}
+    for bad in ({"ids": [0]}, {"status": "error"}, {"commit": "other"}, {"commit": "c", "dirty": True}, {"config_hash": "x"}, {"seed": 1}):
+        _piece(d, "a.json", "a", bad.get("ids", [0, 1]), **{k: v for k, v in bad.items() if k != "ids"})
+        with pytest.raises(RuntimeError):
+            R.collect(cfg, "h")
+    _piece(d, "a.json", "a", [0, 1]); _piece(d, "a2.json", "a", [1])
+    with pytest.raises(RuntimeError):
+        R.collect(cfg, "h")
+
+
+def test_rerun_gates_give_back_the_original_decisions():
+    """The original solver-gate and Phase 5 rows, put through the re-run's own gate code, must give the original gates."""
+    import json
+    import phase8_rerun as R
+    cfg, n = R.load_config(R.PLAN), len(R.T.gate_files())
+    names = [x[0] for x in R.P.readings(R.P.load_plan())]
+    ref = json.loads((ROOT / "results/phase2/controls/references.json").read_text())
+    rows = {f"p2.{f}": [{"r": i, "reading": m, "ref": v[m]} for i, m in enumerate(names)] for f, v in ref.items()}
+    rows["p2.power"] = [{"r": i, "file": str(i), "p": {f: 0.0 for f in R.F.SHUFFLES}} for i in range(R.tasks(cfg)["p2.power"])]
+    for r in json.loads((ROOT / "results/phase4/solver_gate.json").read_text())["result"]["rows"]:
+        rows.setdefault("p4." + r["kind"], [None] * (2 * n))[R.T.GENRES.index(r["genre"]) * n + r["i"]] = r
+    for k, by in json.loads((ROOT / "results/phase5/controls/scores_lists.json").read_text()).items():
+        for f, v in by.items():
+            if f == "answers":
+                rows[f"p5.{k}.answers"] = sorted((r for r in v if r["misread"]), key=lambda r: (R.T.GENRES.index(r["genre"]), r["file"]))
+            else:
+                rows[f"p5.{k}.{f}"] = v
+    for s in R.B.STRENGTHS:
+        rows[f"p6.{s}"] = [{"passes": True} if k in ("power", "gaps_ignored") else {"p": 1.0} for k, _, _ in R.C6.units()]
+    new, old = R.gates(rows, cfg)[0], R.originals()
+    for part in ("p4", "p5"):
+        assert new[part].keys() == old[part].keys()
+        for k, v in new[part].items():
+            assert v["passes"] == old[part][k]["passes"] and abs(v["share"] - old[part][k]["share"]) < 1e-12, (part, k)
