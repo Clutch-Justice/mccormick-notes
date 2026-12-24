@@ -1,0 +1,5 @@
+# Phase 8: the author's own check of the reviewers' main findings. Stored results and regenerated made-up ciphers only; no
+# solver run, and the notes enter only through published figures.
+experiment: phase8_checks
+output: phase8/checks.json
+phase5_control_seed: 2026122901
