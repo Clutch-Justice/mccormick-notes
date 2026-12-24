@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase5_report",
     "config_file": "configs/phase5/report.yaml",
-    "config_hash": "167ab14a7bde68eb2d3795ff237a397f8cfdf9555824ea396a4ebf369dded1d0",
+    "config_hash": "d32887d04a900acbe69f378e5b332350f15f1196b80bf84c512397fc3b3141cf",
     "seed": 0,
     "git": {
-      "commit": "0aa0d50966a092a3cc2c79a2fa4ff61f91c80a64",
+      "commit": "79f0277db486593f25be7f7baf1b201c0286dd98",
       "dirty": false
     },
-    "start_utc": "2026-12-24T15:46:29+00:00",
+    "start_utc": "2026-12-24T18:19:11+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-24T15:46:29+00:00",
-    "wall_clock_seconds": 0.455,
+    "end_utc": "2026-12-24T18:19:12+00:00",
+    "wall_clock_seconds": 0.477,
     "status": "complete"
   },
   "config": {
@@ -5199,11 +5199,51 @@
           1
         ],
         "fmt": "pct"
+      },
+      {
+        "id": "P5-353",
+        "label": "CONTROL",
+        "statement": "Phase 8 correction (fourth reviewer): kinds.one_to_one.repeats.list.inside_notes_range",
+        "file": "results/phase8/checks.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "repeats",
+          "list",
+          "inside_notes_range"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P5-354",
+        "label": "CONTROL",
+        "statement": "Phase 8 correction (fourth reviewer): kinds.one_to_one.repeats.list.of",
+        "file": "results/phase8/checks.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "repeats",
+          "list",
+          "of"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P5-355",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction (fourth reviewer): kinds.one_to_one.true_ciphers_as_low",
+        "file": "results/phase8/checks.json",
+        "path": [
+          "kinds",
+          "one_to_one",
+          "true_ciphers_as_low"
+        ],
+        "fmt": "int"
       }
     ]
   },
   "result": {
-    "claims": 352,
+    "claims": 355,
     "unused": [
       "P5-299",
       "P5-300"

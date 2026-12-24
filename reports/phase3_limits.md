@@ -61,7 +61,7 @@ By the preset rule all of these are "no length is enough", because the ambiguity
 ## What this does not show
 
 - **Nothing here is evidence for or against any family.** These are limits on what could be learned, not tests of the notes.
-- "Enough in principle" does not mean a search would find the answer. The project's solver still falls short of its gate and must pass it first.
+- "Enough in principle" does not mean a search would find the answer. When this was written the project's solver fell short of its gate; it passed in the next phase.
 - The abbreviation figures are generous: they assume the rule, the word boundaries and the vocabulary are known and the transcription is right. None of that is true for the notes.
 - The letter-cipher figures assume that every symbol was read correctly. The controls in Phase 5 did not.
 - The groups needed do not rise steadily with vocabulary for running text. Treat those figures as rough sizes, not exact thresholds. All of them are far beyond two pages.
