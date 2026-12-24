@@ -1,0 +1,5 @@
+# Phase 9: the final classification, by the steps in configs/phase9/RULES.md. Reads result files only.
+experiment: phase9_assess
+output: phase9/assessment.json
+structureless: [C1, C2, C3]
+summary_word_limit: 1200
