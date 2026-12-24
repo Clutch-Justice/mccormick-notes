@@ -440,3 +440,58 @@ claims:
   path:
   - cpu_hours
   fmt: g3
+- id: P8-44
+  label: TARGET
+  statement: 'repeat on the notes: decisions'
+  file: results/phase8/repeat.json
+  path:
+  - comparison
+  - decisions
+  fmt: int
+- id: P8-45
+  label: TARGET
+  statement: 'repeat on the notes: decisions the same'
+  file: results/phase8/repeat.json
+  path:
+  - comparison
+  - same
+  fmt: int
+- id: P8-46
+  label: TARGET
+  statement: 'repeat on the notes: readings'
+  file: results/phase8/repeat.json
+  path:
+  - phase5
+  - kinds
+  - one_to_one
+  - readings
+  fmt: int
+- id: P8-47
+  label: EXPLORATORY
+  statement: 'repeat: light abbreviation, smallest p against C3'
+  file: results/phase8/repeat.json
+  path:
+  - phase6
+  - kinds
+  - light
+  - p_min
+  - C3
+  fmt: g3
+- id: P8-48
+  label: EXPLORATORY
+  statement: 'first run: light abbreviation, smallest p against C3'
+  file: results/phase6/exploratory.json
+  path:
+  - kinds
+  - light
+  - p_min
+  - C3
+  fmt: g3
+- id: P8-49
+  label: EXPLORATORY
+  statement: 'repeat: level'
+  file: results/phase8/repeat.json
+  path:
+  - phase6
+  - level
+  fmt: g3

@@ -5,7 +5,7 @@
 
 *An AI model (Claude) planned this work, wrote the code and wrote this report, under the principal investigator's direction. The reviewers were AI agents too, not people. No qualified human reviewer has checked this work.*
 
-**Status: the review is finished, and the control experiments have been run again with new seeds. Not every control decision came out the same. The tests on the notes have not been repeated.**
+**Status: the review is finished. The control experiments have been run again with new seeds, and not every control decision came out the same. The two tests on the notes have been repeated with new seeds, and every outcome was the same.**
 
 ## What was found
 
@@ -84,9 +84,29 @@ After the first three reviews, the principal investigator changed the AI model u
 - **Smaller points, now disclosed or corrected:** the development files named in the Phase 4 settings as used for nothing else were used again for the Phase 6 development check, which is harmless because no other step draws on them; the third control of Phase 6 was added after the Phase 5 results were public; one Phase 7 figure depends on a private input; the corpus record was out of date.
 - **About the re-run:** its tolerance for the Phase 2 gates sits exactly on that same gate's original result; its plan understates how the notes' layout and shuffled characters enter; the new seeds do not change everything; and its checks on the pieces needed to be stricter. The checks and tests were added before the results were read, and the rest is stated in the section above.
 
+## Repeating the tests on the notes
+
+**All {P8-44} outcomes were the same as the first time: {P8-45} of {P8-44}.** At the principal investigator's word, both finished tests were run once more on the notes with new random numbers, on her Mac. The rule in `configs/phase8/repeat.yaml` was committed before the run: the repeat agrees only if the verdict for each cipher kind and the outcome for each abbreviation strength is the same word as before. The first verdicts would have stood in any case.
+
+| Test | First run | Repeat |
+|---|---|---|
+| One symbol per letter | Not supported | Not supported |
+| Several symbols per letter | Inconclusive | Inconclusive |
+| Columns reordered | Inconclusive | Inconclusive |
+| Abbreviated English, each strength (EXPLORATORY) | Not detected | Not detected |
+
+- **Nothing was held back.** No reading of the {P8-46} beat every decoy type for any cipher kind, and no reading passed at any abbreviation strength. No word was worked out.
+- **One near miss was not repeated.** For light abbreviation, the smallest p against the shuffle that keeps letter pairs was {P8-48} the first time, below the level of {P8-49}, and {P8-47} in the repeat, above it. The third, stricter shuffle was far from the level both times.
+- **The reordered-columns numbers are identical in both runs.** The search uses the new random numbers, so the published score range and largest p values being the same suggests it ends at the same place from different starts. Only the published numbers were compared.
+
+What this does not show:
+
+- **Only the random numbers used on the notes were new.** The decoy and true-cipher scores the notes are compared with are the first run's full sets. Those were repeated only at a smaller size, in the section above, where some gates changed.
+- **It is not a new test.** The same code, plans and level were used, so the six ledger rows are not counted trials.
+- **The rule was committed before the run but not yet pushed.** The commit history shows the order; no public timestamp does.
+
 ## Still to do
 
-- **Repeating the tests on the notes.** Only with the principal investigator's word. It would check stability and cannot change a verdict.
 - **Open findings** for the principal investigator: whether theme-level descriptions of other people's methods in the Phase 7 register go further than "methods only"; whether the transcription judgments were compared with the images, two third-party transcriptions published without a recorded licence, a personal detail and differing wording in two documents, and the old text in the public history.
 
 ## How it was done
