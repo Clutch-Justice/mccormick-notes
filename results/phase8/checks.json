@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "experiment": "phase8_checks",
+    "config_file": "configs/phase8/checks.yaml",
+    "config_hash": "6cb9c94750b5ec864b4e0dfcb723446319acc72909c762c29074206f6d839595",
+    "seed": 0,
+    "git": {
+      "commit": "1a627553dc088a414eaa21f7b0bfb628c3959a78",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T15:24:58+00:00",
+    "budget_seconds": 1800.0,
+    "end_utc": "2026-12-24T15:25:11+00:00",
+    "wall_clock_seconds": 13.273,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase8_checks",
+    "output": "phase8/checks.json",
+    "phase5_control_seed": 2026122901
+  },
+  "result": {
+    "kinds": {
+      "one_to_one": {
+        "best_reading_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 7.691716021844474e-05
+        },
+        "best_reading_beats_both_shuffles": true,
+        "smallest_possible_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 7.691716021844474e-05,
+          "C4_light_running": 7.691716021844474e-05,
+          "C4_skeleton_running": 7.691716021844474e-05,
+          "C4_strong_running": 7.691716021844474e-05,
+          "C4m_light_list": 7.691716021844474e-05,
+          "C4m_skeleton_list": 7.691716021844474e-05,
+          "C4m_strong_list": 7.691716021844474e-05
+        },
+        "families_where_a_pass_was_possible": 8,
+        "true_ciphers_as_low": 0,
+        "of_these_search_missed_the_answer": 0,
+        "beats_all_reachable_families_at_once": {
+          "count": 240,
+          "of": 324,
+          "share": 0.7407407407407407,
+          "ci95": [
+            0.6894121392644039,
+            0.7876072981063624
+          ]
+        },
+        "most_as_low_that_still_rejects": 0,
+        "repeats": {
+          "running": {
+            "min": 0.15373352855051248,
+            "median": 0.22082692412589322,
+            "max": 0.33136094674556216,
+            "inside_notes_range": 0,
+            "of": 162
+          },
+          "list": {
+            "min": 0.3692762186115214,
+            "median": 0.4874631268436578,
+            "max": 0.6642011834319527,
+            "inside_notes_range": 11,
+            "of": 162
+          }
+        },
+        "lowest_entropy": 3.830595666664568
+      },
+      "homophonic": {
+        "best_reading_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.0002307514806553342
+        },
+        "best_reading_beats_both_shuffles": false,
+        "smallest_possible_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 7.691716021844474e-05,
+          "C4_light_running": 7.691716021844474e-05,
+          "C4_skeleton_running": 7.691716021844474e-05,
+          "C4_strong_running": 7.691716021844474e-05,
+          "C4m_light_list": 0.0004997501249375312,
+          "C4m_skeleton_list": 0.0004997501249375312,
+          "C4m_strong_list": 7.691716021844474e-05
+        },
+        "families_where_a_pass_was_possible": 6,
+        "true_ciphers_as_low": 40,
+        "of_these_search_missed_the_answer": 9,
+        "beats_all_reachable_families_at_once": {
+          "count": 114,
+          "of": 324,
+          "share": 0.35185185185185186,
+          "ci95": [
+            0.2998759534633675,
+            0.4065647038373089
+          ]
+        },
+        "most_as_low_that_still_rejects": 0,
+        "repeats": {
+          "running": {
+            "min": 0.038291605301914555,
+            "median": 0.07074432729026287,
+            "max": 0.11617647058823533,
+            "inside_notes_range": 0,
+            "of": 162
+          },
+          "list": {
+            "min": 0.0982142857142857,
+            "median": 0.20990188794685782,
+            "max": 0.33234421364985167,
+            "inside_notes_range": 0,
+            "of": 162
+          }
+        },
+        "lowest_entropy": 4.75938740912511
+      },
+      "columns": {
+        "best_reading_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 0.014460426121067611
+        },
+        "best_reading_beats_both_shuffles": false,
+        "smallest_possible_p": {
+          "C2": 7.691716021844474e-05,
+          "C3": 7.691716021844474e-05,
+          "C4_light_running": 7.691716021844474e-05,
+          "C4_skeleton_running": 7.691716021844474e-05,
+          "C4_strong_running": 7.691716021844474e-05,
+          "C4m_light_list": 7.691716021844474e-05,
+          "C4m_skeleton_list": 7.691716021844474e-05,
+          "C4m_strong_list": 7.691716021844474e-05
+        },
+        "families_where_a_pass_was_possible": 8,
+        "true_ciphers_as_low": 4,
+        "of_these_search_missed_the_answer": 4,
+        "beats_all_reachable_families_at_once": {
+          "count": 292,
+          "of": 324,
+          "share": 0.9012345679012346,
+          "ci95": [
+            0.8634374443450792,
+            0.9314594637605427
+          ]
+        },
+        "most_as_low_that_still_rejects": 0
+      }
+    },
+    "notes_repeats": [
+      0.36148148148148146,
+      0.4088235294117647
+    ],
+    "notes_entropy": [
+      4.091372163571068,
+      4.179299095815419
+    ],
+    "strong_list": {
+      "decoys": 2000,
+      "most_decoys_beyond_the_notes": 1,
+      "allowed": 0,
+      "readings_at_most": 9
+    },
+    "disputed_share": 0.10377358490566038
+  }
+}
