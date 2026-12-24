@@ -62,7 +62,7 @@ What held:
 
 - **The one-symbol result.** The published highest score of the notes is below every new true cipher with reading errors: 0 of 162 for running text and 0 of 162 for lists score as low. For several symbols per letter, 28 and 4 do; for reordered columns, 0 and 2. That is the same pattern as the first time.
 - **All other gates,** including every Phase 6 gate and the solver gates for the other two cipher kinds.
-- **Machines agree.** All 141 of 141 units recomputed on the Mac are identical to GitHub's. The pieces, the merge and the Mac used one commit and the same letter model as the first runs. The run took about 68.6 CPU-hours.
+- **Machines agree.** All 141 of 141 units recomputed on the Mac are identical to GitHub's. The pieces and the merge used one commit. The Mac sample was computed one commit earlier, which differs only in a note in the state file. All used the same letter model as the first runs. The run took about 68.6 CPU-hours.
 
 Limits of the re-run, most of them raised by the fourth reviewer:
 
