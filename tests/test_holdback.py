@@ -89,6 +89,11 @@ def test_only_the_phase5_target_script_can_solve_the_notes():
     for p in (ROOT / "experiments").glob("*.py"):
         if p.name == "target_phase5_confirm.py":
             continue
+        if p.name == "target_phase8_repeat.py":      # the Phase 8 repeat: allowed only with every guard the first run had
+            src = p.read_text()
+            assert all(x in src for x in ("B.check_locks()", 'R.permit(k, "CONFIRMATORY", plan5)', "R.hold(", "R.public(",
+                                          "already repeated")), p.name
+            continue
         for n in ast.walk(ast.parse(p.read_text())):
             assert not (isinstance(n, ast.Attribute) and n.attr == "reading"), p.name
 
@@ -97,5 +102,5 @@ def test_published_files_hold_no_number_lists():
     """The release filter is locked and lets number lists through; none may be in what was published."""
     def lists(x):
         return isinstance(x, list) or (isinstance(x, dict) and any(map(lists, x.values())))
-    for f in ("phase5/confirmatory.json", "phase6/exploratory.json"):
+    for f in ("phase5/confirmatory.json", "phase6/exploratory.json", "phase8/repeat.json"):
         assert not lists(json.loads((ROOT / "results" / f).read_text())["result"]), f

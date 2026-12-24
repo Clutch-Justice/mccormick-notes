@@ -103,6 +103,7 @@ What this does not show:
 
 - **Only the random numbers used on the notes were new.** The decoy and true-cipher scores the notes are compared with are the first run's full sets. Those were repeated only at a smaller size, in the section above, where some gates changed.
 - **It is not a new test.** The same code, plans and level were used, so the six ledger rows are not counted trials.
+- **A safety test was failing during the run.** An earlier test allows only the Phase 5 script to solve the notes. The repeat script does so too, with the same guards, and the author had not run that test before the repeat. The test now names the repeat script and checks its guards. Nothing was exposed.
 - **The rule was committed before the run but not yet pushed.** The commit history shows the order; no public timestamp does.
 
 ## Still to do
