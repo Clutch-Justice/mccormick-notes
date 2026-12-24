@@ -2,11 +2,11 @@
 
 | ID | Family | Hypothesis | Source (human / AI / prior work) | Status | Falsified by | Last updated |
 |---|---|---|---|---|---|---|
-| H1 | Cipher | The notes are a true cipher | FBI 2011 framing | Open | Phase 2 controls, Phase 5 | 2026-12-23 |
-| H2 | Shorthand | The notes are a personal abbreviation or shorthand system | Prior work (e.g. Pelling 2016) | Open | Phase 2 controls, Phase 5 | 2026-12-23 |
-| H3 | Lists | The notes are structured lists in idiosyncratic notation | FBI (circled segments read as a to-do list, per 2012 reporting) | Open | Phase 5 | 2026-12-10 |
-| H4 | Mixed | Combination of H1 to H3 | Protocol | Open | Phase 5 | 2026-12-10 |
-| H5 | No system | No consistent system | Family account (2012 reporting) | Open | Phase 2 controls | 2026-12-10 |
+| H1 | Cipher | The notes are a true cipher | FBI 2011 framing | Open | Not by any test run so far; Phase 5 tested only simple letter ciphers | 2026-12-24 |
+| H2 | Shorthand | The notes are a personal abbreviation or shorthand system | Prior work (e.g. Pelling 2016) | Open | Not by any test run so far; Phase 6 tested only three abbreviation rules | 2026-12-24 |
+| H3 | Lists | The notes are structured lists in idiosyncratic notation | FBI (circled segments read as a to-do list, per 2012 reporting) | Open | Not tested | 2026-12-24 |
+| H4 | Mixed | Combination of H1 to H3 | Protocol | Open | Not tested | 2026-12-24 |
+| H5 | No system | No consistent system | Family account (2012 reporting) | Open | Not tested; the structure found in Phase 2 fits H5 too | 2026-12-24 |
 
 Phase 0 (2026-12-22) tested no hypothesis. All five families remain open.
 

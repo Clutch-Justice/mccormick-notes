@@ -1329,3 +1329,73 @@ claims:
   path:
   - compared
   fmt: int
+- id: P6-124
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.relabel.C3.share'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - C3
+  - share
+  fmt: pct
+- id: P6-125
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.relabel.C3.ci95.0'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - C3
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-126
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.relabel.C3.ci95.1'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - relabel
+  - C3
+  - ci95
+  - 1
+  fmt: pct
+- id: P6-127
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.near.C3.share'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - near
+  - C3
+  - share
+  fmt: pct
+- id: P6-128
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.near.C3.ci95.0'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - near
+  - C3
+  - ci95
+  - 0
+  fmt: pct
+- id: P6-129
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strengths.light.near.C3.ci95.1'
+  file: results/phase6/development.json
+  path:
+  - strengths
+  - light
+  - near
+  - C3
+  - ci95
+  - 1
+  fmt: pct

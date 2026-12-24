@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase0_report",
     "config_file": "configs/phase0/report.yaml",
-    "config_hash": "d9cb8fa462981e46ad923f3639636960ad46795fd59fa0259ade6ac6206bd73b",
+    "config_hash": "f073b0a787317d86651de6d7525a429df6113d10a471b9913584e537f5474501",
     "seed": 0,
     "git": {
-      "commit": "3b406d62c4c13b4d26c12cbf9b0a6f1a092793e5",
-      "dirty": false
+      "commit": "c378fcbfe2f7b29e944cc6a92e15ecb4a0baeef2",
+      "dirty": true
     },
-    "start_utc": "2026-12-22T19:54:18+00:00",
+    "start_utc": "2026-12-24T15:28:01+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-22T19:54:18+00:00",
-    "wall_clock_seconds": 0.045,
+    "end_utc": "2026-12-24T15:28:01+00:00",
+    "wall_clock_seconds": 0.108,
     "status": "complete"
   },
   "config": {
@@ -214,19 +214,6 @@
         "fmt": "pct"
       },
       {
-        "id": "P0-18",
-        "label": "OBSERVATION",
-        "statement": "Configurations run against the real notes so far",
-        "file": "registers/trial_ledger.csv",
-        "csv": {
-          "count_where": [
-            "counts_toward_denominator",
-            "1"
-          ]
-        },
-        "fmt": "int"
-      },
-      {
         "id": "P0-19",
         "label": "OBSERVATION",
         "statement": "Self-test replicates compared between the Mac and a GitHub runner",
@@ -270,7 +257,7 @@
     ]
   },
   "result": {
-    "claims": 22,
+    "claims": 21,
     "unused": []
   }
 }

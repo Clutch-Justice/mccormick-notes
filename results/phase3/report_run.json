@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase3_report",
     "config_file": "configs/phase3/report.yaml",
-    "config_hash": "7d1b403a9a949c2ffe0fe2d5e6905cc3a52d362e6ad5b57c222429a3186966e5",
+    "config_hash": "8bfff31e252bcf4c23cba70fccf11bf57801bfe9b27584fcfe84bb4f16094e3f",
     "seed": 0,
     "git": {
-      "commit": "c8ceb68dd63431cc407f09f929a86ada04fc2506",
-      "dirty": false
+      "commit": "c378fcbfe2f7b29e944cc6a92e15ecb4a0baeef2",
+      "dirty": true
     },
-    "start_utc": "2026-12-22T21:09:11+00:00",
+    "start_utc": "2026-12-24T15:28:03+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-22T21:09:11+00:00",
-    "wall_clock_seconds": 0.302,
+    "end_utc": "2026-12-24T15:28:04+00:00",
+    "wall_clock_seconds": 0.779,
     "status": "complete"
   },
   "config": {
@@ -61,7 +61,7 @@
           "needed_letters",
           "none"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-4",
@@ -74,7 +74,7 @@
           "one_to_one",
           "worst_needed"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-5",
@@ -88,7 +88,7 @@
           "needed_letters",
           "none"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-6",
@@ -101,7 +101,7 @@
           "homophonic",
           "worst_needed"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-7",
@@ -115,7 +115,7 @@
           "needed_letters",
           "none"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-8",
@@ -128,7 +128,7 @@
           "one_to_one_plus_columns",
           "worst_needed"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-9",
@@ -166,7 +166,7 @@
           "running_1000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-12",
@@ -178,7 +178,7 @@
           "list_1000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-13",
@@ -190,7 +190,7 @@
           "running_5000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-14",
@@ -202,7 +202,7 @@
           "list_5000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-15",
@@ -214,7 +214,7 @@
           "running_20000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-16",
@@ -226,7 +226,7 @@
           "list_20000",
           "needed_groups"
         ],
-        "fmt": "int"
+        "fmt": "ceil"
       },
       {
         "id": "P3-17",

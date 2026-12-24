@@ -21,7 +21,6 @@ claims:
   - {id: P0-15, label: OBSERVATION, statement: "Homophonic ciphers where the search scored at least as well as the truth", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, reached_truth], fmt: int}
   - {id: P0-16, label: OBSERVATION, statement: "Lower 95% limit, homophonic", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, ci95_low], fmt: pct}
   - {id: P0-17, label: OBSERVATION, statement: "Upper 95% limit, homophonic", file: results/phase0/selftest_mac/merged.json, path: [summary, homophonic, ci95_high], fmt: pct}
-  - {id: P0-18, label: OBSERVATION, statement: "Configurations run against the real notes so far", file: registers/trial_ledger.csv, csv: {count_where: [counts_toward_denominator, "1"]}, fmt: int}
   - {id: P0-19, label: OBSERVATION, statement: "Self-test replicates compared between the Mac and a GitHub runner", file: results/phase0/selftest_parity.json, path: [replicates], fmt: int}
   - {id: P0-20, label: OBSERVATION, statement: "Replicates that differed between the machines", file: results/phase0/selftest_parity.json, path: [different], reduce: len, fmt: int}
   - {id: P0-21, label: OBSERVATION, statement: "Same commit, same model and no differing replicate", file: results/phase0/selftest_parity.json, path: [identical], fmt: yesno}

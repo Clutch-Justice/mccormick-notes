@@ -30,6 +30,10 @@ See [STATE.md](STATE.md). Classification: not yet assessed.
 
 The protocol is in [CLAUDE.md](CLAUDE.md). Work runs in gated phases, scoring rules are committed in [PREREGISTRATION.md](PREREGISTRATION.md) before any decoding attempt, every configuration is logged in `registers/trial_ledger.csv`, and failed experiments are published alongside successes.
 
+## Use of AI
+
+An AI model (Claude) wrote the plans, code, transcription judgments and reports, under the direction of the principal investigator, who made the decisions at each gate. The Phase 8 review was done by three AI agents, not by people. No qualified human expert has reviewed this work yet. If you are one, please do.
+
 ## Get involved
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Especially useful: statistics, forensic linguistics, research on nonstandard and invented writing systems, classical cryptography, and careful transcription. If you have ever seen writing like Ricky's anywhere else, send it to the FBI (address in SENSITIVE_FINDINGS.md), not to this repository.

@@ -1433,3 +1433,35 @@ claims:
   - PT
   - 1
   fmt: g3
+- id: P2-149
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strong_list.decoys'
+  file: results/phase8/checks.json
+  path:
+  - strong_list
+  - decoys
+  fmt: int
+- id: P2-150
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strong_list.readings_at_most'
+  file: results/phase8/checks.json
+  path:
+  - strong_list
+  - readings_at_most
+  fmt: int
+- id: P2-151
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strong_list.most_decoys_beyond_the_notes'
+  file: results/phase8/checks.json
+  path:
+  - strong_list
+  - most_decoys_beyond_the_notes
+  fmt: int
+- id: P2-152
+  label: OBSERVATION
+  statement: 'Phase 8 correction: strong_list.allowed'
+  file: results/phase8/checks.json
+  path:
+  - strong_list
+  - allowed
+  fmt: int

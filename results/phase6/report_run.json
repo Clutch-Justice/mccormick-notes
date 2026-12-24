@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase6_report",
     "config_file": "configs/phase6/report.yaml",
-    "config_hash": "8e28a1c863572fcf94743d7efc3aad0ef6715038c96d4c4cdc9ebc2908c54db8",
+    "config_hash": "3d8a8f02c359e0dd48460eafe5065b41ae73526a5d41ba319f2c8f567e197385",
     "seed": 0,
     "git": {
-      "commit": "a81854d5c05e415c66a6ffef1e128eec074f0391",
-      "dirty": false
+      "commit": "c378fcbfe2f7b29e944cc6a92e15ecb4a0baeef2",
+      "dirty": true
     },
-    "start_utc": "2026-12-23T21:10:22+00:00",
+    "start_utc": "2026-12-24T15:28:06+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-23T21:10:22+00:00",
-    "wall_clock_seconds": 0.41,
+    "end_utc": "2026-12-24T15:28:07+00:00",
+    "wall_clock_seconds": 1.503,
     "status": "complete"
   },
   "config": {
@@ -1715,11 +1715,99 @@
           "compared"
         ],
         "fmt": "int"
+      },
+      {
+        "id": "P6-124",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.relabel.C3.share",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "relabel",
+          "C3",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P6-125",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.relabel.C3.ci95.0",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "relabel",
+          "C3",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P6-126",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.relabel.C3.ci95.1",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "relabel",
+          "C3",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P6-127",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.near.C3.share",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "near",
+          "C3",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P6-128",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.near.C3.ci95.0",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "near",
+          "C3",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P6-129",
+        "label": "OBSERVATION",
+        "statement": "Phase 8 correction: strengths.light.near.C3.ci95.1",
+        "file": "results/phase6/development.json",
+        "path": [
+          "strengths",
+          "light",
+          "near",
+          "C3",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
       }
     ]
   },
   "result": {
-    "claims": 123,
+    "claims": 129,
     "unused": []
   }
 }

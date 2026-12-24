@@ -54,13 +54,37 @@ claims:
   fmt: int
 - id: P7-6
   label: OBSERVATION
+  statement: reasons.SOURCE_UNAVAILABLE
+  file: results/phase7/audit.json
+  path:
+  - reasons
+  - SOURCE_UNAVAILABLE
+  fmt: int
+- id: P7-7
+  label: OBSERVATION
+  statement: reasons.SOURCE_NOT_VIEWED
+  file: results/phase7/audit.json
+  path:
+  - reasons
+  - SOURCE_NOT_VIEWED
+  fmt: int
+- id: P7-8
+  label: OBSERVATION
+  statement: reasons.SOURCE_NOT_READ
+  file: results/phase7/audit.json
+  path:
+  - reasons
+  - SOURCE_NOT_READ
+  fmt: int
+- id: P7-9
+  label: OBSERVATION
   statement: reasons.DISCRETIONARY
   file: results/phase7/audit.json
   path:
   - reasons
   - DISCRETIONARY
   fmt: int
-- id: P7-7
+- id: P7-10
   label: OBSERVATION
   statement: reasons.NO_METHOD
   file: results/phase7/audit.json
@@ -68,14 +92,14 @@ claims:
   - reasons
   - NO_METHOD
   fmt: int
-- id: P7-8
+- id: P7-11
   label: OBSERVATION
   statement: system_claims
   file: results/phase7/audit.json
   path:
   - system_claims
   fmt: int
-- id: P7-9
+- id: P7-12
   label: CONTROL
   statement: hidden_letters.groups_with_author_alternatives
   file: results/phase7/audit.json
@@ -83,7 +107,7 @@ claims:
   - hidden_letters
   - groups_with_author_alternatives
   fmt: int
-- id: P7-10
+- id: P7-13
   label: CONTROL
   statement: hidden_letters.author_alternatives
   file: results/phase7/audit.json
@@ -91,7 +115,7 @@ claims:
   - hidden_letters
   - author_alternatives
   fmt: int
-- id: P7-11
+- id: P7-14
   label: CONTROL
   statement: hidden_letters.alternatives_that_fit
   file: results/phase7/audit.json
@@ -99,7 +123,7 @@ claims:
   - hidden_letters
   - alternatives_that_fit
   fmt: int
-- id: P7-12
+- id: P7-15
   label: CONTROL
   statement: hidden_letters.words
   file: results/phase7/audit.json
@@ -107,7 +131,7 @@ claims:
   - hidden_letters
   - words
   fmt: int
-- id: P7-13
+- id: P7-16
   label: CONTROL
   statement: hidden_letters.share_ambiguous
   file: results/phase7/audit.json
@@ -115,7 +139,7 @@ claims:
   - hidden_letters
   - share_ambiguous
   fmt: pct
-- id: P7-14
+- id: P7-17
   label: CONTROL
   statement: hidden_letters.most_words_for_one_form
   file: results/phase7/audit.json
@@ -123,7 +147,7 @@ claims:
   - hidden_letters
   - most_words_for_one_form
   fmt: int
-- id: P7-15
+- id: P7-18
   label: OBSERVATION
   statement: links_withheld
   file: results/phase7/audit.json

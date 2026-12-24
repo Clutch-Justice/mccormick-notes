@@ -1,0 +1,37 @@
+id,reviewers,severity,finding,author_check,response,action
+F01,"R1,R2,R3",CRITICAL,Phase 5 report names the wrong cipher kind as coming closest to beating the shuffles; one symbol per letter beat both in its best reading,recomputed,"ACCEPTED, FIXED",Sentence corrected and the result stated. The verdict did not depend on it.
+F02,"R1,R2",MAJOR,"The one-symbol-per-letter verdict assumes that five percent of symbols are misread; it weakens at higher rates, and more characters than that are disputed",recomputed at full size,"ACCEPTED, DISCLOSED",New control run logged; limit stated in the Phase 5 report and the hypothesis register. Verdict not re-judged.
+F03,R3,MAJOR,Two register entries repeat speculation about a personal condition of the writer,checked in files,"ACCEPTED, FIXED",Text removed and disclosed. The earlier text is still in the public history; the principal investigator decides about that.
+F04,R3,MAJOR,"Withheld sources can probably still be found, including one whose author needs protection",checked in files,"ACCEPTED, FIXED","Dates, places and identifying details cut from every withheld entry."
+F05,R3,MAJOR,Links withheld inconsistently for readings that give places or routes,checked against private copies of the register,"ACCEPTED, FIXED",Rule widened; more sources withheld.
+F06,R3,MAJOR,"The one VALID BUT NONUNIQUE label rests on overlapping rules, and a step of the committed audit rules was skipped",checked in files,"ACCEPTED, DISCLOSED","Both stated in the Phase 7 report. Label kept, with the other possible label named."
+F07,R3,MAJOR,AI authorship is missing from the README and several reports,checked in files,"ACCEPTED, FIXED",Statement added to the README and every report.
+F08,R1,MAJOR,Phase 2 blames the length of the notes for failures caused by the test itself,reasoned from the stored threshold and later gates; reviewer simulation not repeated,"ACCEPTED, FIXED",Explanation corrected. Labels kept.
+F09,R1,MAJOR,Phase 2 gives the wrong reason for the split verdict on heavily shortened lists,recomputed,"ACCEPTED, FIXED",Explanation corrected. Verdict kept.
+F10,"R1,R2",MAJOR,"Phase 5 true ciphers were not matched to the repetition of the notes, although the list decoys were",recomputed,"ACCEPTED, DISCLOSED",Figures added to the Phase 5 report. Both reviewers found by simulation that matched list ciphers still score above the notes.
+F11,R1,MAJOR,Phase 5 does not mention that Phase 2 already told the notes apart from its several-symbols design,recomputed,"ACCEPTED, FIXED",Added to the Phase 5 report. Verdict kept.
+F12,R1,MAJOR,Reordered columns is inconclusive because the search missed some true ciphers,recomputed,"ACCEPTED, FIXED",Added to the Phase 5 report.
+F13,R1,MAJOR,Phase 3 overstates what two pages could show for several symbols per letter,checked in files,"ACCEPTED, FIXED",Forward note added.
+F14,"R1,R3",MINOR,"For several symbols per letter, two list decoy types had too few decoys for a pass to be possible",recomputed,"ACCEPTED, DISCLOSED",Footnote added.
+F15,R1,MINOR,The chance of beating all decoy types at once was not reported,recomputed,"ACCEPTED, DISCLOSED",Added to the Phase 5 report.
+F16,"R1,R2",MINOR,"The rule ""lower than ninety-nine percent"" in practice means lower than every true cipher",recomputed,"ACCEPTED, DISCLOSED",Effective rule stated.
+F17,R1,MINOR,The case for the third control in Amendment 2 is weakest for light abbreviation,checked in results,"ACCEPTED, DISCLOSED",Development rates added to the Phase 6 report.
+F18,R1,MINOR,Some Phase 2 power intervals ignore that all positives come from one reading,read,"ACCEPTED, DISCLOSED",Noted in the Phase 8 report.
+F19,R1,MINOR,A transcriber may resolve unclear characters toward strings already seen,judgment,"ACCEPTED, DISCLOSED",Caveat added to Phase 2. A blind second transcription would test it.
+F20,R2,MINOR,"Tests would not catch several reversed comparisons, including one that would publish a held result",repeated in a throwaway copy,"ACCEPTED, FIXED",Tests added and shown to catch four of the planted mistakes.
+F21,R2,MINOR,"The function that solves the notes has no guard of its own, and the release filter lets number lists through",read,"ACCEPTED, DISCLOSED",Both files are locked. Tests added that no other script calls the function and that published files hold no lists.
+F22,R2,MINOR,Chunk commits and hashes are not recorded in the gate files on main,read,OPEN,To be recorded in the new-seed re-run.
+F23,R2,MINOR,"The lock leaves out three supporting files, and the target run does not record the model hash",read,OPEN,Locked runs are finished. To be recorded in the new-seed re-run. The reviewer rebuilt the model and got the same hash.
+F24,R2,MINOR,"Small departures in shuffles, misreading rate and letter counts",read,"ACCEPTED, DISCLOSED",Noted in the Phase 8 report. The reviewer measured them as negligible.
+F25,R2,MINOR,Phase 2 reuses some random streams for different purposes,read,OPEN,Separate streams to be used in the new-seed re-run.
+F26,R3,MINOR,A Phase 0 figure would change if the report were regenerated,reproduced,"ACCEPTED, FIXED",Figure replaced by a statement about that phase only.
+F27,R3,MINOR,The record of the check on the transcription judgments does not say whether images were compared,checked in files,OPEN,Only the principal investigator can say. Until then the Phase 5 report says it is not recorded.
+F28,R3,MINOR,The raised compute cap is not explained in the Phase 4 report,checked in files,"ACCEPTED, FIXED",Note added.
+F29,R3,MINOR,NOT ASSESSED was widened to sources that were found but not examined,checked in files,"ACCEPTED, FIXED",The two cases are now counted separately.
+F30,R3,MINOR,Some rates lack intervals,checked in files,"ACCEPTED, DISCLOSED",Listed in the Phase 8 report. Phase 9 will use only figures that have intervals.
+F31,R3,MINOR,"Phase 3 needed lengths are rounded down, and groups needed do not rise steadily with vocabulary",recomputed,"ACCEPTED, FIXED",Rounded up; note added.
+F32,R3,MINOR,"The trial ledger has no rows for pilots, development and sample runs",checked in files,"ACCEPTED, DISCLOSED",Logging rule stated in the Phase 8 report: the ledger lists tests of the notes and the control runs that judge them.
+F33,R3,MINOR,Commit times cannot prove the claimed order of work,judgment,"ACCEPTED, DISCLOSED",Stated in the Phase 8 report.
+F34,R3,MINOR,Full copies of two third-party transcriptions are public without a recorded licence,checked in files,OPEN,For the principal investigator to decide.
+F35,R3,MINOR,The hypothesis register names tests that did not test those hypotheses,checked in files,"ACCEPTED, FIXED",Column corrected.
+F36,R3,MINOR,"The code of conduct includes a personal detail the project does not need, and two documents word the cause of death differently",checked in files,OPEN,"Written before this work began, and one file is locked. For the principal investigator to decide."

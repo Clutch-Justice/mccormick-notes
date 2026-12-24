@@ -7,16 +7,26 @@ from __future__ import annotations
 
 import csv
 import json
+import math
 import re
 from pathlib import Path
 from typing import Dict, List
 
 from . import VENDOR  # noqa: F401
-from zodiac.phase9 import build_claims, fmt, reduce_vals, resolve  # noqa: F401
+from zodiac.phase9 import build_claims as _build_claims, fmt, reduce_vals, resolve  # noqa: F401
 
 PLACEHOLDER = re.compile(r"\{([A-Z][0-9]+-[0-9]+)\}")
 # "Phase N", "Section N(A)", "page N", "HN"/"CN" hypothesis and control names, and heading ordinals are names, not results
 _NAMES = re.compile(r"`[^`]*`|<!--.*?-->|\b(?:[Pp]hases?|[Ss]ections?|[Pp]ages?) \d+[A-Z]?\b|\b[HC]\d\b", re.S)
+
+
+def build_claims(root: Path, spec: List[Dict]) -> Dict[str, Dict]:
+    """The vendored claims plus the format `ceil`, for amounts that are needed and must not be rounded down."""
+    up = {c["id"] for c in spec if c.get("fmt") == "ceil"}
+    out = _build_claims(root, [{**c, "fmt": "raw"} if c["id"] in up else c for c in spec])
+    for k in up:
+        out[k]["text"] = str(math.ceil(float(out[k]["text"])))
+    return out
 
 
 def render(template: str, claims: Dict[str, Dict]) -> tuple[str, List[str]]:
