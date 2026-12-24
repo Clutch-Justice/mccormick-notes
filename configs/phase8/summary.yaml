@@ -1,0 +1,3 @@
+# Phase 8: counts from the findings register.
+experiment: phase8_summary
+output: phase8/summary.json

@@ -3604,3 +3604,537 @@ claims:
   - list
   - at_or_below
   fmt: int
+- id: P5-301
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.columns.true_ciphers_as_low'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - columns
+  - true_ciphers_as_low
+  fmt: int
+- id: P5-302
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.columns.of_these_search_missed_the_answer'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - columns
+  - of_these_search_missed_the_answer
+  fmt: int
+- id: P5-303
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.homophonic.lowest_entropy'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - lowest_entropy
+  fmt: g3
+- id: P5-304
+  label: OBSERVATION
+  statement: 'Phase 8 correction: notes_entropy.1'
+  file: results/phase8/checks.json
+  path:
+  - notes_entropy
+  - 1
+  fmt: g3
+- id: P5-305
+  label: OBSERVATION
+  statement: 'Phase 8 correction: disputed_share'
+  file: results/phase8/checks.json
+  path:
+  - disputed_share
+  fmt: pct
+- id: P5-306
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.running.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - running
+  - at_or_below_notes
+  fmt: int
+- id: P5-307
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.running.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - running
+  - of
+  fmt: int
+- id: P5-308
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.running.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-309
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.running.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-310
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.list.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - list
+  - at_or_below_notes
+  fmt: int
+- id: P5-311
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.list.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - list
+  - of
+  fmt: int
+- id: P5-312
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.list.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-313
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r50.list.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r50
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-314
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.running.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - running
+  - at_or_below_notes
+  fmt: int
+- id: P5-315
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.running.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - running
+  - of
+  fmt: int
+- id: P5-316
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.running.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-317
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.running.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-318
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.list.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - list
+  - at_or_below_notes
+  fmt: int
+- id: P5-319
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.list.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - list
+  - of
+  fmt: int
+- id: P5-320
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.list.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-321
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r75.list.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r75
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-322
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.running.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - at_or_below_notes
+  fmt: int
+- id: P5-323
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.running.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - of
+  fmt: int
+- id: P5-324
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.running.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-325
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.running.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-326
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.list.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - list
+  - at_or_below_notes
+  fmt: int
+- id: P5-327
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.list.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - list
+  - of
+  fmt: int
+- id: P5-328
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.list.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-329
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r100.list.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r100
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-330
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.running.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - at_or_below_notes
+  fmt: int
+- id: P5-331
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.running.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - of
+  fmt: int
+- id: P5-332
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.running.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-333
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.running.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - running
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-334
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.list.at_or_below_notes'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - list
+  - at_or_below_notes
+  fmt: int
+- id: P5-335
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.list.of'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - list
+  - of
+  fmt: int
+- id: P5-336
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.list.ci95.0'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - list
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-337
+  label: CONTROL
+  statement: 'Phase 8 correction: rates.r150.list.ci95.1'
+  file: results/phase8/error_rates.json
+  path:
+  - rates
+  - r150
+  - list
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-338
+  label: OBSERVATION
+  statement: 'Phase 8 correction: notes_repeats.0'
+  file: results/phase8/checks.json
+  path:
+  - notes_repeats
+  - 0
+  fmt: pct
+- id: P5-339
+  label: OBSERVATION
+  statement: 'Phase 8 correction: notes_repeats.1'
+  file: results/phase8/checks.json
+  path:
+  - notes_repeats
+  - 1
+  fmt: pct
+- id: P5-340
+  label: CONTROL
+  statement: 'Phase 8 correction: kinds.one_to_one.repeats.running.median'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - one_to_one
+  - repeats
+  - running
+  - median
+  fmt: pct
+- id: P5-341
+  label: CONTROL
+  statement: 'Phase 8 correction: kinds.one_to_one.repeats.list.median'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - one_to_one
+  - repeats
+  - list
+  - median
+  fmt: pct
+- id: P5-342
+  label: CONTROL
+  statement: 'Phase 8 correction: kinds.homophonic.repeats.running.median'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - repeats
+  - running
+  - median
+  fmt: pct
+- id: P5-343
+  label: CONTROL
+  statement: 'Phase 8 correction: kinds.homophonic.repeats.list.median'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - repeats
+  - list
+  - median
+  fmt: pct
+- id: P5-344
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.one_to_one.beats_all_reachable_families_at_once.share'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - one_to_one
+  - beats_all_reachable_families_at_once
+  - share
+  fmt: pct
+- id: P5-345
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.one_to_one.beats_all_reachable_families_at_once.ci95.0'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - one_to_one
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-346
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.one_to_one.beats_all_reachable_families_at_once.ci95.1'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - one_to_one
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-347
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.columns.beats_all_reachable_families_at_once.share'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - columns
+  - beats_all_reachable_families_at_once
+  - share
+  fmt: pct
+- id: P5-348
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.columns.beats_all_reachable_families_at_once.ci95.0'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - columns
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-349
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.columns.beats_all_reachable_families_at_once.ci95.1'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - columns
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 1
+  fmt: pct
+- id: P5-350
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.homophonic.beats_all_reachable_families_at_once.share'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - beats_all_reachable_families_at_once
+  - share
+  fmt: pct
+- id: P5-351
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.homophonic.beats_all_reachable_families_at_once.ci95.0'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 0
+  fmt: pct
+- id: P5-352
+  label: OBSERVATION
+  statement: 'Phase 8 correction: kinds.homophonic.beats_all_reachable_families_at_once.ci95.1'
+  file: results/phase8/checks.json
+  path:
+  - kinds
+  - homophonic
+  - beats_all_reachable_families_at_once
+  - ci95
+  - 1
+  fmt: pct
