@@ -1,0 +1,62 @@
+# Phase 8 re-run with new seeds: plan -> matrix of chunks -> merge and comparison -> results branch. Runs only when
+# run/phase8-rerun is pushed. Decoys and known answers only; the notes are never solved here.
+name: phase8-rerun
+on:
+  push:
+    branches: [run/phase8-rerun]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(python3 -c 'import json;print(json.dumps(json.load(open("configs/ci/phase8_matrix.json"))))')" >> "$GITHUB_OUTPUT"
+  chunk:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - run: python experiments/phase8_rerun.py --mode chunk --seed 2027010201 --config configs/phase8/rerun.yaml --task ${{ matrix.task }} --part ${{ matrix.part }} --parts ${{ matrix.parts }} --n-jobs 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.task }}-${{ matrix.part }}
+          path: results/phase8/rerun/chunks/
+          retention-days: 90
+  merge:
+    needs: [chunk]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.18"
+      - run: python -m pip install --no-deps -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: results/phase8/rerun/chunks
+      - run: python experiments/phase8_rerun.py --mode merge --seed 2027010201 --config configs/phase8/rerun.yaml
+      - name: Push results branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B results/phase8-rerun
+          git add -f results/phase8/rerun
+          git commit -m "Actions: phase 8 re-run (run ${{ github.run_id }}, commit ${{ github.sha }})"
+          git push -f origin results/phase8-rerun

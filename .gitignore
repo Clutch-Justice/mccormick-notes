@@ -23,3 +23,4 @@ build/
 # Phase 5 control pieces: kept on the results/phase5-controls branch, not on main
 results/phase5/controls/chunks/
 results/phase6/controls/chunks/
+results/phase8/rerun/chunks/

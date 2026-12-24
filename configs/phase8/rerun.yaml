@@ -1,0 +1,28 @@
+# PHASE 8 RE-RUN, STEP 1: MADE-UP TEXTS WITH NEW SEEDS. 2026-12-24. Committed before any unit is run.
+# Same locked functions, same settings, new random numbers, on a fresh GitHub checkout. The notes are not run: they enter
+# only through the score range already published for Phase 5. Nothing here can change a verdict.
+experiment: phase8_rerun
+budget_seconds: 10800
+seeds: {p2: 2027010201, p2_power: 2027010202, p2_shuffles: 2027010203, p4: 2027010204, p5: 2027010205, p6: 2027010206}
+# separate seeds for the three uses in Phase 2, which shared random streams the first time (finding F26)
+
+parts_of_the_rerun:
+  p2: "Phase 2 decoys and power gate, full size"
+  p4: "solver gate, full size"
+  p5: "Phase 5 decoys at first-stage size, 2000 per cipher kind and decoy type (the 8 final types), and the true ciphers with reading errors. The full 13000 are not repeated, to save about 300 CPU-hours."
+  p6: "Phase 6 gate, full size"
+decoys_p5: 2000
+
+compare:               # fixed in advance
+  with: "the original result at the same size: Phase 2 gate, solver gate, Phase 5 first stage with the amended lists, Phase 6 gate"
+  decision: "each pass or fail, 43 in all: 13 + 3 + 24 + 3"
+  same: "the decision is the same both times"
+  close_call: "the decision differs, and the share it rests on is within `near` of its threshold in both runs"
+  not_reproduced: "the decision differs otherwise"
+  near: {p2: 0.10, p4: 0.03, p5: 0.10, p6: 0.03}
+  conclusion: "the controls are called stable only if nothing is not_reproduced. Every changed decision is named in the report."
+  rejection: "for each cipher kind, whether the published highest score of the notes is still below every new true cipher in both genres. Descriptive."
+limits: "The same source files are used, with new passages, keys, layouts and errors. This tests chance variation, not the choice of texts."
+
+mac_sample: 3          # first units of every task, recomputed on the Mac and compared exactly
+run: {matrix: {workers: 4, max_job_hours: 0.75, safety: 1.25}, max_cpu_hours: 130}
