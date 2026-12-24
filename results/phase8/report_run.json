@@ -2,16 +2,16 @@
   "meta": {
     "experiment": "phase8_report",
     "config_file": "configs/phase8/report.yaml",
-    "config_hash": "e346238e7673cb6a9b255a641253a4ee56f7ec7ab4a3558c196a92b3814c551c",
+    "config_hash": "64b06d5d9fa3d4e282fcc9eebc7d039c75987b36b3702a9031f5d6e83a713bba",
     "seed": 0,
     "git": {
-      "commit": "79f0277db486593f25be7f7baf1b201c0286dd98",
+      "commit": "14d74c57e9b36d22cdcaf512c7b4072fe6d72ad2",
       "dirty": false
     },
-    "start_utc": "2026-12-24T18:19:13+00:00",
+    "start_utc": "2026-12-24T18:52:58+00:00",
     "budget_seconds": 1800.0,
-    "end_utc": "2026-12-24T18:19:13+00:00",
-    "wall_clock_seconds": 0.439,
+    "end_utc": "2026-12-24T18:52:58+00:00",
+    "wall_clock_seconds": 0.478,
     "status": "complete"
   },
   "config": {
@@ -199,11 +199,398 @@
           1
         ],
         "fmt": "pct"
+      },
+      {
+        "id": "P8-15",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.not_reproduced",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "not_reproduced"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-16",
+        "label": "CONTROL",
+        "statement": "re-run: decisions",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "decisions"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-17",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.close_call",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "close_call"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-18",
+        "label": "CONTROL",
+        "statement": "re-run: outcomes.same",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "outcomes",
+          "same"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-19",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C4_strong_list.first.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C4_strong_list",
+          "first",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-20",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C4_strong_list.again.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C4_strong_list",
+          "again",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-21",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C4_strong_list.again.ci95.0",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C4_strong_list",
+          "again",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-22",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C4_strong_list.again.ci95.1",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C4_strong_list",
+          "again",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-23",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C5_mono_list.first.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C5_mono_list",
+          "first",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-24",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C5_mono_list.again.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C5_mono_list",
+          "again",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-25",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C5_mono_list.again.ci95.0",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C5_mono_list",
+          "again",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-26",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p2.C5_mono_list.again.ci95.1",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p2",
+          "C5_mono_list",
+          "again",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-27",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p4.columns.first.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p4",
+          "columns",
+          "first",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-28",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p4.columns.again.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p4",
+          "columns",
+          "again",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-29",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p4.columns.again.ci95.0",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p4",
+          "columns",
+          "again",
+          "ci95",
+          0
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-30",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p4.columns.again.ci95.1",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p4",
+          "columns",
+          "again",
+          "ci95",
+          1
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-31",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p5.homophonic.C4m_strong_list.first.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p5",
+          "homophonic.C4m_strong_list",
+          "first",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-32",
+        "label": "CONTROL",
+        "statement": "re-run: comparison.p5.homophonic.C4m_strong_list.again.share",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "comparison",
+          "p5",
+          "homophonic.C4m_strong_list",
+          "again",
+          "share"
+        ],
+        "fmt": "pct"
+      },
+      {
+        "id": "P8-33",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.one_to_one.as_low.running.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "one_to_one",
+          "as_low",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-34",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.one_to_one.as_low.running.n",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "one_to_one",
+          "as_low",
+          "running",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-35",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.one_to_one.as_low.list.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "one_to_one",
+          "as_low",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-36",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.one_to_one.as_low.list.n",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "one_to_one",
+          "as_low",
+          "list",
+          "n"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-37",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.homophonic.as_low.running.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "homophonic",
+          "as_low",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-38",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.homophonic.as_low.list.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "homophonic",
+          "as_low",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-39",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.columns.as_low.running.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "columns",
+          "as_low",
+          "running",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-40",
+        "label": "CONTROL",
+        "statement": "re-run: below_every_true_cipher.columns.as_low.list.successes",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "below_every_true_cipher",
+          "columns",
+          "as_low",
+          "list",
+          "successes"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-41",
+        "label": "CONTROL",
+        "statement": "re-run: identical",
+        "file": "results/phase8/rerun/parity.json",
+        "path": [
+          "identical"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-42",
+        "label": "CONTROL",
+        "statement": "re-run: compared",
+        "file": "results/phase8/rerun/parity.json",
+        "path": [
+          "compared"
+        ],
+        "fmt": "int"
+      },
+      {
+        "id": "P8-43",
+        "label": "CONTROL",
+        "statement": "re-run: cpu_hours",
+        "file": "results/phase8/rerun/comparison.json",
+        "path": [
+          "cpu_hours"
+        ],
+        "fmt": "g3"
       }
     ]
   },
   "result": {
-    "claims": 14,
+    "claims": 43,
     "unused": []
   }
 }

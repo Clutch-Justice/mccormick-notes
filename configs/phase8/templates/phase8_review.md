@@ -62,7 +62,7 @@ What held:
 
 - **The one-symbol result.** The published highest score of the notes is below every new true cipher with reading errors: {P8-33} of {P8-34} for running text and {P8-35} of {P8-36} for lists score as low. For several symbols per letter, {P8-37} and {P8-38} do; for reordered columns, {P8-39} and {P8-40}. That is the same pattern as the first time.
 - **All other gates,** including every Phase 6 gate and the solver gates for the other two cipher kinds.
-- **Machines agree.** All {P8-41} of {P8-42} units recomputed on the Mac are identical to GitHub's. The pieces, the merge and the Mac used one commit and the same letter model as the first runs. The run took about {P8-43} CPU-hours.
+- **Machines agree.** All {P8-41} of {P8-42} units recomputed on the Mac are identical to GitHub's. The pieces and the merge used one commit. The Mac sample was computed one commit earlier, which differs only in a note in the state file. All used the same letter model as the first runs. The run took about {P8-43} CPU-hours.
 
 Limits of the re-run, most of them raised by the fourth reviewer:
 
