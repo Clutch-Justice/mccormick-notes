@@ -1,7 +1,7 @@
 # STATE
 
-**Current phase:** Phase 8. Review finished (four AI reviewers); re-run of the controls with new seeds done, with three of 43 control decisions not reproduced. The tests on the notes have not been repeated. Waiting for the principal investigator.
-**Last updated:** 2026-12-23
+**Current phase:** Phase 8 finished. Review done (four AI reviewers); re-run of the controls with new seeds done, with three of 43 control decisions not reproduced; the two tests on the notes repeated with new seeds, all six outcomes the same. Waiting for the principal investigator before Phase 9.
+**Last updated:** 2026-12-24
 
 ## Done
 - Protocol written (CLAUDE.md v1, Dec 10) and updated with Project Zodiac lessons (v2, Dec 22).
@@ -43,8 +43,9 @@
 - Never open or print anything in `private/` without the principal investigator's direction.
 - Phase 8 re-run of the controls (Dec 24, `P8-RERUN`, not a counted trial): new seeds, fresh GitHub checkouts, made-up texts only; GitHub and Mac identical on the sample (`results/phase8/rerun/parity.json`). Of 43 pass-or-fail decisions, 39 were the same, 1 was a close call and 3 were not reproduced: two Phase 2 power gates (heavily shortened lists passed before and failed now; one-symbol cipher lists the reverse) and the solver gate for reordered columns (passed before, just below 90% now). By the rule fixed beforehand the controls are not called stable. The one-symbol Phase 5 result held: the notes' published highest score is below every new true cipher. No verdict changes. A rehearsal before the run was not recorded and partly showed one of the changed decisions (F39).
 
+- Phase 8 repeat on the notes (Dec 24, rows ending `-R8`, not counted trials): at the principal investigator's word, both finished tests were run once more on her Mac with new seeds, under a rule committed first (`configs/phase8/repeat.yaml`). All six outcomes were the same word as the first time (`results/phase8/repeat.json`); nothing was held back and no word was worked out. Only the random numbers used on the notes were new; the control scores were the first run's. The rule's commit had not been pushed when the run started.
 ## Next (only on the principal investigator's word)
-1. Finish Phase 8: decide whether to repeat the tests on the notes (about 30 minutes on the Mac; cannot change a verdict).
+1. Phase 8 is finished; nothing more is to be run for it.
 2. Decide the open review findings (F27, F34, F36, F53) and whether to remove old text from the public history (F03).
 3. Phase 9: final assessment.
 4. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.

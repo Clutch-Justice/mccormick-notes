@@ -801,14 +801,14 @@ P7-15,CONTROL,hidden_letters.words,8260,results/phase7/audit.json,"[""hidden_let
 P7-16,CONTROL,hidden_letters.share_ambiguous,35.7%,results/phase7/audit.json,"[""hidden_letters"", ""share_ambiguous""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
 P7-17,CONTROL,hidden_letters.most_words_for_one_form,93,results/phase7/audit.json,"[""hidden_letters"", ""most_words_for_one_form""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
 P7-18,OBSERVATION,links_withheld,14,results/phase7/audit.json,"[""links_withheld""]",,phase7_audit,configs/phase7/audit.yaml,103a568711db,reports/phase7_prior_claims.md
-P8-1,OBSERVATION,findings,53,results/phase8/summary.json,"[""findings""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-2,OBSERVATION,severity.CRITICAL,1,results/phase8/summary.json,"[""severity"", ""CRITICAL""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-3,OBSERVATION,severity.MAJOR,15,results/phase8/summary.json,"[""severity"", ""MAJOR""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-4,OBSERVATION,severity.MINOR,37,results/phase8/summary.json,"[""severity"", ""MINOR""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-5,OBSERVATION,by_several_reviewers,9,results/phase8/summary.json,"[""by_several_reviewers""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-6,OBSERVATION,response.ACCEPTED_FIXED,28,results/phase8/summary.json,"[""response"", ""ACCEPTED_FIXED""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-7,OBSERVATION,response.ACCEPTED_DISCLOSED,21,results/phase8/summary.json,"[""response"", ""ACCEPTED_DISCLOSED""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
-P8-8,OBSERVATION,response.OPEN,4,results/phase8/summary.json,"[""response"", ""OPEN""]",,phase8_summary,configs/phase8/summary.yaml,14d74c57e9b3,reports/phase8_review.md
+P8-1,OBSERVATION,findings,53,results/phase8/summary.json,"[""findings""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-2,OBSERVATION,severity.CRITICAL,1,results/phase8/summary.json,"[""severity"", ""CRITICAL""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-3,OBSERVATION,severity.MAJOR,15,results/phase8/summary.json,"[""severity"", ""MAJOR""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-4,OBSERVATION,severity.MINOR,37,results/phase8/summary.json,"[""severity"", ""MINOR""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-5,OBSERVATION,by_several_reviewers,9,results/phase8/summary.json,"[""by_several_reviewers""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-6,OBSERVATION,response.ACCEPTED_FIXED,28,results/phase8/summary.json,"[""response"", ""ACCEPTED_FIXED""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-7,OBSERVATION,response.ACCEPTED_DISCLOSED,21,results/phase8/summary.json,"[""response"", ""ACCEPTED_DISCLOSED""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
+P8-8,OBSERVATION,response.OPEN,4,results/phase8/summary.json,"[""response"", ""OPEN""]",,phase8_summary,configs/phase8/summary.yaml,be356b994e12,reports/phase8_review.md
 P8-9,CONTROL,rates.r150.running.share,67.3%,results/phase8/error_rates.json,"[""rates"", ""r150"", ""running"", ""share""]",,phase8_error_rates,configs/phase8/error_rates.yaml,7146b362be88,reports/phase8_review.md
 P8-10,CONTROL,rates.r150.running.ci95.0,59.5%,results/phase8/error_rates.json,"[""rates"", ""r150"", ""running"", ""ci95"", 0]",,phase8_error_rates,configs/phase8/error_rates.yaml,7146b362be88,reports/phase8_review.md
 P8-11,CONTROL,rates.r150.running.ci95.1,74.4%,results/phase8/error_rates.json,"[""rates"", ""r150"", ""running"", ""ci95"", 1]",,phase8_error_rates,configs/phase8/error_rates.yaml,7146b362be88,reports/phase8_review.md
@@ -844,3 +844,9 @@ P8-40,CONTROL,re-run: below_every_true_cipher.columns.as_low.list.successes,2,re
 P8-41,CONTROL,re-run: identical,141,results/phase8/rerun/parity.json,"[""identical""]",,phase8_rerun_parity,configs/phase8/rerun.yaml,f552c9bb5c7a,reports/phase8_review.md
 P8-42,CONTROL,re-run: compared,141,results/phase8/rerun/parity.json,"[""compared""]",,phase8_rerun_parity,configs/phase8/rerun.yaml,f552c9bb5c7a,reports/phase8_review.md
 P8-43,CONTROL,re-run: cpu_hours,68.6,results/phase8/rerun/comparison.json,"[""cpu_hours""]",,phase8_rerun_merge,configs/phase8/rerun.yaml,0e7e12fcb7c0,reports/phase8_review.md
+P8-44,TARGET,repeat on the notes: decisions,6,results/phase8/repeat.json,"[""comparison"", ""decisions""]",,phase8_repeat,configs/phase8/repeat.yaml,a0567ae205ec,reports/phase8_review.md
+P8-45,TARGET,repeat on the notes: decisions the same,6,results/phase8/repeat.json,"[""comparison"", ""same""]",,phase8_repeat,configs/phase8/repeat.yaml,a0567ae205ec,reports/phase8_review.md
+P8-46,TARGET,repeat on the notes: readings,104,results/phase8/repeat.json,"[""phase5"", ""kinds"", ""one_to_one"", ""readings""]",,phase8_repeat,configs/phase8/repeat.yaml,a0567ae205ec,reports/phase8_review.md
+P8-47,EXPLORATORY,"repeat: light abbreviation, smallest p against C3",0.00015,results/phase8/repeat.json,"[""phase6"", ""kinds"", ""light"", ""p_min"", ""C3""]",,phase8_repeat,configs/phase8/repeat.yaml,a0567ae205ec,reports/phase8_review.md
+P8-48,EXPLORATORY,"first run: light abbreviation, smallest p against C3",7.7e-05,results/phase6/exploratory.json,"[""kinds"", ""light"", ""p_min"", ""C3""]",,phase6_exploratory,configs/phase6/plan.yaml,2e8fc5169947,reports/phase8_review.md
+P8-49,EXPLORATORY,repeat: level,8.3e-05,results/phase8/repeat.json,"[""phase6"", ""level""]",,phase8_repeat,configs/phase8/repeat.yaml,a0567ae205ec,reports/phase8_review.md

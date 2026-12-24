@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "experiment": "phase8_repeat",
+    "config_file": "configs/phase8/repeat.yaml",
+    "config_hash": "cc5d6e5ee447d9d6013b1a48e75bf046f3fde85da9942c7b07eb6cf610ddc2e9",
+    "seed": 2027010301,
+    "git": {
+      "commit": "a0567ae205ec1afd6dca0f356460e3878dd33416",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T21:54:53+00:00",
+    "budget_seconds": 5400.0,
+    "end_utc": "2026-12-24T22:34:04+00:00",
+    "wall_clock_seconds": 2350.645,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase8_repeat",
+    "budget_seconds": 5400,
+    "workers": 3,
+    "seeds": {
+      "notes": 2027010301,
+      "p6": 2027010302
+    },
+    "what_is_new": "Only the random numbers used on the notes: the solver's starting points (Phase 5) and the shuffles of the notes' letters (Phase 6).",
+    "what_is_not": "The decoy and true-cipher scores the notes are compared with are the first run's full sets. They were repeated only at first-stage size in step 1 (rerun.yaml). The level is the one the first runs used.",
+    "compare": {
+      "decisions": "6 in all: one verdict for each of the 3 cipher kinds, one outcome for each of the 3 abbreviation strengths",
+      "agrees": "the repeat agrees only if all 6 are the same word as the first time",
+      "descriptive": "readings beating every decoy type, readings passing, score range and largest or smallest p are shown side by side and are not judged",
+      "if_different": "named in the report. The first verdict stands. The principal investigator decides what follows."
+    },
+    "hold_back": "The locked rules apply unchanged (PREREGISTRATION.md section 1, Amendment 2). If any cipher kind is supported or cipher-like in even one reading, or any reading passes at any abbreviation strength, nothing public is written, not even the comparison, and the principal investigator is told only that. No word is worked out."
+  },
+  "result": {
+    "phase5": {
+      "kinds": {
+        "one_to_one": {
+          "verdict": "NOT_SUPPORTED",
+          "readings": 104,
+          "readings_beating_all_decoys": 0,
+          "score_min": -1425.167325428195,
+          "score_max": -1339.6021080368907,
+          "p_max": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.7751711406814861,
+            "C4_light_running": 0.4960387662487501,
+            "C4m_light_list": 0.6155680332282132,
+            "C4_skeleton_running": 0.004307360972232905,
+            "C4m_skeleton_list": 0.8244750403815091,
+            "C4_strong_running": 0.008153218983155143,
+            "C4m_strong_list": 0.9292362125990309
+          }
+        },
+        "homophonic": {
+          "verdict": "INCONCLUSIVE",
+          "readings": 104,
+          "readings_beating_all_decoys": 0,
+          "score_min": -1098.1358490566038,
+          "score_max": -1063.820351758794,
+          "p_max": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.18213983539727713,
+            "C4_light_running": 0.002307514806553342,
+            "C4m_light_list": 0.7416291854072964,
+            "C4_skeleton_running": 0.008691639104684255,
+            "C4m_skeleton_list": 0.7216391804097951,
+            "C4_strong_running": 0.014691177601722944,
+            "C4m_strong_list": 0.7427120990693024
+          }
+        },
+        "columns": {
+          "verdict": "INCONCLUSIVE",
+          "readings": 104,
+          "readings_beating_all_decoys": 0,
+          "score_min": -1517.2121212121212,
+          "score_max": -1443.9537037037037,
+          "p_max": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.9445427274825013,
+            "C4_light_running": 0.38673948157834015,
+            "C4m_light_list": 0.4757326359510807,
+            "C4_skeleton_running": 0.0010768402430582262,
+            "C4m_skeleton_list": 0.5794938850857626,
+            "C4_strong_running": 0.001999846165679563,
+            "C4m_strong_list": 0.7737097146373356
+          }
+        }
+      },
+      "level": 8.333333333333333e-05
+    },
+    "phase6": {
+      "kinds": {
+        "light": {
+          "outcome": "NOT_DETECTED",
+          "readings": 104,
+          "readings_passing": 0,
+          "p_min": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.00015383432043688947,
+            "C3r": 0.05976463348973156
+          },
+          "p_max": {
+            "C2": 0.0018460118452426736,
+            "C3": 0.04107376355664949,
+            "C3r": 0.2592877470963772
+          },
+          "share_fit_shuffles": 0.26869618670800793,
+          "share_fit_min": 0.225,
+          "share_fit_max": 0.3522012578616352,
+          "bits_per_fitting_group_min": 0.6481846034249187,
+          "bits_per_fitting_group_max": 0.8698806129141285
+        },
+        "skeleton": {
+          "outcome": "NOT_DETECTED",
+          "readings": 104,
+          "readings_passing": 0,
+          "p_min": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.007460964541189139,
+            "C3r": 0.25598030920698406
+          },
+          "p_max": {
+            "C2": 0.07791708330128452,
+            "C3": 0.5141142989000846,
+            "C3r": 0.5237289439273902
+          },
+          "share_fit_shuffles": 0.1867790458282515,
+          "share_fit_min": 0.11666666666666667,
+          "share_fit_max": 0.1949685534591195,
+          "bits_per_fitting_group_min": 0.6124193236299137,
+          "bits_per_fitting_group_max": 1.1687115362382678
+        },
+        "strong": {
+          "outcome": "NOT_DETECTED",
+          "readings": 104,
+          "readings_passing": 0,
+          "p_min": {
+            "C2": 7.691716021844474e-05,
+            "C3": 0.03338204753480502,
+            "C3r": 0.3937389431582186
+          },
+          "p_max": {
+            "C2": 0.08214752711329898,
+            "C3": 0.6677947850165372,
+            "C3r": 0.5703407430197677
+          },
+          "share_fit_shuffles": 0.17096073944098564,
+          "share_fit_min": 0.10833333333333334,
+          "share_fit_max": 0.18867924528301888,
+          "bits_per_fitting_group_min": 0.7470541645456084,
+          "bits_per_fitting_group_max": 1.3203835239443857
+        }
+      },
+      "level": 8.333333333333333e-05
+    },
+    "comparison": {
+      "phase5": {
+        "one_to_one": {
+          "first": "NOT_SUPPORTED",
+          "again": "NOT_SUPPORTED",
+          "same": true
+        },
+        "homophonic": {
+          "first": "INCONCLUSIVE",
+          "again": "INCONCLUSIVE",
+          "same": true
+        },
+        "columns": {
+          "first": "INCONCLUSIVE",
+          "again": "INCONCLUSIVE",
+          "same": true
+        }
+      },
+      "phase6": {
+        "light": {
+          "first": "NOT_DETECTED",
+          "again": "NOT_DETECTED",
+          "same": true
+        },
+        "skeleton": {
+          "first": "NOT_DETECTED",
+          "again": "NOT_DETECTED",
+          "same": true
+        },
+        "strong": {
+          "first": "NOT_DETECTED",
+          "again": "NOT_DETECTED",
+          "same": true
+        }
+      },
+      "decisions": 6,
+      "same": 6,
+      "agrees": true
+    }
+  }
+}
