@@ -1,0 +1,108 @@
+experiment: phase9_summary_report
+output: phase9/phase9_summary_report_run.json
+template: configs/phase9/templates/public_summary.md
+report: reports/public_summary.md
+claims_ledger: reports/claims_ledger.csv
+ledger_configs:
+- configs/phase0/report.yaml
+- configs/phase1/report.yaml
+- configs/phase2/report.yaml
+- configs/phase3/report.yaml
+- configs/phase4/report.yaml
+- configs/phase5/report.yaml
+- configs/phase6/report.yaml
+- configs/phase7/report.yaml
+- configs/phase8/report.yaml
+- configs/phase9/report.yaml
+- configs/phase9/summary_report.yaml
+claims:
+- id: S9-1
+  label: OBSERVATION
+  statement: 'final assessment: classification'
+  file: results/phase9/assessment.json
+  path:
+  - classification
+  fmt: raw
+- id: S9-2
+  label: OBSERVATION
+  statement: Readings tested against C1 (as P2-5)
+  file: results/phase2/comparison.json
+  path:
+  - families
+  - C1
+  - readings
+  fmt: int
+- id: S9-3
+  label: OBSERVATION
+  statement: entries (as P7-1)
+  file: results/phase7/audit.json
+  path:
+  - entries
+  fmt: int
+- id: S9-4
+  label: TARGET
+  statement: 'repeat on the notes: decisions (as P8-44)'
+  file: results/phase8/repeat.json
+  path:
+  - comparison
+  - decisions
+  fmt: int
+- id: S9-5
+  label: OBSERVATION
+  statement: 'final assessment: counted_trials'
+  file: results/phase9/assessment.json
+  path:
+  - counted_trials
+  fmt: int
+- id: S9-6
+  label: OBSERVATION
+  statement: Share of characters with more than one defensible reading (as P1-5)
+  file: results/phase1/transcriptions.json
+  path:
+  - disputed_share
+  fmt: pct
+- id: S9-7
+  label: OBSERVATION
+  statement: Characters transcribed, both pages (as P1-1)
+  file: results/phase1/transcriptions.json
+  path:
+  - cells
+  fmt: int
+- id: S9-8
+  label: NOTES
+  statement: Readings tested (as P5-1)
+  file: results/phase5/confirmatory.json
+  path:
+  - kinds
+  - one_to_one
+  - readings
+  fmt: int
+- id: S9-9
+  label: OBSERVATION
+  statement: findings (as P8-1)
+  file: results/phase8/summary.json
+  path:
+  - findings
+  fmt: int
+- id: S9-10
+  label: OBSERVATION
+  statement: 'final assessment: open_findings'
+  file: results/phase9/assessment.json
+  path:
+  - open_findings
+  fmt: int
+- id: S9-11
+  label: CONTROL
+  statement: 're-run: outcomes.not_reproduced (as P8-15)'
+  file: results/phase8/rerun/comparison.json
+  path:
+  - outcomes
+  - not_reproduced
+  fmt: int
+- id: S9-12
+  label: CONTROL
+  statement: 're-run: decisions (as P8-16)'
+  file: results/phase8/rerun/comparison.json
+  path:
+  - decisions
+  fmt: int
