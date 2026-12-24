@@ -43,7 +43,8 @@
 - Never open or print anything in `private/` without the principal investigator's direction.
 
 ## Next (only on the principal investigator's word)
-1. Finish Phase 8: re-run from a clean checkout with new seeds. Made-up texts first; repeating the tests on the notes needs separate approval and cannot change a verdict.
+1. Finish Phase 8. Step 1 of the re-run (made-up texts, new seeds, `configs/phase8/rerun.yaml`) is prepared and starts when `run/phase8-rerun` is pushed. Step 2, repeating the tests on the notes, needs separate approval and cannot change a verdict.
+   - Seen in a rehearsal, before the run: with the original Phase 2 decoys and the re-run's fresh shuffles of the notes' layout, the power gate for heavily shortened lists falls below its threshold. A changed decision there is therefore expected. The rules were fixed before the rehearsal and were not changed after it.
 2. Decide the open review findings (F27, F34, F36) and whether to remove old text from the public history (F03).
 3. Phase 9: final assessment.
 4. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.
