@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "experiment": "phase8_rerun_parity",
+    "config_file": "configs/phase8/rerun.yaml",
+    "config_hash": "01d34b4cd3fe7ccaaa28a88c36a2a26d47b01e6c38c0dd4f0e620510805fd3ca",
+    "seed": 2027010201,
+    "git": {
+      "commit": "f552c9bb5c7a72a78118b364f4b94d5c0a83eda0",
+      "dirty": false
+    },
+    "start_utc": "2026-12-24T18:51:40+00:00",
+    "budget_seconds": 10800.0,
+    "end_utc": "2026-12-24T18:51:40+00:00",
+    "wall_clock_seconds": 0.172,
+    "status": "complete"
+  },
+  "config": {
+    "experiment": "phase8_rerun",
+    "budget_seconds": 10800,
+    "seeds": {
+      "p2": 2027010201,
+      "p2_power": 2027010202,
+      "p2_shuffles": 2027010203,
+      "p4": 2027010204,
+      "p5": 2027010205,
+      "p6": 2027010206
+    },
+    "parts_of_the_rerun": {
+      "p2": "Phase 2 decoys and power gate, full size",
+      "p4": "solver gate, full size",
+      "p5": "Phase 5 decoys at first-stage size, 2000 per cipher kind and decoy type (the 8 final types), and the true ciphers with reading errors. The full 13000 are not repeated, to save about 300 CPU-hours.",
+      "p6": "Phase 6 gate, full size"
+    },
+    "decoys_p5": 2000,
+    "compare": {
+      "with": "the original result at the same size: Phase 2 gate, solver gate, Phase 5 first stage with the amended lists, Phase 6 gate",
+      "decision": "each pass or fail, 43 in all: 13 + 3 + 24 + 3",
+      "same": "the decision is the same both times",
+      "close_call": "the decision differs, and the share it rests on is within `near` of its threshold in both runs",
+      "not_reproduced": "the decision differs otherwise",
+      "near": {
+        "p2": 0.1,
+        "p4": 0.03,
+        "p5": 0.1,
+        "p6": 0.03
+      },
+      "conclusion": "the controls are called stable only if nothing is not_reproduced. Every changed decision is named in the report.",
+      "rejection": "for each cipher kind, whether the published highest score of the notes is still below every new true cipher in both genres. Descriptive."
+    },
+    "limits": "The same source files are used, with new passages, keys, layouts and errors. This tests chance variation, not the choice of texts.",
+    "mac_sample": 3,
+    "run": {
+      "matrix": {
+        "workers": 4,
+        "max_job_hours": 0.75,
+        "safety": 1.25
+      },
+      "max_cpu_hours": 130
+    }
+  },
+  "result": {
+    "compared": 141,
+    "identical": 141,
+    "different": [],
+    "run_commit": "0e7e12fcb7c06b937ae2fb7e2f0e435858e28734",
+    "unlocked_file_sha256_at_run_commit": {
+      "experiments/phase2_controls.py": "402bf62e31022a0896b5937bc54347d477992f0a044aee62509bd90123f9b411",
+      "experiments/phase8_rerun.py": "84bd13f49ebf331af62651a22c63dfa6c1d251898209e63ab3bed99ca83be746",
+      "src/mccormick/intervals.py": "3917403dda3a759ad89c3a9d5d0682e3555de9edc8fdc02a1b2068a12b808242",
+      "src/mccormick/runmeta.py": "f0727c3befa87f6e8169bf1221c74833a7f9b31fde551e281f2f20cb0d719349",
+      "configs/phase8/rerun.yaml": "1ca9525e7948ff306dc7900602205ceac759797597647412e07d0caac845ce9a"
+    },
+    "phase2_controls_same_as_first_run": {
+      "experiments/phase2_controls.py": true
+    },
+    "sampled_units": {
+      "tasks": 47,
+      "per_task": "the first units only"
+    }
+  }
+}

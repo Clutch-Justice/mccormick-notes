@@ -1,6 +1,6 @@
 # STATE
 
-**Current phase:** Phase 8, review finished; the clean-checkout re-run with new seeds is not done. Waiting for the principal investigator.
+**Current phase:** Phase 8. Review finished (four AI reviewers); re-run of the controls with new seeds done, with three of 43 control decisions not reproduced. The tests on the notes have not been repeated. Waiting for the principal investigator.
 **Last updated:** 2026-12-23
 
 ## Done
@@ -41,11 +41,11 @@
 - Solver: `src/mccormick/csolver.c` (compiled on first use into `build/`), settings in `configs/phase4/solver.yaml`. Column orders of 16 or more were often missed in development and are outside the test.
 - Locked files must not change without a dated amendment and a renewed lock; `prereg.check_lock()` refuses otherwise.
 - Never open or print anything in `private/` without the principal investigator's direction.
+- Phase 8 re-run of the controls (Dec 24, `P8-RERUN`, not a counted trial): new seeds, fresh GitHub checkouts, made-up texts only; GitHub and Mac identical on the sample (`results/phase8/rerun/parity.json`). Of 43 pass-or-fail decisions, 39 were the same, 1 was a close call and 3 were not reproduced: two Phase 2 power gates (heavily shortened lists passed before and failed now; one-symbol cipher lists the reverse) and the solver gate for reordered columns (passed before, just below 90% now). By the rule fixed beforehand the controls are not called stable. The one-symbol Phase 5 result held: the notes' published highest score is below every new true cipher. No verdict changes. A rehearsal before the run was not recorded and partly showed one of the changed decisions (F39).
 
 ## Next (only on the principal investigator's word)
-1. Finish Phase 8. Step 1 of the re-run (made-up texts, new seeds, `configs/phase8/rerun.yaml`) is prepared and starts when `run/phase8-rerun` is pushed. Step 2, repeating the tests on the notes, needs separate approval and cannot change a verdict.
-   - Seen in an unrecorded rehearsal, before the run (no result file or ledger row; finding F39): the original control data were put through the new comparison code, using the re-run's real seed for the shuffles of the notes' characters. With the original Phase 2 decoys, the power gate for heavily shortened lists fell below its threshold. That one decision was therefore partly seen beforehand. The rules were committed before the rehearsal (`5f22133`) and were not changed after it.
-2. Decide the open review findings (F27, F34, F36) and whether to remove old text from the public history (F03).
+1. Finish Phase 8: decide whether to repeat the tests on the notes (about 30 minutes on the Mac; cannot change a verdict).
+2. Decide the open review findings (F27, F34, F36, F53) and whether to remove old text from the public history (F03).
 3. Phase 9: final assessment.
 4. Any further counted test on the notes needs a new dated amendment and more decoys than the present ones.
 5. Listing candidate words is not authorized; it needs the principal investigator's written go-ahead.

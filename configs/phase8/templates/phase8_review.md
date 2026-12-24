@@ -5,7 +5,7 @@
 
 *An AI model (Claude) planned this work, wrote the code and wrote this report, under the principal investigator's direction. The reviewers were AI agents too, not people. No qualified human reviewer has checked this work.*
 
-**Status: the review is finished. The re-run from a clean copy with new seeds has not been done yet.**
+**Status: the review is finished, and the control experiments have been run again with new seeds. Not every control decision came out the same. The tests on the notes have not been repeated.**
 
 ## What was found
 
@@ -39,6 +39,41 @@ The most important ones:
 - **Small departures from the plan's wording:** the pair-keeping shuffle does not keep every letter pair once digits are removed, the misreading step sometimes picks the same symbol again, and a few running-text decoys fall outside the letter-count limit. One reviewer measured the first and last as negligible.
 - **More tests need more decoys.** The correction covers every logged trial. With any further counted trial, the present number of decoys would be too small for any text to pass.
 
+## The re-run with new seeds
+
+**The main Phase 5 result held, but the controls are not all stable: {P8-15} of {P8-16} pass-or-fail decisions changed by more than the tolerance fixed in advance.** A further {P8-17} changed while staying close to its threshold both times, and {P8-18} were the same. By the rule in `configs/phase8/rerun.yaml`, committed before the run, the controls therefore cannot be called stable. No verdict changes, because the rules fixed that verdicts stand.
+
+The re-run used the original functions and settings with new random numbers, on fresh GitHub checkouts. It covered made-up texts only: decoys, true ciphers with known answers, and shuffles of the notes' characters. Nothing was solved or read on the notes.
+
+| Decision that changed | First run | Re-run | Outcome |
+|---|---|---|---|
+| Phase 2 power gate, heavily shortened lists | {P8-19}, passed | {P8-20} ({P8-21} to {P8-22}), failed | Not reproduced |
+| Phase 2 power gate, one-symbol cipher lists | {P8-23}, failed | {P8-24} ({P8-25} to {P8-26}), passed | Not reproduced |
+| Solver gate, reordered columns (weaker genre) | {P8-27}, passed | {P8-28} ({P8-29} to {P8-30}), failed | Not reproduced |
+| Phase 5 first-stage gate, several symbols against heavily shortened lists | {P8-31}, passed | {P8-32}, failed | Close call |
+
+What each change means:
+
+- **Phase 2's list of testable decoy types was partly chance.** Each of those gates rests on a small number of shuffles and on the few most extreme of the decoys, so a new draw can reverse it. Heavily shortened lists, which Phase 2 compared with the notes, would have been untestable with these seeds. One-symbol cipher lists, which Phase 2 called untestable, would have been compared. The Phase 2 table should be read with that in mind. The first of these was partly seen in a rehearsal before the run, as the fourth reviewer's section says.
+- **The solver for reordered columns is at the edge of its gate.** The gate asks that the search do at least as well as the hidden answer in nine cases of ten. It passed the first time and fell just short this time, in one of the two genres, and the interval covers the threshold. Had this draw come first, that cipher kind would not have been run on the notes until the solver was strengthened. Its verdict was inconclusive, and one reason already given was a search that sometimes fails.
+- **The close call matches what was already known.** That pairing passed the first stage narrowly and failed the final gate on the full set of decoys.
+
+What held:
+
+- **The one-symbol result.** The published highest score of the notes is below every new true cipher with reading errors: {P8-33} of {P8-34} for running text and {P8-35} of {P8-36} for lists score as low. For several symbols per letter, {P8-37} and {P8-38} do; for reordered columns, {P8-39} and {P8-40}. That is the same pattern as the first time.
+- **All other gates,** including every Phase 6 gate and the solver gates for the other two cipher kinds.
+- **Machines agree.** All {P8-41} of {P8-42} units recomputed on the Mac are identical to GitHub's. The pieces, the merge and the Mac used one commit and the same letter model as the first runs. The run took about {P8-43} CPU-hours.
+
+Limits of the re-run, most of them raised by the fourth reviewer:
+
+- **Same source texts.** New passages, keys, layouts and errors were drawn from the same files, so this tests chance variation, not the choice of texts. The sampled readings of the notes are the same, as they must be, and the word forms for light abbreviation do not depend on the seed.
+- **First-stage size only for Phase 5.** The final gates on the full set of decoys, which decided which verdicts were reachable, were not repeated. Phase 3 and the Phase 2 calibration were not repeated either.
+- **The replacement list decoys were drawn again.** The first amendment said they were generated once. That rule governs the judged test; these new ones were used only here.
+- **The notes enter in more ways than the plan file says.** Beyond the published score range, the re-run uses the layouts and characters of the readings to build decoys, and solves and measures shuffles of them, as the original control runs did. Only rates and scores of made-up texts are written out.
+- **The tolerance for the Phase 2 gates sits exactly on the first result of the gate for heavily shortened lists.** That did not decide anything this time, because the new share fell well outside it. With so few shuffles per gate, the interval on each share is wider than the tolerance.
+- **The Mac sample is narrow.** It covers the first units of each task, which are running text and include no false-alarm unit.
+- **The plan file cites the wrong finding number** for the random-stream fix. The streams themselves are separate.
+
 ## The fourth reviewer
 
 After the first three reviews, the principal investigator changed the AI model used for this work and asked for a fourth review on the newer model. It had a clean copy without the private files and formed its own findings before reading the register, though it reports having seen this report's summary first. It found nothing that changes a verdict and no reading, name or place in the public files. Its main findings:
@@ -47,11 +82,11 @@ After the first three reviews, the principal investigator changed the AI model u
 - **A sentence in the Phase 5 report described reviewers' simulations that were never saved.** It now gives only what the result files hold.
 - **A rehearsal of the re-run was reported without a saved output.** It put the original control data through the new comparison code, with the re-run's real seed for one step. One of the re-run's decisions, the Phase 2 power gate for heavily shortened lists, was therefore partly seen before the run. The comparison rules were committed first and were not changed.
 - **Smaller points, now disclosed or corrected:** the development files named in the Phase 4 settings as used for nothing else were used again for the Phase 6 development check, which is harmless because no other step draws on them; the third control of Phase 6 was added after the Phase 5 results were public; one Phase 7 figure depends on a private input; the corpus record was out of date.
-- **For the re-run report:** its tolerance for the Phase 2 gates sits exactly on that same gate's original result; its plan understates how the notes' layout and shuffled characters enter; the new seeds do not change everything; and its checks on the pieces need to be stricter. These are open in the register.
+- **About the re-run:** its tolerance for the Phase 2 gates sits exactly on that same gate's original result; its plan understates how the notes' layout and shuffled characters enter; the new seeds do not change everything; and its checks on the pieces needed to be stricter. The checks and tests were added before the results were read, and the rest is stated in the section above.
 
 ## Still to do
 
-- **The re-run.** Made-up texts first, then, only with the principal investigator's word, the notes. It checks whether the results are stable. The original verdicts stand either way.
+- **Repeating the tests on the notes.** Only with the principal investigator's word. It would check stability and cannot change a verdict.
 - **Open findings** for the principal investigator: whether theme-level descriptions of other people's methods in the Phase 7 register go further than "methods only"; whether the transcription judgments were compared with the images, two third-party transcriptions published without a recorded licence, a personal detail and differing wording in two documents, and the old text in the public history.
 
 ## How it was done
